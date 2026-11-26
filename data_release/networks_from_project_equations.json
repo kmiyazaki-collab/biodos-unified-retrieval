@@ -1,0 +1,146 @@
+{
+ "note": "Networks (edge lists only) recovered by rule from the Hill-equation field of project records; informative = at least two connected edges. Together with the 63 networks of literature_networks_used_for_scoring.json (confidence high/medium, informative) they form the 77-network reference. Release subject to the data provider's permission.",
+ "networks": [
+  {
+   "label": "pos",
+   "record": "ooatari:4",
+   "system": 1,
+   "edges": {
+    "v>u": "rep",
+    "u>v": "rep"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "ooatari:4",
+   "system": 2,
+   "edges": {
+    "v>u": "rep",
+    "u>v": "rep"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "ooatari:22",
+   "system": 1,
+   "edges": {
+    "I_1>X": "act",
+    "I_2>X": "rep",
+    "X>Y": "act"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "ooatari:22",
+   "system": 2,
+   "edges": {
+    "I_1>X": "act",
+    "I_2>X": "rep",
+    "X>Y": "act",
+    "I_2>Y": "act"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "ooatari:39",
+   "system": 2,
+   "edges": {
+    "u>x": "act",
+    "u>y": "act",
+    "x>y": "rep"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "ooatari:39",
+   "system": 3,
+   "edges": {
+    "u>x": "act",
+    "u>y": "act",
+    "x>y": "act"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "suuri:32",
+   "system": 1,
+   "edges": {
+    "g>LacI": "rep",
+    "TetR>LacI": "rep",
+    "g>TetR": "rep",
+    "LacI>TetR": "rep"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "betsuno:2",
+   "system": 1,
+   "edges": {
+    "v>u": "rep",
+    "u>v": "rep"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "betsuno:29",
+   "system": 1,
+   "edges": {
+    "L>G": "rep",
+    "C>L": "rep",
+    "R>L": "act",
+    "v_R>L": "rep",
+    "R>C": "act",
+    "v_R>C": "rep",
+    "AHL>C": "rep"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "betsuno:33",
+   "system": 1,
+   "edges": {
+    "y>x": "rep",
+    "x>y": "rep"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "betsuno:54",
+   "system": 1,
+   "edges": {
+    "L>N": "rep",
+    "L_0>N": "act",
+    "pH>L": "act",
+    "pH>I": "act"
+   }
+  },
+  {
+   "label": "pos",
+   "record": "betsuno:64",
+   "system": 1,
+   "edges": {
+    "TetR>LacI": "rep",
+    "LacI>TetR": "rep"
+   }
+  },
+  {
+   "label": "neg",
+   "record": "furei_main:15",
+   "system": 1,
+   "edges": {
+    "R>L": "act",
+    "C>L": "rep",
+    "L>C": "rep"
+   }
+  },
+  {
+   "label": "neg",
+   "record": "furei_main:194",
+   "system": 1,
+   "edges": {
+    "Art085_e>OD(t)": "rep",
+    "Art085_e>Art085_i": "rep"
+   }
+  }
+ ]
+}

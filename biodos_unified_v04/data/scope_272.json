@@ -1,0 +1,1906 @@
+[
+[
+"pos",
+"kairo",
+2,
+"2012] An E. coli Cell-Free Expression Toolbox Application to Synthetic Gene Circuits and Artificial Cells",
+"[2012] An E. coli.pdf"
+],
+[
+"pos",
+"kairo",
+8,
+"2014] CF トグルもどき　Linear DNA for Rapid Prototyping of Synthetic Biological Circuits in an Escherichia coli Based TX-TL",
+"[2014] Linear DNA for.pdf"
+],
+[
+"pos",
+"kairo",
+11,
+"2017] A Glucose-Sensing Toggle Switch for Autonomous, High Productivity Genetic Control",
+"[2017] A Glucose-Sensing Toggle.pdf"
+],
+[
+"pos",
+"kairo",
+14,
+"2017] Autoinduced AND Gate Controls Metabolic Pathway Dynamically in Response to Microbial Communities and",
+"[2017] Autoinduced AND Gate.pdf"
+],
+[
+"pos",
+"kairo",
+17,
+"2018] Opアンプ　早い遅いを組み合わせて　A Synthetic Microbial",
+"[2018] A Synthetic Microbial.pdf"
+],
+[
+"pos",
+"kairo",
+20,
+"2018] qs菌を腸に入れてみるQuorum Sensing Can",
+"[2018] Quorum Sensing Can.pdf"
+],
+[
+"pos",
+"kairo",
+23,
+"2018] 嫌気トグルスイッチAn Optimized Bistable",
+"[2018] An Optimized Bistable.pdf"
+],
+[
+"pos",
+"kairo",
+26,
+"2018] 負荷をRNA Seq でOrthogonality and Burdens",
+"[2018] Orthogonality and Burdens.pdf"
+],
+[
+"pos",
+"kairo",
+29,
+"2019] 大腸菌と海洋バクテリア比較Synthetic Biology Tools",
+"[2019] Synthetic Biology Tools.pdf"
+],
+[
+"pos",
+"kairo",
+32,
+"2019] 通信　微細正方チャンバー　Spatiotemporal Dynamics of",
+"[2019] Spatiotemporal Dynamics of.pdf"
+],
+[
+"pos",
+"kairo",
+35,
+"2020] Qs Crisper Putida Coli Dynamic Cell Programming",
+"[2020] Dynamic Cell Programming.pdf"
+],
+[
+"pos",
+"kairo",
+38,
+"2020] 二段qs時間差作るTwo Completely Orthogonal",
+"[2020] Two Completely Orthogonal.pdf"
+],
+[
+"pos",
+"kairo",
+41,
+"2021] Igem parts registryから有用なデータを取り出す論文 Curation Principles Derived",
+"[2021] Curation Principles Derived.pdf"
+],
+[
+"pos",
+"kairo",
+44,
+"2021] Inducible Population Quality",
+"[2021] Inducible Population Quality.pdf"
+],
+[
+"pos",
+"kairo",
+47,
+"2021] The Neurospora crassaのクオラムセンシング",
+"[2021] The Neurospora crassa.pdf"
+],
+[
+"pos",
+"kairo",
+50,
+"2021] データベースSynthetic Biology Knowledge",
+"[2021] Synthetic Biology Knowledge.pdf"
+],
+[
+"pos",
+"kairo",
+53,
+"2021] トグルの培養自作ファーメンターでAn Automated Tabletop",
+"[2021] An Automated Tabletop.pdf"
+],
+[
+"pos",
+"kairo",
+56,
+"2021] ハイドロゲル内セルフリー発現振動Immobilization of Proteins",
+"[2021] Immobilization of Proteins.pdf"
+],
+[
+"pos",
+"ooatari",
+2,
+"2013] Retroactivity Controls the Temporal Dynamics of Gene Transcription",
+"[2013] Retroactivity Controls the.pdf"
+],
+[
+"pos",
+"ooatari",
+4,
+"2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming",
+"[2014] General Applicability of.pdf"
+],
+[
+"pos",
+"ooatari",
+5,
+"2015] Design and Implementation of a Biomolecular Concentration Tracker",
+"[2015] Design and Implementation.pdf"
+],
+[
+"pos",
+"ooatari",
+6,
+"2015] Distributed Classifier Based on Genetically Engineered Bacterial Cell Cultures",
+"[2015] Distributed Classifier Based.pdf"
+],
+[
+"pos",
+"ooatari",
+7,
+"2015]無細胞、RNA制御 Rapidly Characterizing the Fast Dynamics of RNA Genetic Circuitry with Cell-Free Transcription Trans",
+"[2015] Rapidly Characterizing the.pdf"
+],
+[
+"pos",
+"ooatari",
+10,
+"2016] A Synthetic Multicellular Memory Device",
+"[2016] A Synthetic Multicellular.pdf"
+],
+[
+"pos",
+"ooatari",
+11,
+"2016] Marching along to an Offbeat Drum Entrainment of Synthetic Gene Oscillators by a Noisy Stimulus",
+"[2016] Marching along to.pdf"
+],
+[
+"pos",
+"ooatari",
+15,
+"2017] Rational Design of an Ultrasensitive Quorum-Sensing Switch",
+"[2020] Rational Design of.pdf"
+],
+[
+"pos",
+"ooatari",
+16,
+"2017] シグマ　アンチシグマ　An Orthogonal Multi-input",
+"[2017] An Orthogonal Multi-input.pdf"
+],
+[
+"pos",
+"ooatari",
+17,
+"2017] 分解系で振動学習Entrainment of a",
+"[2017] Entrainment of a.pdf"
+],
+[
+"pos",
+"ooatari",
+18,
+"2018] Quantitative Characterization of",
+"[2018] Quantitative Characterization of.pdf"
+],
+[
+"pos",
+"ooatari",
+21,
+"2018] Quantitative Investigation of",
+"[2018] Quantitative Investigation of.pdf"
+],
+[
+"pos",
+"ooatari",
+22,
+"2018] Reconfigurable Analog Signal",
+"[2018] Reconfigurable Analog Signal.pdf"
+],
+[
+"pos",
+"ooatari",
+23,
+"2018] 無細胞振動Sigma Factor-Mediated Tuning",
+"[2018] Sigma Factor-Mediated Tuning.pdf"
+],
+[
+"pos",
+"ooatari",
+24,
+"2019] Inducible Gene Switches",
+"[2019] Inducible Gene Switches.pdf"
+],
+[
+"pos",
+"ooatari",
+27,
+"2019] Intracellular Noise Level",
+"[2019] Intracellular Noise Level.pdf"
+],
+[
+"pos",
+"ooatari",
+28,
+"2019] センチュウ内で環境を検知Detecting Changes in",
+"[2019] Detecting Changes in.pdf"
+],
+[
+"pos",
+"ooatari",
+31,
+"2019] マインスイーパーDesigning Spatially Distributed",
+"[2019] Designing Spatially Distributed.pdf"
+],
+[
+"pos",
+"ooatari",
+32,
+"2019] 哺乳Modeling Genetic Circuit",
+"[2019] Modeling Genetic Circuit.pdf"
+],
+[
+"pos",
+"ooatari",
+35,
+"2019] 菌差込み　自動デザインAn Automated Biomodel",
+"[2019] An Automated Biomodel.pdf"
+],
+[
+"pos",
+"ooatari",
+38,
+"2020] Balancing Cell Populations",
+"[2020] Balancing Cell Populations.pdf"
+],
+[
+"pos",
+"ooatari",
+39,
+"2020] 回路温度感受性Assessment of Robustness",
+"[2020] Assessment of Robustness.pdf"
+],
+[
+"pos",
+"ooatari",
+40,
+"2020] 振動Single Cell Characterization",
+"[2020] Single Cell Characterization.pdf"
+],
+[
+"pos",
+"ooatari",
+41,
+"2021] Cell-Free 希釈デバイス回路の実験込みCharacterization of",
+"[2021] Cell-Free Characterization of.pdf"
+],
+[
+"pos",
+"ooatari",
+42,
+"2021] Emergent Damped Oscillation",
+"[2021] Emergent Damped Oscillation.pdf"
+],
+[
+"pos",
+"ooatari",
+43,
+"2021] QS代謝Design of Synthetic",
+"[2021] Design of Synthetic.pdf"
+],
+[
+"pos",
+"ooatari",
+46,
+"2021] Synthetic Lateral Inhibition",
+"[2021] Synthetic Lateral Inhibition.pdf"
+],
+[
+"pos",
+"suuri",
+2,
+"2012] Computational Modeling of Synthetic Microbial Biofilms",
+"[2012] Computational Modeling of.pdf"
+],
+[
+"pos",
+"suuri",
+5,
+"2013] Noise Attenuation in the ON and OFF States of Biological Switches",
+"[2013] Noise Attenuation in.pdf"
+],
+[
+"pos",
+"suuri",
+6,
+"2014] Framework for Engineering Finite State Machines in Gene Regulatory Networks",
+"[2014] Framework for Engineering.pdf"
+],
+[
+"pos",
+"suuri",
+7,
+"2014] Strategy Revealing Phenotypic Differences among Synthetic Oscillator Designs",
+"[2014] Strategy Revealing Phenotypic.pdf"
+],
+[
+"pos",
+"suuri",
+8,
+"2016] A Statistical Approach Reveals Designs for the Most Robust Stochastic Gene Oscillators",
+"[2016] A Statistical Approach.pdf"
+],
+[
+"pos",
+"suuri",
+9,
+"2016] Design of a Synthetic Integral Feedback Circuit Dynamic Analysis and DNA Implementation",
+"[2016] Design of a.pdf"
+],
+[
+"pos",
+"suuri",
+13,
+"2017] A Tug-of-War Mechanism for Pattern Formation in a Genetic Network",
+"[2017] A Tug-of-War Mechanism.pdf"
+],
+[
+"pos",
+"suuri",
+14,
+"2017] Automated Design Framework for Synthetic Biology Exploiting Pareto Optimality",
+"[2017] Automated Design Framework.pdf"
+],
+[
+"pos",
+"suuri",
+17,
+"2017] In-Silico Analysis and Implementation of a Multicellular Feedback Control Strategy in a Synthetic Ba",
+"[2017] In-Silico Analysis and.pdf"
+],
+[
+"pos",
+"suuri",
+18,
+"2017] Simulation Approach for Timing Analysis of Genetic Logic Circuits",
+"[2017] Simulation Approach for.pdf"
+],
+[
+"pos",
+"suuri",
+21,
+"2017] The Timing of Transcriptional Regulation in Synthetic Gene Circuits",
+"[2017] The Timing of.pdf"
+],
+[
+"pos",
+"suuri",
+24,
+"2018] A Robust Molecular Network Motif for Period-Doubling Devices",
+"[2018] A Robust Molecular.pdf"
+],
+[
+"pos",
+"suuri",
+25,
+"2018] Homogeneous Time Constants Promote Oscillations in Negative Feedback Loops",
+"[2018] Homogeneous Time Constants.pdf"
+],
+[
+"pos",
+"suuri",
+26,
+"2019] Growth Defects and Loss-of-Function in Synthetic Gene Circuits",
+"[2019] Growth Defects and.pdf"
+],
+[
+"pos",
+"suuri",
+27,
+"2019] 空間　区画化Design Principles for",
+"[2019] Design Principles for.pdf"
+],
+[
+"pos",
+"suuri",
+28,
+"2019] 負荷少ないフィードバック回路Low-Burden Biological Feedback",
+"[2019] Low-Burden Biological Feedback.pdf"
+],
+[
+"pos",
+"suuri",
+29,
+"2020] Genetic Circuit Dynamics",
+"[2020] Genetic Circuit Dynamics.pdf"
+],
+[
+"pos",
+"suuri",
+32,
+"2020] Optimally Designed Model",
+"[2020] Optimally Designed Model.pdf"
+],
+[
+"pos",
+"suuri",
+33,
+"2021] Potential Landscapes, Bifurcations,",
+"[2021] Potential Landscapes, Bifurcations,.pdf"
+],
+[
+"pos",
+"suuri",
+34,
+"2021] Stochastic Hazard Analysis",
+"[2021] Stochastic Hazard Analysis.pdf"
+],
+[
+"pos",
+"suuri",
+37,
+"2021] Toward Full-Stack In回路がSBOL記号",
+"[2021] Toward Full-Stack In.pdf"
+],
+[
+"pos",
+"betsuno",
+2,
+"2000] Construction of a genetic toggle switch in Escherichia coli",
+"[2000] Construction of a ge.pdf"
+],
+[
+"pos",
+"betsuno",
+3,
+"2000] nature2000 A synthetic oscillatory network of transcriptional regulators",
+"[2000] A synthetic oscillat.pdf"
+],
+[
+"pos",
+"betsuno",
+4,
+"2003] Response Delays and",
+"[2003] Response Delays and.pdf"
+],
+[
+"pos",
+"betsuno",
+7,
+"2003] The Coherent Feedforward",
+"[2003] The Coherent Feedforward.pdf"
+],
+[
+"pos",
+"betsuno",
+10,
+"2003] 少しの違いで振動とトグル Development of genetic",
+"[2003] Development of genetic.pdf"
+],
+[
+"pos",
+"betsuno",
+13,
+"2003] １因子ルーブでPrediction and measurement",
+"[2003] Prediction and measurement.pdf"
+],
+[
+"pos",
+"betsuno",
+16,
+"2004] AHL自殺で一定菌濃度Programmed population control by cell-cell communication and regulated killing",
+"[2004] Programmed populatio.pdf"
+],
+[
+"pos",
+"betsuno",
+19,
+"2004] PNAS2004パラメタ探しDesign of genetic",
+"[2004] Design of genetic.pdf"
+],
+[
+"pos",
+"betsuno",
+22,
+"2004] パルスSpatiotemporal control",
+"[2004] Spatiotemporal control.pdf"
+],
+[
+"pos",
+"betsuno",
+25,
+"2004] 単純回路の感度Optimizing Genetic Circuits",
+"[2004] Optimizing Genetic Circuits.pdf"
+],
+[
+"pos",
+"betsuno",
+28,
+"2004] 天然lacプロモーターのbistability Multistability in the lactose utilization network of Escherichia coli",
+"[2004] Multistability in th.pdf"
+],
+[
+"pos",
+"betsuno",
+29,
+"2005] 同心円パターンA synthetic multicellular system for programmed pattern formation",
+"[2005] A synthetic multicel.pdf"
+],
+[
+"pos",
+"betsuno",
+30,
+"2006] AHL crosstalk 防ぐDual selection enhances the signaling specificity of a variant of the quorum-sen",
+"[2006] Dual selection enhan.pdf"
+],
+[
+"pos",
+"betsuno",
+33,
+"2007] Noise-induced switches in",
+"[2007] Noise-induced switches in.pdf"
+],
+[
+"pos",
+"betsuno",
+34,
+"2008] Box1にトポロジー　ロトカヴォルテラ　うさぎとキツネA synthetic Escherichia",
+"[2008] A synthetic Escherichia.pdf"
+],
+[
+"pos",
+"betsuno",
+37,
+"2008] チャンバー間接続実験と数式　ただし天然微生物Defined spatial structure",
+"[2008] Defined spatial structure.pdf"
+],
+[
+"pos",
+"betsuno",
+38,
+"2008] 振動細かい解析A fast, robust and tunable synthetic gene oscillator",
+"[2008] A fast, robust and t.pdf"
+],
+[
+"pos",
+"betsuno",
+39,
+"2009] 遺伝子回路はsups1にSimpson's Paradox in a Synthetic Microbial System",
+"[2009] Simpson's Paradox in.pdf"
+],
+[
+"pos",
+"betsuno",
+42,
+"2010] ahl振動同期　波動砲A synchronized quorum of genetic clocks",
+"[2010] A synchronized quoru.pdf"
+],
+[
+"pos",
+"betsuno",
+43,
+"2011] A sensing array of radically coupled genetic ‘biopixels’",
+"[2011] A sensing array of r.pdf"
+],
+[
+"pos",
+"betsuno",
+46,
+"2011] 引き込みEntrainment of a Population of Synthetic Genetic Oscillators",
+"[2011] Entrainment of a Pop.pdf"
+],
+[
+"pos",
+"betsuno",
+49,
+"2016] 細胞間通信、リレーOrthogonal intercellular signaling",
+"[2016] Orthogonal intercell.pdf"
+],
+[
+"pos",
+"betsuno",
+50,
+"2020] Crisperで回路Multistable and dynamic",
+"[2020] Multistable and dynamic.pdf"
+],
+[
+"pos",
+"betsuno",
+53,
+"2020] Investigating the dynamics",
+"[2020] Investigating the dynamics.pdf"
+],
+[
+"pos",
+"betsuno",
+54,
+"2020] qs振動Inducible cell-to-cell signaling",
+"[2020] Inducible cell-to-cell signaling.pdf"
+],
+[
+"pos",
+"betsuno",
+55,
+"2020] Toward a translationally",
+"[2020] Toward a translationally.pdf"
+],
+[
+"pos",
+"betsuno",
+58,
+"2020] ゾンビサムライMajority sensing in",
+"[2020] Majority sensing in.pdf"
+],
+[
+"pos",
+"betsuno",
+61,
+"2020] モデリングだけだけど重要Integrative Circuit-Host Modeling",
+"[2020] Integrative Circuit-Host Modeling.pdf"
+],
+[
+"pos",
+"betsuno",
+62,
+"2020] 二段チューンで論理ゲートTunable genetic devices",
+"[2020] Tunable genetic devices.pdf"
+],
+[
+"pos",
+"betsuno",
+63,
+"2020] 増殖測度のトグルへの影響、タイムラプスTopology-dependent interference of",
+"[2020] Topology-dependent interference of.pdf"
+],
+[
+"pos",
+"betsuno",
+64,
+"2020]中川さんライバル　くさび図カタストロフィー理論　Controlling spatiotemporal pattern",
+"[2020] Controlling spatiotemporal pattern.pdf"
+],
+[
+"pos",
+"betsuno",
+65,
+"2021] Winner-takes-all resource competition",
+"[2021] Winner-takes-all resource competition.pdf"
+],
+[
+"pos",
+"22011tsuika",
+2,
+"2011] 川邊　ストライプパターンiGEM_Sequential Establishment of Stripe Patterns in an Expanding Cell Population",
+"[2011] Sequential Establish.pdf"
+],
+[
+"pos",
+"22011tsuika",
+4,
+"2017] 武田ODEモデルhalf rule_Interrogating the topological",
+"[2017] Interrogating the topological.pdf"
+],
+[
+"pos",
+"22011tsuika",
+5,
+"2017] 藤岡　細胞内toefoldスイッチ論理ゲートComplex cellular logic computation using ribocomputing devices",
+"[2017] Complex cellular log.pdf"
+],
+[
+"pos",
+"22011tsuika",
+8,
+"2018] 遺伝子　川邊　無細胞QSその２Synthetic cells produce",
+"[2018] Synthetic cells produce.pdf"
+],
+[
+"pos",
+"22011tsuika",
+11,
+"2018] 遺伝子　武田　大腸菌確率的チューリングパターンStochastic Turing patterns",
+"[2018] Stochastic Turing patterns.pdf"
+],
+[
+"pos",
+"22011tsuika",
+12,
+"2018] 遺伝子　秋葉　isogridでLuxLasクロストークProgrammed hierarchical patterning of bacterial populations",
+"[2018] Programmed hierarchi.pdf"
+],
+[
+"pos",
+"22011tsuika",
+15,
+"2020] 遺伝子　秋葉　細胞間通信総整理De novo design of an intercellular signaling toolbox for multi-channel cell-cell",
+"[2020] De novo design of an.pdf"
+],
+[
+"pos",
+"22011tsuika",
+18,
+"2020] 遺伝子　西田 腸内細菌遺伝子回路Genetic circuit design automation for the gut resident species Bacteroides theta",
+"[2020] Genetic circuit desi.pdf"
+],
+[
+"pos",
+"22011tsuika",
+19,
+"2021] Emergent Bistable Switches",
+"[2021] Emergent Bistable Switches.pdf"
+],
+[
+"pos",
+"22011tsuika",
+20,
+"2021] Oscillations governed by",
+"[2021] Oscillations governed by.pdf"
+],
+[
+"pos",
+"22011tsuika",
+24,
+"2021] 奥田_多細胞でパーセプトロンを構築Synthetic neural-like computing in microbial consortia for pattern recognition",
+"[2021] Synthetic neural-lik.pdf"
+],
+[
+"neg",
+"furei_letter",
+2,
+"[2012] In Vivo Gene Expression Dynamics of Tumor-Targeted Bacteria",
+"[2012] In Vivo Gene.pdf"
+],
+[
+"neg",
+"furei_letter",
+3,
+"[2012] Stable Maintenance of Multiple Plasmids in E. coli Using a Single Selective Marker",
+"[2012] Stable Maintenance of.pdf"
+],
+[
+"neg",
+"furei_letter",
+6,
+"[2013] Controlling Mammalian Gene Expression by Allosteric Hepatitis Delta Virus Ribozymes",
+"[2013] Controlling Mammalian Gene.pdf"
+],
+[
+"neg",
+"furei_letter",
+9,
+"[2013] Modular Design of a Synthetic Payload Delivery Device",
+"[2013] Modular Design of.pdf"
+],
+[
+"neg",
+"furei_letter",
+12,
+"[2015] DNA-Directed Control of Enzyme Inhibitor Complex Formation A Modular Approach to Reversibly Switch E",
+"[2015] DNA-Directed Control of.pdf"
+],
+[
+"neg",
+"furei_letter",
+15,
+"[2015] Engineering and Characterization of New LOV-Based Fluorescent Proteins from Chlamydomonas reinhardti",
+"[2015] Engineering and Characterization.pdf"
+],
+[
+"neg",
+"furei_letter",
+19,
+"[2015] Rationally Designed MicroRNA-Based Genetic Classifiers Target Specific Neurons in the Brain",
+"[2015] Rationally Designed MicroRNA-Based.pdf"
+],
+[
+"neg",
+"furei_letter",
+22,
+"[2016] Controlling Central Carbon Metabolism for Improved Pathway Yields in Saccharomyces cerevisiae",
+"[2016] Controlling Central Carbon.pdf"
+],
+[
+"neg",
+"furei_letter",
+25,
+"[2016] Design and Assembly of DNA Sequence Libraries for Chromosomal Insertion in Bacteria Based on a Set o",
+"[2016] Design and Assembly.pdf"
+],
+[
+"neg",
+"furei_letter",
+28,
+"[2016] Effect of Genome Position on Heterologous Gene Expression in Bacillus subtilis An Unbiased Analysis",
+"[2016] Effect of Genome.pdf"
+],
+[
+"neg",
+"furei_letter",
+31,
+"[2016] Repurposing a Prokaryotic Toxin-Antitoxin System for the Selective Killing of Oncogenically Stressed",
+"[2016] Repurposing a Prokaryotic.pdf"
+],
+[
+"neg",
+"furei_letter",
+34,
+"[2017] A DNA Bubble-Mediated Gene Regulation System Based on Thrombin-Bound DNA Aptamers",
+"[2017] A DNA Bubble-Mediated.pdf"
+],
+[
+"neg",
+"furei_letter",
+37,
+"[2017] Adoption of the Q Transcriptional System for Regulating Gene Expression in Stem Cells",
+"[2017] Adoption of the.pdf"
+],
+[
+"neg",
+"furei_letter",
+40,
+"[2017] An Engineered Optogenetic Switch for Spatiotemporal Control of Gene Expression, Cell Differentiation",
+"[2017] An Engineered Optogenetic.pdf"
+],
+[
+"neg",
+"furei_letter",
+43,
+"[2017] Artificial OFF-Riboswitches That Downregulate Internal Ribosome Entry without Hybridization Switches",
+"[2017] Artificial OFF-Riboswitches That.pdf"
+],
+[
+"neg",
+"furei_letter",
+46,
+"[2017] Engineering Iron Responses in Mammalian Cells by Signal-Induced Protein Proximity",
+"[2017] Engineering Iron Responses.pdf"
+],
+[
+"neg",
+"furei_letter",
+49,
+"[2017] Rapid and Scalable Preparation of Bacterial Lysates for Cell-Free Gene Expression",
+"[2017] Rapid and Scalable.pdf"
+],
+[
+"neg",
+"furei_letter",
+52,
+"[2017] Virus-Enabled Optimization and Delivery of the Genetic Machinery for Efficient Unnatural Amino Acid",
+"[2017] Virus-Enabled Optimization and.pdf"
+],
+[
+"neg",
+"furei_letter",
+55,
+"[2018] A Genetically Encoded Protein Polymer for Uranyl Binding and Extraction Based on the SpyTag SpyCatch",
+"[2018] A Genetically Encoded.pdf"
+],
+[
+"neg",
+"furei_letter",
+58,
+"[2018] A Single-Component Optogenetic System Allows Stringent Switch of Gene Expression in Yeast Cells",
+"[2018] A Single-Component Optogenetic.pdf"
+],
+[
+"neg",
+"furei_letter",
+61,
+"[2018] An in Vivo Binding Assay for RNA-Binding Proteins Based on Repression of a Reporter Gene",
+"[2018] An in Vivo.pdf"
+],
+[
+"neg",
+"furei_letter",
+62,
+"[2018] Birth of a Photosynthetic Chassis A MoClo Toolkit Enabling Synthetic Biology in the Microalga Chlamy",
+"[2018] Birth of a.pdf"
+],
+[
+"neg",
+"furei_letter",
+65,
+"[2018] Electric-Field Manipulation of a Compartmentalized Cell-Free Gene Expression Reaction",
+"[2018] Electric-Field Manipulation of.pdf"
+],
+[
+"neg",
+"furei_letter",
+68,
+"[2018] Labeling RNAs in Live Cells Using Malachite Green Aptamer Scaffolds as Fluorescent Probes",
+"[2018] Labeling RNAs in.pdf"
+],
+[
+"neg",
+"furei_letter",
+71,
+"[2018] Mathematical Modeling of RNA-Based Architectures for Closed Loop Control of Gene Expression",
+"[2018] Mathematical Modeling of.pdf"
+],
+[
+"neg",
+"furei_letter",
+74,
+"[2018] Metabolic Feedback Circuits Provide Rapid Control of Metabolite Dynamics",
+"[2018] Metabolic Feedback Circuits.pdf"
+],
+[
+"neg",
+"furei_letter",
+75,
+"[2018] Multiplexed CRISPR-Cas9 Genome Editing and Gene Regulation Using Csy4 in Saccharomyces cerevisiae",
+"[2018] Multiplexed CRISPR-Cas9 Genome.pdf"
+],
+[
+"neg",
+"furei_letter",
+78,
+"[2018] Optogenetic Inhibition of Gαq Protein Signaling Reduces Calcium Oscillation Stochasticity",
+"[2018] Optogenetic Inhibition of.pdf"
+],
+[
+"neg",
+"furei_letter",
+81,
+"[2018] Signal Transduction in Human Cell Lysate via Dynamic RNA Nanotechnology",
+"[2018] Signal Transduction in.pdf"
+],
+[
+"neg",
+"furei_letter",
+84,
+"[2018]バグ Exploring Selective Pressure Trade-Offs for Synthetic Addiction to Extend Metabolite Productive Life",
+"[2018] Exploring Selective Pressure.pdf"
+],
+[
+"neg",
+"furei_letter",
+87,
+"[2019] Amelioration of Diabetes in a Murine Model upon Transplantation of Pancreatic β-Cells with Optogenet",
+"[2019] Amelioration of Diabetes.pdf"
+],
+[
+"neg",
+"furei_letter",
+90,
+"[2019] Building an Inducible T7 RNA Polymerase-T7 Promoter Circuit in Synechocystis sp. PCC6803",
+"[2019] Building an Inducible.pdf"
+],
+[
+"neg",
+"furei_letter",
+93,
+"[2019] Comparison of Integrases Identifies Bxb1-GA Mutant as the Most Efficient Site-Specific Integrase Sys",
+"[2019] Comparison of Integrases.pdf"
+],
+[
+"neg",
+"furei_letter",
+96,
+"[2019] Modular Thermal Control of Protein Dimerization",
+"[2019] Modular Thermal Control.pdf"
+],
+[
+"neg",
+"furei_letter",
+99,
+"[2019] Riboswitch Signal Amplification by Controlling Plasmid Copy Number",
+"[2019] Riboswitch Signal Amplification.pdf"
+],
+[
+"neg",
+"furei_letter",
+102,
+"[2019] Targeted Cancer Cell Killing by Highly Selective miRNA-Triggered Activation of a Prokaryotic Toxin A",
+"[2019] Targeted Cancer Cell.pdf"
+],
+[
+"neg",
+"furei_letter",
+105,
+"[2020] Endogenous p21-Dependent Transgene Control for CHO Cell Engineering",
+"[2020] Endogenous p21-Dependent Transgene.pdf"
+],
+[
+"neg",
+"furei_letter",
+108,
+"[2020] Engineered BRET-Based Biologic Light Sources Enable Spatiotemporal Control over Diverse Optogenetic",
+"[2020] Engineered BRET-Based Biologic.pdf"
+],
+[
+"neg",
+"furei_letter",
+111,
+"[2020] FlopR An Open Source Software Package for Calibration and Normalization of Plate Reader and Flow Cyt",
+"[2020] FlopR An Open.pdf"
+],
+[
+"neg",
+"furei_letter",
+114,
+"[2020] Single-Molecule Kinetics Show DNA Pyrimidine Content Strongly Affects RNADNA and TNADNA Heteroduplex",
+"[2020] Single-Molecule Kinetics Show.pdf"
+],
+[
+"neg",
+"furei_main",
+2,
+"[2012] A Sensitive Switch for Visualizing Natural Gene Silencing in Single Cells",
+"[2012] A Sensitive Switch.pdf"
+],
+[
+"neg",
+"furei_main",
+5,
+"[2012] Automated Design of Genetic Toggle Switches with Predetermined Bistability",
+"[2012] Automated Design of.pdf"
+],
+[
+"neg",
+"furei_main",
+6,
+"[2012] Engineering Integrated Digital Circuits with Allosteric Ribozymes for Scaling up Molecular Computati",
+"[2012] Engineering Integrated Digital.pdf"
+],
+[
+"neg",
+"furei_main",
+9,
+"[2012] ePathBrick A Synthetic Biology Platform for Engineering Metabolic Pathways in E. coli",
+"[2012] ePathBrick A Synthetic.pdf"
+],
+[
+"neg",
+"furei_main",
+12,
+"[2012] Genetic Circuit Performance under Conditions Relevant for Industrial Bioreactors",
+"[2012] Genetic Circuit Performance.pdf"
+],
+[
+"neg",
+"furei_main",
+15,
+"[2013] Analysis and Design of a Genetic Circuit for Dynamic Metabolic Engineering",
+"[2013] Analysis and Design.pdf"
+],
+[
+"neg",
+"furei_main",
+16,
+"[2013] Cell Polarity-Driven Instability Generates Self-Organized, Fractal Patterning of Cell",
+"[2013] Cell Polarity-Driven Instability.pdf"
+],
+[
+"neg",
+"furei_main",
+19,
+"[2013] Engineered Quorum Sensing Using Pheromone-Mediated Cell-to-Cell Communication in Saccharomyces cerev",
+"[2013] Engineered Quorum Sensing.pdf"
+],
+[
+"neg",
+"furei_main",
+22,
+"[2013] Genetic Sensor for Strong Methylating Compounds",
+"[2013] Genetic Sensor for.pdf"
+],
+[
+"neg",
+"furei_main",
+25,
+"[2013] Modularity of Select Riboswitch Expression Platforms Enables Facile Engineering of Novel Genetic Reg",
+"[2013] Modularity of Select.pdf"
+],
+[
+"neg",
+"furei_main",
+28,
+"[2013] Reverse Engineering Validation using a Benchmark Synthetic Gene Circuit in Human Cells",
+"[2013] Reverse Engineering Validation.pdf"
+],
+[
+"neg",
+"furei_main",
+31,
+"[2014] Optimization of a Yeast RNA Interference System for Controlling Gene Expression and Enabling Rapid M",
+"[2014] Optimization of a.pdf"
+],
+[
+"neg",
+"furei_main",
+34,
+"[2014] Regulation of Endogenous Human Gene Expression by Ligand-Inducible TALE Transcription Factors",
+"[2014] Regulation of Endogenous.pdf"
+],
+[
+"neg",
+"furei_main",
+37,
+"[2015] Development of a Synthetic Malonyl-CoA Sensor in Saccharomyces cerevisiae for Intracellular Metaboli",
+"[2015] Development of a.pdf"
+],
+[
+"neg",
+"furei_main",
+40,
+"[2015] Enhancing Bidirectional Electron Transfer of Shewanella oneidensis by a Synthetic Flavin Pathway",
+"[2015] Enhancing Bidirectional Electron.pdf"
+],
+[
+"neg",
+"furei_main",
+43,
+"[2015] Gene Expression Platform for Synthetic Biology in the Human Pathogen Streptococcus pneumoniae",
+"[2015] Gene Expression Platform.pdf"
+],
+[
+"neg",
+"furei_main",
+46,
+"[2015] Memory and Combinatorial Logic Based on DNA Inversions Dynamics and Evolutionary Stability",
+"[2015] Memory and Combinatorial.pdf"
+],
+[
+"neg",
+"furei_main",
+47,
+"[2015] Meta-Stochastic Simulation of Biochemical Models for Systems and Synthetic Biology",
+"[2015] Meta-Stochastic Simulation of.pdf"
+],
+[
+"neg",
+"furei_main",
+50,
+"[2015] Polymerase Chain Reaction on a Viral Nanoparticle",
+"[2015] Polymerase Chain Reaction.pdf"
+],
+[
+"neg",
+"furei_main",
+53,
+"[2015] Probabilistic Analysis of Localized DNA Hybridization Circuits",
+"[2015] Probabilistic Analysis of.pdf"
+],
+[
+"neg",
+"furei_main",
+56,
+"[2015] Short Synthetic Terminators for Improved Heterologous Gene Expression in Yeast",
+"[2015] Short Synthetic Terminators.pdf"
+],
+[
+"neg",
+"furei_main",
+59,
+"[2015] Synthetic Biology Toolbox for Controlling Gene Expression in the Cyanobacterium Synechococcus sp. st",
+"[2015] Synthetic Biology Toolbox.pdf"
+],
+[
+"neg",
+"furei_main",
+62,
+"[2015] Tn7-Based Device for Calibrated Heterologous Gene Expression in Pseudomonas putida",
+"[2015] Tn7-Based Device for.pdf"
+],
+[
+"neg",
+"furei_main",
+65,
+"[2016] A Cell Cell Communication-Based Screening System for Novel Microbes with Target Enzyme Activities",
+"[2016] A Cell Cell.pdf"
+],
+[
+"neg",
+"furei_main",
+68,
+"[2016] A Living Eukaryotic Autocementation Kit from Surface Display of Silica Binding Peptides on Yarrowia",
+"[2016] A Living Eukaryotic.pdf"
+],
+[
+"neg",
+"furei_main",
+71,
+"[2016] An Orthogonal Permease Inducer Repressor Feedback Loop Shows Bistability",
+"[2016] An Orthogonal Permease.pdf"
+],
+[
+"neg",
+"furei_main",
+72,
+"[2016] Automatic Control of Gene Expression in Mammalian Cells",
+"[2016] Automatic Control of.pdf"
+],
+[
+"neg",
+"furei_main",
+75,
+"[2016] Biosensing Vibrio cholerae with Genetically Engineered Escherichia coli",
+"[2016] Biosensing Vibrio cholerae.pdf"
+],
+[
+"neg",
+"furei_main",
+76,
+"[2016] Cell Cell Communication in Yeast Using Auxin Biosynthesis and Auxin Responsive CRISPR Transcription",
+"[2016] Cell Cell Communication.pdf"
+],
+[
+"neg",
+"furei_main",
+79,
+"[2016] Cell-Free Mixing of Escherichia coli Crude Extracts to Prototype and Rationally Engineer High-Titer",
+"[2016] Cell-Free Mixing of.pdf"
+],
+[
+"neg",
+"furei_main",
+82,
+"[2016] Construction and Characterization of a Synthetic MicroRNA Cluster for Multiplex RNA Interference in",
+"[2016] Construction and Characterization.pdf"
+],
+[
+"neg",
+"furei_main",
+85,
+"[2016] Development of a Synthetic Oxytetracycline-Inducible Expression System for Streptomycetes Using de N",
+"[2016] Development of a.pdf"
+],
+[
+"neg",
+"furei_main",
+88,
+"[2016] Development of Design Rules for Reliable Antisense RNA Behavior in E. coli",
+"[2016] Development of Design.pdf"
+],
+[
+"neg",
+"furei_main",
+91,
+"[2016] Developmental Design of Synthetic Bacterial Architectures by Morphogenetic Engineering",
+"[2016] Developmental Design of.pdf"
+],
+[
+"neg",
+"furei_main",
+94,
+"[2016] Efflux Pump Control Alters Synthetic Gene Circuit Function",
+"[2016] Efflux Pump Control.pdf"
+],
+[
+"neg",
+"furei_main",
+97,
+"[2016] Flexible and Versatile Strategy for the Construction of Large Biochemical Pathways",
+"[2016] Flexible and Versatile.pdf"
+],
+[
+"neg",
+"furei_main",
+100,
+"[2016] Flux Control at the Malonyl-CoA Node through Hierarchical Dynamic Pathway Regulation in Saccharomyce",
+"[2016] Flux Control at.pdf"
+],
+[
+"neg",
+"furei_main",
+103,
+"[2016] Identifying Regulatory Changes to Facilitate Nitrogen Fixation in the Nondiazotroph Synechocystis sp",
+"[2016] Identifying Regulatory Changes.pdf"
+],
+[
+"neg",
+"furei_main",
+106,
+"[2016] In Vivo Real-Time Control of Gene Expression A Comparative Analysis of Feedback Control Strategies i",
+"[2016] In Vivo Real-Time.pdf"
+],
+[
+"neg",
+"furei_main",
+109,
+"[2016] Metabolic Engineering of Pseudomonas putida KT2440 for Complete Mineralization of Methyl Parathion a",
+"[2016] Metabolic Engineering of.pdf"
+],
+[
+"neg",
+"furei_main",
+112,
+"[2016] Molecular Buffers Permit Sensitivity Tuning and Inversion of Riboswitch Signals",
+"[2016] Molecular Buffers Permit.pdf"
+],
+[
+"neg",
+"furei_main",
+113,
+"[2016] Permutation Machines",
+"[2016] Permutation Machine.pdf"
+],
+[
+"neg",
+"furei_main",
+116,
+"[2016] Protein Synthesis in Coupled and Uncoupled Cell-Free Prokaryotic Gene Expression Systems",
+"[2016] Protein Synthesis in.pdf"
+],
+[
+"neg",
+"furei_main",
+119,
+"[2016] Quantitative Analyses of Core Promoters Enable Precise Engineering of Regulated Gene Expression in M",
+"[2016] Quantitative Analyses of.pdf"
+],
+[
+"neg",
+"furei_main",
+120,
+"[2016] The All E. coli TX-TL Toolbox 2.0 A Platform for Cell-Free Synthetic Biology",
+"[2016] The All E..pdf"
+],
+[
+"neg",
+"furei_main",
+123,
+"[2016] Transcriptomics-Guided Design of Synthetic Promoters for a Mammalian System",
+"[2016] Transcriptomics-Guided Design of.pdf"
+],
+[
+"neg",
+"furei_main",
+126,
+"[2017] A Fluorescent Split Aptamer for Visualizing RNA RNA Assembly In Vivo",
+"[2017] A Fluorescent Split.pdf"
+],
+[
+"neg",
+"furei_main",
+129,
+"[2017] A Modular High-Throughput In Vivo Screening Platform Based on Chimeric Bacterial Receptors",
+"[2017] A Modular High-Throughput.pdf"
+],
+[
+"neg",
+"furei_main",
+132,
+"[2017] A Modular Toolkit for Generating Pichia pastoris Secretion Libraries",
+"[2017] A Modular Toolkit.pdf"
+],
+[
+"neg",
+"furei_main",
+135,
+"[2017] AGOS A Plug-and-Play Method for the Assembly of Artificial Gene Operons into Functional Biosynthetic",
+"[2017] AGOS A Plug-and-Play.pdf"
+],
+[
+"neg",
+"furei_main",
+138,
+"[2017] Cell-Free Translation Is More Variable than Transcription",
+"[2017] Cell-Free Translation Is.pdf"
+],
+[
+"neg",
+"furei_main",
+141,
+"[2017] Chemical Reaction Networks for Computing Polynomials",
+"[2017] Chemical Reaction Networks.pdf"
+],
+[
+"neg",
+"furei_main",
+144,
+"[2017] CRISPRi sRNA Transcriptional Translational Regulation of Extracellular Electron Transfer in Shewanel",
+"[2017] CRISPRi sRNA Transcriptional.pdf"
+],
+[
+"neg",
+"furei_main",
+147,
+"[2017] Deconvolution of Gene Expression Noise into Spatial Dynamics of Transcription Factor Promoter Interp",
+"[2017] Deconvolution of Gene.pdf"
+],
+[
+"neg",
+"furei_main",
+150,
+"[2017] Design and Experimental Validation of Small Activating RNAs Targeting an Exogenous Promoter in Human",
+"[2017] Design and Experimental.pdf"
+],
+[
+"neg",
+"furei_main",
+153,
+"[2017] Design of a Toolbox of RNA Thermometers",
+"[2017] Design of a.pdf"
+],
+[
+"neg",
+"furei_main",
+156,
+"[2017] Development of a CHO-Based Cell-Free Platform for Synthesis of Active Monoclonal Antibodies",
+"[2017] Development of a.pdf"
+],
+[
+"neg",
+"furei_main",
+159,
+"[2017] Endoribonuclease-Based Two-Component Repressor Systems for Tight Gene Expression Control in Plants",
+"[2017] Endoribonuclease-Based Two-Component Repressor.pdf"
+],
+[
+"neg",
+"furei_main",
+162,
+"[2017] Engineered Photoactivatable Genetic Switches Based on the Bacterium Phage T7 RNA Polymerase",
+"[2017] Engineered Photoactivatable Genetic.pdf"
+],
+[
+"neg",
+"furei_main",
+165,
+"[2017] Engineering Modular Biosensors to Confer Metabolite-Responsive Regulation of Transcription",
+"[2017] Engineering Modular Biosensors.pdf"
+],
+[
+"neg",
+"furei_main",
+168,
+"[2017] Experimentally Validated Model Enables Debottlenecking of in Vitro Protein Synthesis and Identifies",
+"[2017] Experimentally Validated Model.pdf"
+],
+[
+"neg",
+"furei_main",
+171,
+"[2017] Extracellular Self-Assembly of Functional and Tunable Protein Conjugates from Bacillus subtilis",
+"[2017] Extracellular Self-Assembly of.pdf"
+],
+[
+"neg",
+"furei_main",
+174,
+"[2017] Genome-Wide Abolishment of Mobile Genetic Elements Using Genome Shuffling and CRISPR-Cas-Assisted MA",
+"[2017] Genome-Wide Abolishment of.pdf"
+],
+[
+"neg",
+"furei_main",
+177,
+"[2017] Maltose Utilization as a Novel Selection Strategy for Continuous Evolution of Microbes with Enhanced",
+"[2017] Maltose Utilization as.pdf"
+],
+[
+"neg",
+"furei_main",
+180,
+"[2017] Measurement of In Vivo Protein Binding Affinities in a Signaling Network with Mass Spectrometry",
+"[2017] Measurement of In.pdf"
+],
+[
+"neg",
+"furei_main",
+181,
+"[2017] Multiplexing Engineered Receptors for Multiparametric Evaluation of Environmental Ligands",
+"[2017] Multiplexing Engineered Receptors.pdf"
+],
+[
+"neg",
+"furei_main",
+182,
+"[2017] Nanopore Logic Operation with DNA to RNA Transcription in a Droplet System",
+"[2017] Nanopore Logic Operation.pdf"
+],
+[
+"neg",
+"furei_main",
+185,
+"[2017] New Orthogonal Transcriptional Switches Derived from Tet Repressor Homologues for Saccharomyces cere",
+"[2017] New Orthogonal Transcriptional.pdf"
+],
+[
+"neg",
+"furei_main",
+188,
+"[2017] Rational Modular RNA Engineering Based on In Vivo Profiling of Structural Accessibility",
+"[2017] Rational Modular RNA.pdf"
+],
+[
+"neg",
+"furei_main",
+191,
+"[2017] Reprogramming the Transcriptional Response to Hypoxia with a Chromosomally Encoded Cyclic Peptide HI",
+"[2017] Reprogramming the Transcriptional.pdf"
+],
+[
+"neg",
+"furei_main",
+194,
+"[2017] Repurposing a Two-Component System-Based Biosensor for the Killing of Vibrio cholerae",
+"[2017] Repurposing a Two-Component.pdf"
+],
+[
+"neg",
+"furei_main",
+195,
+"[2017] Riboswitch-Based Reversible Dual Color Sensor",
+"[2017] Riboswitch-Based Reversible Dual.pdf"
+],
+[
+"neg",
+"furei_main",
+198,
+"[2017] ROC’n’Ribo Characterizing a Riboswitching Expression System by Modeling Single-Cell Data",
+"[2017] ROC窶冢窶儚ibo Characterizing a.pdf"
+],
+[
+"neg",
+"furei_main",
+201,
+"[2017] Selective Inactivation of Functional RNAs by Ribozyme-Catalyzed Covalent Modification",
+"[2017] Selective Inactivation of.pdf"
+],
+[
+"neg",
+"furei_main",
+204,
+"[2017] Short Synthetic Terminators for Assembly of Transcription Units in Vitro and Stable Chromosomal Inte",
+"[2017] Short Synthetic Terminators.pdf"
+],
+[
+"neg",
+"furei_main",
+207,
+"[2017] Simbiotics A Multiscale Integrative Platform for 3D Modeling of Bacterial Populations",
+"[2017] Simbiotics A Multiscale.pdf"
+],
+[
+"neg",
+"furei_main",
+210,
+"[2017] The Impact of Chromatin Dynamics on Cas9-Mediated Genome Editing in Human Cells",
+"[2017] The Impact of.pdf"
+],
+[
+"neg",
+"furei_main",
+213,
+"[2017] バグOptimization of Heavy Metal Sensors Based on Transcription Factors and Cell-Free Expression Systems",
+"[2017] Optimization of Heavy.pdf"
+],
+[
+"neg",
+"furei_main",
+216,
+"[2018] A Modular Receptor Platform To Expand the Sensing Repertoire of Bacteria",
+"[2018] A Modular Receptor.pdf"
+],
+[
+"neg",
+"furei_main",
+219,
+"[2018] A Split Transcriptional Repressor That Links Protein Solubility to an Orthogonal Genetic Circuit",
+"[2018] A Split Transcriptional.pdf"
+],
+[
+"neg",
+"furei_main",
+222,
+"[2018] A System for Gene Expression Noise Control in Yeast",
+"[2018] A System for.pdf"
+],
+[
+"neg",
+"furei_main",
+225,
+"[2018] A Workflow for In Vivo Evaluation of Candidate Inputs and Outputs for Cell Classifier Gene Circuits",
+"[2018] A Workflow for.pdf"
+],
+[
+"neg",
+"furei_main",
+228,
+"[2018] Engineering a Glucosamine-6-phosphate Responsive glmS Ribozyme Switch Enables Dynamic Control of Met",
+"[2018] Engineering a Glucosamine-6-phosphate.pdf"
+],
+[
+"neg",
+"furei_main",
+231,
+"[2018] New Intracellular Shikimic Acid Biosensor for Monitoring Shikimate Synthesis in Corynebacterium glut",
+"[2018] New Intracellular Shikimic.pdf"
+],
+[
+"neg",
+"furei_main",
+234,
+"[2020] バグCRISPR-Powered DNA Computing and Digital Display",
+"[2020] CRISPR-Powered DNA Computing.pdf"
+],
+[
+"neg",
+"furei_genomu",
+2,
+"[2018] Bacterial Genome Editing",
+"[2018] Bacterial Genome Editing.pdf"
+],
+[
+"neg",
+"furei_genomu",
+5,
+"[2020] 論理回路あるけど違うA Synthetic Genetic",
+"[2020] A Synthetic Genetic.pdf"
+],
+[
+"neg",
+"furei_genomu",
+8,
+"[2021] Yeast Synthetic Minimal",
+"[2021] Yeast Synthetic Minimal.pdf"
+],
+[
+"neg",
+"furei_genomu",
+11,
+"[2021]大腸菌ゲノム組込み The pIT5 Plasmid",
+"[2021] The pIT5 Plasmid.pdf"
+],
+[
+"neg",
+"furei_jikken",
+2,
+"[2012] An in vitro",
+"[2012] An in vitro.pdf"
+],
+[
+"neg",
+"furei_jikken",
+5,
+"[2015] A Low Cost, Customizable Turbidostat for Use in Synthetic Circuit Characterization",
+"[2015] A Low Cost,.pdf"
+],
+[
+"neg",
+"furei_jikken",
+8,
+"[2017] Orthogonal Ribosome Biofirewal",
+"[2017] Orthogonal Ribosome Biofirewal.pdf"
+],
+[
+"neg",
+"furei_jikken",
+11,
+"[2017] Synthetic Biogenesis of Bacterial Amyloid Nanomaterials with Tunable Inorganic Organic Interfaces an",
+"[2017] Synthetic Biogenesis of.pdf"
+],
+[
+"neg",
+"furei_jikken",
+14,
+"[2017] tRNA Evolving Orthogonal Suppressor",
+"[2017] Evolving Orthogonal Suppressor.pdf"
+],
+[
+"neg",
+"furei_jikken",
+17,
+"[2017] Ultrasensitive Scaffold-Dependent Protease Sensors with Large Dynamic Range",
+"[2017] Ultrasensitive Scaffold-Dependent Protease.pdf"
+],
+[
+"neg",
+"furei_jikken",
+20,
+"[2017] シアノ　久堀Designing Synthetic Flexible",
+"[2017] Designing Synthetic Flexible.pdf"
+],
+[
+"neg",
+"furei_jikken",
+23,
+"[2017] 重金属吸着A Synthetic Circuit",
+"[2017] A Synthetic Circuit.pdf"
+],
+[
+"neg",
+"furei_jikken",
+26,
+"[2017]流体デバイス Single-Cell Microfluidics to Study the Effects of Genome Deletion on Bacterial Growth Behavior",
+"[2017] Single-Cell Microfluidics to.pdf"
+],
+[
+"neg",
+"furei_jikken",
+29,
+"[2018] Antibody-Based Fusion Proteins",
+"[2018] Antibody-Based Fusion Proteins.pdf"
+],
+[
+"neg",
+"furei_jikken",
+32,
+"[2018] Artificial Mating-Type Conversion",
+"[2018] Artificial Mating-Type Conversion.pdf"
+],
+[
+"neg",
+"furei_jikken",
+35,
+"[2018] Development of Cell-Based",
+"[2018] Development of Cell-Based.pdf"
+],
+[
+"neg",
+"furei_jikken",
+38,
+"[2018] Establishing a Cell-Free",
+"[2018] Establishing a Cell-Free.pdf"
+],
+[
+"neg",
+"furei_jikken",
+41,
+"[2018] Optogenetics Manipulation Enables Prevention of Biofilm Formation of Engineered Pseudomonas aerugino",
+"[2018] Optogenetics Manipulation Enables.pdf"
+],
+[
+"neg",
+"furei_jikken",
+44,
+"[2018] Self-Adjusting Cytokine Neutralizer",
+"[2018] Self-Adjusting Cytokine Neutralizer.pdf"
+],
+[
+"neg",
+"furei_jikken",
+47,
+"[2018] Sp6polアプタマーで制御Dynamic Control of",
+"[2018] Dynamic Control of.pdf"
+],
+[
+"neg",
+"furei_jikken",
+50,
+"[2018] Synthesizing a Genetic",
+"[2018] Synthesizing a Genetic.pdf"
+],
+[
+"neg",
+"furei_jikken",
+53,
+"[2018] ガスレポーター　Ratiometric Gas Reporting",
+"[2018] Ratiometric Gas Reporting.pdf"
+],
+[
+"neg",
+"furei_jikken",
+56,
+"[2018] シアノ成長コントロールTargeted Repression of",
+"[2018] Targeted Repression of.pdf"
+],
+[
+"neg",
+"furei_jikken",
+59,
+"[2018] バイオフィルムをプリンターでするPrinting of Patterned",
+"[2018] Printing of Patterned,.pdf"
+],
+[
+"neg",
+"furei_jikken",
+62,
+"[2018] 光遺伝学改良Biosynthesis of Orthogonal",
+"[2018] Biosynthesis of Orthogonal.pdf"
+],
+[
+"neg",
+"furei_jikken",
+65,
+"[2018] 哺乳セルフリー　小分子変動 NMR でみるDeCell-Free Protein Synthesis",
+"[2018] Cell-Free Protein Synthesis.pdf"
+],
+[
+"neg",
+"furei_jikken",
+68,
+"[2018] 新井さん　ブロックSelf-Assembling Supramolecular Nanostructures",
+"[2018] Self-Assembling Supramolecular Nanostructures.pdf"
+],
+[
+"neg",
+"furei_jikken",
+71,
+"[2018] 無細胞反応条件最適化High-Throughput Optimization Cycle",
+"[2018] High-Throughput Optimization Cycle.pdf"
+],
+[
+"neg",
+"furei_jikken",
+74,
+"[2018] 磁場で細胞運動Genetically Encoded Circuit",
+"[2018] Genetically Encoded Circuit.pdf"
+],
+[
+"neg",
+"furei_jikken",
+77,
+"[2018] 菌内酸素を消す　カウンター分子使うModulation of Intracellular",
+"[2018] Modulation of Intracellular.pdf"
+],
+[
+"neg",
+"furei_jikken",
+80,
+"[2019] Defensive Function of",
+"[2019] Defensive Function of.pdf"
+],
+[
+"neg",
+"furei_jikken",
+83,
+"[2019] Osmolyte-Enhanced Protein Synthesis",
+"[2019] Osmolyte-Enhanced Protein Synthesis.pdf"
+],
+[
+"neg",
+"furei_jikken",
+86,
+"[2019] Phage-Assisted Evolution of",
+"[2019] Phage-Assisted Evolution of.pdf"
+],
+[
+"neg",
+"furei_jikken",
+89,
+"[2019] Reash Spinach PERSIA for Direct",
+"[2019] PERSIA for Direct.pdf"
+],
+[
+"neg",
+"furei_jikken",
+92,
+"[2019] 前田さん人工細胞Gene Expression in",
+"[2019] Gene Expression in.pdf"
+],
+[
+"neg",
+"furei_jikken",
+95,
+"[2019] 細胞内での位置込み発現sim A Model for",
+"[2019] A Model for.pdf"
+],
+[
+"neg",
+"furei_jikken",
+98,
+"[2019] 表面タンパク発現　必要な時にtevで切って出すA Self-Actuated Cellular",
+"[2019] A Self-Actuated Cellular.pdf"
+],
+[
+"neg",
+"furei_jikken",
+101,
+"[2019] 連続培養でもライブラリ多様性維持An Accessible Continuous-Culture",
+"[2019] An Accessible Continuous-Culture.pdf"
+]
+]

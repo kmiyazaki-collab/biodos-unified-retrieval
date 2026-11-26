@@ -1,0 +1,1780 @@
+{
+ "networks": [
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 23,
+   "system": "toggle",
+   "title": "[2018] An Optimized Bistable (トグル)",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 27,
+   "system": "toggle",
+   "title": "[2019] Intracellular Noise Level",
+   "core": {
+    "TetR>LacI": "rep",
+    "LacI>TetR": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 38,
+   "system": "toggle",
+   "title": "[2020] Balancing Cell Populations",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 11,
+   "system": "toggle",
+   "title": "[2017] A Glucose-Sensing Toggle Switch",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 61,
+   "system": "toggle",
+   "title": "[2020] Integrative Circuit-Host Modeling",
+   "core": {
+    "CI>LacI": "rep",
+    "LacI>CI": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 63,
+   "system": "toggle",
+   "title": "[2020] Topology-dependent interference of growth feedback",
+   "core": {
+    "T1>T2": "rep",
+    "T2>T1": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 50,
+   "system": "toggle",
+   "title": "[2020] Multistable and dynamic CRISPRi-based circuits",
+   "core": {
+    "N1>N2": "rep",
+    "N2>N1": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 19,
+   "system": "toggle",
+   "title": "[2004] Design of genetic networks with specified functions",
+   "core": {
+    "a>b": "rep",
+    "b>a": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 33,
+   "system": "mutinh",
+   "title": "[2021] Potential Landscapes, Bifurcations (相互抑制ループ)",
+   "core": {
+    "A>B": "rep",
+    "B>A": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 10,
+   "system": "oscillator",
+   "title": "[2003] Development of genetic circuitry (振動器側)",
+   "core": {
+    "NRI>LacI": "act",
+    "LacI>NRI": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "2節点 活性化-抑制ループ",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 65,
+   "system": "cbs",
+   "title": "[2021] Winner-takes-all resource competition",
+   "core": {
+    "M1>M2": "act",
+    "M2>M1": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "2節点相互活性化",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 7,
+   "system": "cffl",
+   "title": "[2003] The Coherent Feedforward Loop",
+   "core": {
+    "X>Y": "act",
+    "X>Z": "act",
+    "Y>Z": "act"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "コヒーレントFFL(型1)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 41,
+   "system": "cffl",
+   "title": "[2021] Cell-Free Characterization of CFFL",
+   "core": {
+    "X>Y": "act",
+    "X>Z": "act",
+    "Y>Z": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "コヒーレントFFL(型1)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 22,
+   "system": "iffl",
+   "title": "[2004] Spatiotemporal control of gene expression (パルス発生)",
+   "core": {
+    "X>Y": "act",
+    "X>Z": "act",
+    "Y>Z": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "不整合FFL(型1)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 50,
+   "system": "iffl",
+   "title": "[2020] Multistable and dynamic CRISPRi (縞状IFFL)",
+   "core": {
+    "X>Y": "act",
+    "X>Z": "act",
+    "Y>Z": "rep"
+   },
+   "informative": true,
+   "confidence": "低",
+   "motif": "不整合FFL(型1)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 4,
+   "system": "cascade",
+   "title": "[2003] Response Delays and the Structure of Transcription Networks",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>GFP": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "抑制の連鎖",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 2,
+   "system": "cascade",
+   "title": "[2012] E. coli Cell-Free Expression Toolbox",
+   "core": {
+    "s70>s28": "act",
+    "s28>GFP": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "活性化の連鎖",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 14,
+   "system": "and",
+   "title": "[2017] Autoinduced AND Gate",
+   "core": {
+    "QS>HrpR": "act",
+    "SP>HrpS": "act",
+    "HrpR>Out": "act",
+    "HrpS>Out": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "AND型論理ゲート",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 5,
+   "system": "toggle",
+   "title": "[2012] Automated Design of Genetic Toggle Switches",
+   "core": {
+    "CI>CI434": "rep",
+    "CI434>CI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 53,
+   "system": "toggle",
+   "title": "[2021] An Automated Tabletop (トグル)",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 10,
+   "system": "toggle",
+   "title": "[2016] A Synthetic Multicellular Memory Device",
+   "core": {
+    "A>B": "rep",
+    "B>A": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "2節点相互抑制(2株)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 38,
+   "system": "cascade",
+   "title": "[2020] Two Completely Orthogonal QS (遅延カスケード)",
+   "core": {
+    "Tra>Las": "act",
+    "Las>RFP": "act"
+   },
+   "informative": true,
+   "confidence": "低",
+   "motif": "活性化の連鎖",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 13,
+   "system": "toggle",
+   "title": "[2017] A Tug-of-War Mechanism for Pattern Formation in a Genetic Network",
+   "core": {
+    "u>v": "rep",
+    "v>u": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 16,
+   "system": "sigma",
+   "title": "[2017] An Orthogonal Multi-input",
+   "core": {
+    "sigma>GFP": "act",
+    "antisigma>sigma": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.82
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 11,
+   "system": "oscillator",
+   "title": "[2016] Marching along to",
+   "core": {
+    "LacI>AraC": "rep",
+    "LacI>GFP": "rep",
+    "AraC>LacI": "act",
+    "AraC>GFP": "act"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 6,
+   "system": "two-gene",
+   "title": "[2015] Distributed Classifier Based",
+   "core": {
+    "U>GFP": "rep"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 15,
+   "system": "3-node enumeration",
+   "title": "[2017] Rational Design of",
+   "core": {
+    "A>C": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 71,
+   "system": "permease-inducer-repressor",
+   "title": "[2016] An Orthogonal Permease",
+   "core": {
+    "permease>inducer": "act",
+    "inducer>repressor": "rep",
+    "repressor>permease": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 75,
+   "system": "sensor+inverter",
+   "title": "[2016] Biosensing Vibrio cholerae",
+   "core": {
+    "LuxO>gRNA": "act",
+    "gRNA>GFP": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 88,
+   "system": "ExsA circuit",
+   "title": "[2016] Development of Design",
+   "core": {
+    "ExsA>GFP": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 85,
+   "system": "OtrR inducible",
+   "title": "[2016] Development of a",
+   "core": {
+    "OtrR>otrBp_output": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 94,
+   "system": "NF/NR",
+   "title": "[2016] Efflux Pump Control",
+   "core": {
+    "TetR>pump": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 144,
+   "system": "CRISPRi",
+   "title": "[2017] CRISPRi sRNA Transcriptional",
+   "core": {
+    "dCas9-sgRNA>mtrABC": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 159,
+   "system": "Csy4",
+   "title": "[2017] Endoribonuclease-Based Two-Component",
+   "core": {
+    "Csy4>reporter_mRNA": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 180,
+   "system": "GAL network",
+   "title": "[2017] Measurement of In",
+   "core": {
+    "Gal1p/Gal3p>Gal80p": "rep",
+    "Gal80p>Gal4p": "rep",
+    "Gal4p>GAL80": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 185,
+   "system": "DAPG-Off",
+   "title": "[2017] New Orthogonal Transcriptional",
+   "core": {
+    "PhlF-VP16>target_gene": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 188,
+   "system": "CsrA/CsrB",
+   "title": "[2017] Rational Modular RNA",
+   "core": {
+    "CsrB>CsrA": "rep",
+    "CsrA>GFP": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 198,
+   "system": "ROC/Ribo",
+   "title": "[2017] ROC",
+   "core": {
+    "GEV>gate": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 194,
+   "system": "sense-and-kill",
+   "title": "[2017] Repurposing a Two-Component",
+   "core": {
+    "LuxO>gRNA": "act",
+    "gRNA>lysis_protein": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 219,
+   "system": "split TetR",
+   "title": "[2018] A Split Transcriptional",
+   "core": {
+    "TetR>YFP": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 11,
+   "system": "curli",
+   "title": "[2017] Synthetic Biogenesis of",
+   "core": {
+    "cis-repressing_RNA>csgA": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 228,
+   "system": "ribozyme valve",
+   "title": "[2018] Engineering a Glucosamine-6-phosphate",
+   "core": {
+    "GlcN6P>glmS_ribozyme": "act",
+    "glmS_ribozyme>pfkA": "rep",
+    "glmS_ribozyme>glmM": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 23,
+   "system": "MerR sensor",
+   "title": "[2017] A Synthetic Circuit",
+   "core": {
+    "MerR>curli_operon": "act"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.88
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 20,
+   "system": "positive feedback",
+   "title": "[2017] Designing Synthetic Flexible",
+   "core": {
+    "TetR>gfp/asRNA": "rep",
+    "asRNA>TetR": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 32,
+   "system": "a1-alpha2",
+   "title": "[2018] Artificial Mating-Type Conversion",
+   "core": {
+    "a1-alpha2_complex>hsg": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 1.0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 35,
+   "system": "NO sentinel",
+   "title": "[2018] Development of Cell-Based",
+   "core": {
+    "NsrR>hmp_promoter_output": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 1.0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 77,
+   "system": "AHL-LuxR",
+   "title": "[2018] Modulation of Intracellular",
+   "core": {
+    "LuxR>PluxR_output": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.76
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 44,
+   "system": "NF-kB feedback",
+   "title": "[2018] Self-Adjusting Cytokine Neutralizer",
+   "core": {
+    "NF-kB>synthetic_promoter_outpu": "act",
+    "NF-kB>IkB": "act",
+    "IkB>NF-kB": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 1.0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 18,
+   "system": "riboregulator",
+   "title": "[2018] Quantitative Characterization of",
+   "core": {
+    "Rta>gene": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 1.0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 21,
+   "system": "QS",
+   "title": "[2018] Quantitative Investigation of",
+   "core": {
+    "LuxR>LuxI": "act",
+    "LuxR>GFP": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 1.0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 22,
+   "system": "IFFL",
+   "title": "[2018] Reconfigurable Analog Signal",
+   "core": {
+    "T7RNAP>GFP": "act",
+    "LacI>GFP": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 1.0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 23,
+   "system": "oscillator",
+   "title": "[2018] Sigma Factor-Mediated Tuning",
+   "core": {
+    "sigma28>C1": "act",
+    "C1>sigma28": "rep",
+    "C1>deGFP": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.92
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 31,
+   "system": "cross-repression",
+   "title": "[2019] Designing Spatially Distributed",
+   "core": {
+    "R_A>R_B": "rep",
+    "R_B>R_A": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.89
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 24,
+   "system": "recombinase",
+   "title": "[2019] Inducible Gene Switches",
+   "core": {
+    "FlpO>promoter/CAR": "act"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 1.0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 32,
+   "system": "inducible repressor",
+   "title": "[2019] Modeling Genetic Circuit",
+   "core": {
+    "I>O": "rep"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.96
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 2,
+   "system": "toggle",
+   "title": "[2000] Construction of a genetic toggle switch",
+   "core": {
+    "LacI>cIts": "rep",
+    "cIts>LacI": "rep",
+    "LacI>GFP": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 3,
+   "system": "repressilator",
+   "title": "[2000] A synthetic oscillatory network (repressilator)",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>cI": "rep",
+    "cI>LacI": "rep",
+    "TetR>GFP": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.66
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 13,
+   "system": "autoactivation",
+   "title": "[2003] Prediction and measurement (positive feedback)",
+   "core": {
+    "cI857>GFP": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.66
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 28,
+   "system": "lac positive feedback",
+   "title": "[2004] Multistability in the lactose utilization network",
+   "core": {
+    "TMG>LacYLacY": "act"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.69
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 28,
+   "system": "lac",
+   "title": "[2004] Multistability in the lactose utilization network",
+   "core": {
+    "LacI>Plac-GFP": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.69
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 25,
+   "system": "IMPLIES+inverter",
+   "title": "[2004] Optimizing Genetic Circuits",
+   "core": {
+    "LacI>CI": "rep",
+    "CI>EYFP": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.89
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 29,
+   "system": "band-detect",
+   "title": "[2005] Synthetic multicellular system (band detect)",
+   "core": {
+    "LuxR>CI": "act",
+    "LuxR>LacIM1": "act",
+    "CI>LacI": "rep",
+    "LacI>GFP": "rep",
+    "LacIM1>GFP": "rep",
+    "LuxR>GFP": "act"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.64
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 33,
+   "system": "toggle",
+   "title": "[2007] Noise-induced switches in network systems of the genetic toggle switch",
+   "core": {
+    "LacI>cI": "rep",
+    "cI>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 38,
+   "system": "dual-feedback oscillator",
+   "title": "[2008] A fast, robust and tunable synthetic gene oscillator",
+   "core": {
+    "AraC>LacI": "act",
+    "LacI>AraC": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.94
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 42,
+   "system": "synchronized quorum clock",
+   "title": "[2010] A synchronized quorum of genetic clocks",
+   "core": {
+    "LuxR>luxI_promoter": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.88
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 43,
+   "system": "biopixel",
+   "title": "[2011] A sensing array of radically coupled genetic biopixels",
+   "core": {
+    "LuxR>luxI_promoter": "act",
+    "NDH-2_/_H2O2>luxI_promoter": "act"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.98
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 46,
+   "system": "dual-feedback oscillator (Stricker型)",
+   "title": "[2011] Entrainment of a Population of Synthetic Genetic Oscillators",
+   "core": {
+    "AraC>LacI": "act",
+    "LacI>AraC": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.97
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 55,
+   "system": "dCas9 ring oscillator",
+   "title": "[2020] Toward a translationally independent RNA-based oscillator",
+   "core": {
+    "sgRNA>sgRNA_promoter": "rep"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 53,
+   "system": "AHL receiver",
+   "title": "[2020] Investigating the dynamics of microbial consortia",
+   "core": {
+    "LuxR>RFP": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 53,
+   "system": "two-strain oscillator",
+   "title": "[2020] Investigating the dynamics of microbial consortia",
+   "core": {
+    "activator_strain_C4-HSL_>itself": "act",
+    "3-OHC14-HSL>aiiA_AHLs": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 62,
+   "system": "TES sensor/NOT",
+   "title": "[2020] Tunable genetic devices",
+   "core": {
+    "input_promoter_repressor>output_promoter": "rep"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.79
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 49,
+   "system": "relay/positive feedback",
+   "title": "[2016] Orthogonal intercellular signaling",
+   "core": {
+    "relay_device_A>relay_device_B": "act"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.88
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 2,
+   "system": "density-dependent stripe",
+   "title": "[2011] Sequential Establishment of Stripe Patterns",
+   "core": {
+    "LuxR>cI": "act",
+    "cI>cheZ": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.64
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 11,
+   "system": "Turing activator-inhibitor",
+   "title": "[2018] Stochastic Turing patterns",
+   "core": {
+    "A3OC12HSL/LasR>LasI": "act",
+    "A3OC12HSL/LasR>IC4HSL": "act",
+    "IC4HSL/RhlR>CI": "act",
+    "CI>LasI,_RhlI,_LasR,_RhlR": "rep",
+    "LacI>CI/GFP": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.69
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 5,
+   "system": "toehold switch AND/NOT",
+   "title": "[2017] Complex cellular logic computation using ribocomputing devices",
+   "core": {
+    "trigger_RNA>switch_RNA": "act"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.85
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 5,
+   "system": "mutual activation",
+   "title": "[2013] Noise Attenuation in",
+   "core": {
+    "A>B": "act",
+    "B>A": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 39,
+   "system": "IFFL",
+   "title": "[2020] Assessment of Robustness",
+   "core": {
+    "TetR>GFP": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.87
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 40,
+   "system": "repressilator",
+   "title": "[2020] Single Cell Characterization",
+   "core": {
+    "dCas9-sgRNA>TetR": "rep",
+    "TetR>cI": "rep",
+    "cI>dCas9-sgRNA": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.97
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 27,
+   "system": "CFFL",
+   "title": "[2021] Cell-Free Characterization of",
+   "core": {
+    "sigma28>output": "act",
+    "trigger>output": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.97
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 43,
+   "system": "QS-MTS",
+   "title": "[2021] Design of Synthetic",
+   "core": {
+    "LuxR>LuxI": "act",
+    "LacI>Plux-lacO_output": "rep",
+    "TetR>gltA": "rep"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 27,
+   "system": "cell-free CFFL",
+   "title": "[2021] Cell-Free Characterization of CFFL",
+   "core": {
+    "trigger_RNA>toehold_switch": "act",
+    "σ28>output_RNA/eGFP": "act"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.89
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 15,
+   "system": "RpaR/LuxR relay",
+   "title": "[2020] De novo design of an intercellular signaling toolbox",
+   "core": {
+    "RpaR_系>LuxR_系の_promoter": "act",
+    "LuxR_系>RpaR_系の_promoter": "act"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.71
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 24,
+   "system": "receiver",
+   "title": "[2021] Synthetic neural-like computing in microbial consortia",
+   "core": {
+    "OHC14_+_CinR>Pcin": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.72
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 24,
+   "system": "sender",
+   "title": "[2021] Synthetic neural-like computing in microbial consortia",
+   "core": {
+    "LacI>PlacO": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.72
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 9,
+   "system": "controller",
+   "title": "[2016] Design of a",
+   "core": {
+    "V>X1": "act",
+    "X1>Xl": "act",
+    "Xl>V": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 21,
+   "system": "IFFL type-1",
+   "title": "[2017] The Timing of",
+   "core": {
+    "AraC>LacI": "act",
+    "LacI>YFP": "rep",
+    "AraC>YFP": "act"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 24,
+   "system": "flip-flop",
+   "title": "[2018] A Robust Molecular",
+   "core": {
+    "x1>x2": "rep",
+    "x2>x1": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 25,
+   "system": "two-node oscillator",
+   "title": "[2018] Homogeneous Time Constants",
+   "core": {
+    "p2>r1": "rep",
+    "r1>p1": "act",
+    "p1>r2": "act",
+    "r2>p2": "act"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 26,
+   "system": "toggle",
+   "title": "[2019] Growth Defects and",
+   "core": {
+    "TetR>LacI": "rep",
+    "LacI>TetR": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 26,
+   "system": "repressilator",
+   "title": "[2019] Growth Defects and",
+   "core": {
+    "LacI>TetR": "rep"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 28,
+   "system": "adaptation controller",
+   "title": "[2019] Low-Burden Biological Feedback",
+   "core": {
+    "z>z*": "rep",
+    "z*>z": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.81
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 32,
+   "system": "toggle",
+   "title": "[2020] Optimally Designed Model",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 1.0
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 37,
+   "system": "toggle",
+   "title": "[2021] Toward Full-Stack In",
+   "core": {
+    "LacI>cI": "rep",
+    "cI>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 37,
+   "system": "Q system",
+   "title": "[2017] Adoption of the",
+   "core": {
+    "QF>GFP": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 49,
+   "system": "biosensor",
+   "title": "[2017] Rapid and Scalable",
+   "core": {
+    "MerR>reporter": "act"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 61,
+   "system": "RBP assay",
+   "title": "[2018] An in Vivo",
+   "core": {
+    "RBP>reporter": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 71,
+   "system": "feedback controller",
+   "title": "[2018] Mathematical Modeling of",
+   "core": {
+    "X>target_gene": "act"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 74,
+   "system": "metabolic feedback",
+   "title": "[2018] Metabolic Feedback Circuits",
+   "core": {
+    "TetR>gene": "rep"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 90,
+   "system": "T7 circuit",
+   "title": "[2019] Building an Inducible",
+   "core": {
+    "T7RNAP>GFP": "act"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 2,
+   "system": "double-repression sensor",
+   "title": "[2012] A Sensitive Switch",
+   "core": {
+    "protein>signal2": "rep"
+   },
+   "informative": false,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 15,
+   "system": "QS+toggle",
+   "title": "[2013] Analysis and Design",
+   "core": {
+    "LuxR>LacI": "act",
+    "LacI>cI": "rep",
+    "cI>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 28,
+   "system": "shRNA/morpholino",
+   "title": "[2013] Reverse Engineering Validation",
+   "core": {
+    "shRNA>DsRed": "rep"
+   },
+   "informative": false,
+   "confidence": "高",
+   "motif": "",
+   "source": "paper_reading_batch_xx0-31_20261108",
+   "match_score": 0.9
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 5,
+   "system": "concentration tracker",
+   "title": "[2015] Design and Implementation of a Biomolecular Concentration Tracker",
+   "core": {
+    "CusR>antiscaffold": "act",
+    "antiscaffold>scaffold": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "",
+   "source": "added_after_chatgpt_comparison_20261108"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 7,
+   "system": "RNA cascade",
+   "title": "[2015] Rapidly Characterizing the Fast Dynamics of RNA Genetic Circuitry",
+   "core": {
+    "AS-2>AS-1": "rep",
+    "AS-1>Att-1": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "added_after_chatgpt_comparison_20261108"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 17,
+   "system": "dual-feedback oscillator",
+   "title": "[2017] Entrainment of a (proteolytic queueing oscillator)",
+   "core": {
+    "AraC>LacI": "act",
+    "LacI>AraC": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "",
+   "source": "added_after_chatgpt_comparison_20261108"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 32,
+   "system": "consortium",
+   "title": "2019] 通信　微細正方チャンバー　Spatiotemporal Dynamics of",
+   "core": {
+    "RhlI>RhlR": "act",
+    "RhlR>sfCFP": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "活性化の連鎖(2株)",
+   "source": "paper_reading_20261110_scope272"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 44,
+   "system": "iPopQC",
+   "title": "2021] Inducible Population Quality",
+   "core": {
+    "Inducer>NanR": "act",
+    "NanR>essential_gene": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "活性化-抑制の連鎖",
+   "source": "paper_reading_20261110_scope272"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 29,
+   "system": "split-T7 AND",
+   "title": "2019] 大腸菌と海洋バクテリア比較Synthetic Biology Tools",
+   "core": {
+    "AraC>T7_N": "act",
+    "LacI>T7_C": "rep",
+    "T7_N>eGFP": "act",
+    "T7_C>eGFP": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "AND型論理ゲート",
+   "source": "paper_reading_20261110_scope272"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 20,
+   "system": "signaler-responder",
+   "title": "2018] qs菌を腸に入れてみるQuorum Sensing Can",
+   "core": {
+    "TetR>LuxI": "rep",
+    "LuxI>LuxR": "act",
+    "LuxR>Cro": "act",
+    "Cro>lacZ": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "活性化の連鎖(2株)",
+   "source": "paper_reading_20261110_scope272"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 26,
+   "system": "AND gate",
+   "title": "2018] 負荷をRNA Seq でOrthogonality and Burdens",
+   "core": {
+    "LuxR>HrpR": "act",
+    "TetR>HrpS": "rep",
+    "HrpR>Out": "act",
+    "HrpS>Out": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "motif": "AND型論理ゲート",
+   "source": "paper_reading_20261110_scope272"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 35,
+   "system": "Q-CRISPRi",
+   "title": "2020] Qs Crisper Putida Coli Dynamic Cell Programming",
+   "core": {
+    "LuxR>dCas9": "act",
+    "dCas9>EGFP": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "活性化-抑制の連鎖",
+   "source": "paper_reading_20261110_scope272"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 17,
+   "system": "Bio-OpAmp",
+   "title": "2018] Opアンプ　早い遅いを組み合わせて　A Synthetic Microbial",
+   "core": {
+    "AHL>sgRNA1": "act",
+    "Ara>sgRNA2": "act",
+    "sgRNA1>LuxI": "rep",
+    "sgRNA2>AiiA": "rep",
+    "LuxI>AHL": "act",
+    "AiiA>AHL": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "負フィードバック(オペアンプ)",
+   "source": "paper_reading_20261110_scope272"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 47,
+   "system": "OptoQ-INVRT",
+   "title": "2021] The Neurospora crassaのクオラムセンシング",
+   "core": {
+    "EL222>QS": "act",
+    "QS>QF2": "rep",
+    "QF2>GFP": "act"
+   },
+   "informative": true,
+   "confidence": "高",
+   "motif": "活性化-抑制の連鎖",
+   "source": "paper_reading_20261110_scope272"
+  }
+ ]
+}

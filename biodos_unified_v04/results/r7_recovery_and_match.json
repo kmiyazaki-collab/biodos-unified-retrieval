@@ -1,0 +1,3284 @@
+{
+ "records": [
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 2,
+   "title": "2012] An E. coli Cell-Free Expression Toolbox Application to Synthetic Gene Circuits and Artificial Cells",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 5,
+   "title": "2013] Visualization of Evolutionary Stability Dynamics and Competitive Fitness of Escherichia coli Enginee",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 8,
+   "title": "2014] CF トグルもどき　Linear DNA for Rapid Prototyping of Synthetic Biological Circuits in an Escherichia coli Based TX-TL",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 11,
+   "title": "2017] A Glucose-Sensing Toggle Switch for Autonomous, High Productivity Genetic Control",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 14,
+   "title": "2017] Autoinduced AND Gate Controls Metabolic Pathway Dynamically in Response to Microbial Communities and",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 17,
+   "title": "2018] Opアンプ　早い遅いを組み合わせて　A Synthetic Microbial",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 20,
+   "title": "2018] qs菌を腸に入れてみるQuorum Sensing Can",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 23,
+   "title": "2018] 嫌気トグルスイッチAn Optimized Bistable",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 26,
+   "title": "2018] 負荷をRNA Seq でOrthogonality and Burdens",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 29,
+   "title": "2019] 大腸菌と海洋バクテリア比較Synthetic Biology Tools",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 32,
+   "title": "2019] 通信　微細正方チャンバー　Spatiotemporal Dynamics of",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 35,
+   "title": "2020] Qs Crisper Putida Coli Dynamic Cell Programming",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 38,
+   "title": "2020] 二段qs時間差作るTwo Completely Orthogonal",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 41,
+   "title": "2021] Igem parts registryから有用なデータを取り出す論文 Curation Principles Derived",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 44,
+   "title": "2021] Inducible Population Quality",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 47,
+   "title": "2021] The Neurospora crassaのクオラムセンシング",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 50,
+   "title": "2021] データベースSynthetic Biology Knowledge",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 53,
+   "title": "2021] トグルの培養自作ファーメンターでAn Automated Tabletop",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 56,
+   "title": "2021] ハイドロゲル内セルフリー発現振動Immobilization of Proteins",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 2,
+   "title": "2013] Retroactivity Controls the Temporal Dynamics of Gene Transcription",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 3,
+   "title": "2013] 無細胞細かく見るtetr もReal-Time mRNA Measurement during an in Vitro Transcription and Translation Reaction Using Binary Pr",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 4,
+   "title": "2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 5,
+   "title": "2015] Design and Implementation of a Biomolecular Concentration Tracker",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 6,
+   "title": "2015] Distributed Classifier Based on Genetically Engineered Bacterial Cell Cultures",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 7,
+   "title": "2015]無細胞、RNA制御 Rapidly Characterizing the Fast Dynamics of RNA Genetic Circuitry with Cell-Free Transcription Trans",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 10,
+   "title": "2016] A Synthetic Multicellular Memory Device",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 11,
+   "title": "2016] Marching along to an Offbeat Drum Entrainment of Synthetic Gene Oscillators by a Noisy Stimulus",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 14,
+   "title": "2016] 温度補償qs Intelligent Microbial Heat-Regulating Engine (IMHeRE) for Improved Thermo-Robustness and Efficiency",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 15,
+   "title": "2017] Rational Design of an Ultrasensitive Quorum-Sensing Switch",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 16,
+   "title": "2017] シグマ　アンチシグマ　An Orthogonal Multi-input",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 17,
+   "title": "2017] 分解系で振動学習Entrainment of a",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 18,
+   "title": "2018] Quantitative Characterization of",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 21,
+   "title": "2018] Quantitative Investigation of",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 22,
+   "title": "2018] Reconfigurable Analog Signal",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 23,
+   "title": "2018] 無細胞振動Sigma Factor-Mediated Tuning",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 24,
+   "title": "2019] Inducible Gene Switches",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 27,
+   "title": "2019] Intracellular Noise Level",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 28,
+   "title": "2019] センチュウ内で環境を検知Detecting Changes in",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 31,
+   "title": "2019] マインスイーパーDesigning Spatially Distributed",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 32,
+   "title": "2019] 哺乳Modeling Genetic Circuit",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 35,
+   "title": "2019] 菌差込み　自動デザインAn Automated Biomodel",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 38,
+   "title": "2020] Balancing Cell Populations",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 39,
+   "title": "2020] 回路温度感受性Assessment of Robustness",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 40,
+   "title": "2020] 振動Single Cell Characterization",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 41,
+   "title": "2021] Cell-Free 希釈デバイス回路の実験込みCharacterization of",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 42,
+   "title": "2021] Emergent Damped Oscillation",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 43,
+   "title": "2021] QS代謝Design of Synthetic",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 46,
+   "title": "2021] Synthetic Lateral Inhibition",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 2,
+   "title": "2012] Computational Modeling of Synthetic Microbial Biofilms",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 5,
+   "title": "2013] Noise Attenuation in the ON and OFF States of Biological Switches",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 6,
+   "title": "2014] Framework for Engineering Finite State Machines in Gene Regulatory Networks",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 7,
+   "title": "2014] Strategy Revealing Phenotypic Differences among Synthetic Oscillator Designs",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 8,
+   "title": "2016] A Statistical Approach Reveals Designs for the Most Robust Stochastic Gene Oscillators",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 9,
+   "title": "2016] Design of a Synthetic Integral Feedback Circuit Dynamic Analysis and DNA Implementation",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 12,
+   "title": "2016] ヒル係数1で回路　タイトレーション　Molecular Titration Promotes Oscillations and Bistability in Minimal Network Models with Monomeric R",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 13,
+   "title": "2017] A Tug-of-War Mechanism for Pattern Formation in a Genetic Network",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 14,
+   "title": "2017] Automated Design Framework for Synthetic Biology Exploiting Pareto Optimality",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 17,
+   "title": "2017] In-Silico Analysis and Implementation of a Multicellular Feedback Control Strategy in a Synthetic Ba",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 18,
+   "title": "2017] Simulation Approach for Timing Analysis of Genetic Logic Circuits",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 21,
+   "title": "2017] The Timing of Transcriptional Regulation in Synthetic Gene Circuits",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 24,
+   "title": "2018] A Robust Molecular Network Motif for Period-Doubling Devices",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 25,
+   "title": "2018] Homogeneous Time Constants Promote Oscillations in Negative Feedback Loops",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 26,
+   "title": "2019] Growth Defects and Loss-of-Function in Synthetic Gene Circuits",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 27,
+   "title": "2019] 空間　区画化Design Principles for",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 28,
+   "title": "2019] 負荷少ないフィードバック回路Low-Burden Biological Feedback",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 29,
+   "title": "2020] Genetic Circuit Dynamics",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 32,
+   "title": "2020] Optimally Designed Model",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 33,
+   "title": "2021] Potential Landscapes, Bifurcations,",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 34,
+   "title": "2021] Stochastic Hazard Analysis",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 37,
+   "title": "2021] Toward Full-Stack In回路がSBOL記号",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 2,
+   "title": "2000] Construction of a genetic toggle switch in Escherichia coli",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 3,
+   "title": "2000] nature2000 A synthetic oscillatory network of transcriptional regulators",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 4,
+   "title": "2003] Response Delays and",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 7,
+   "title": "2003] The Coherent Feedforward",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 10,
+   "title": "2003] 少しの違いで振動とトグル Development of genetic",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 13,
+   "title": "2003] １因子ルーブでPrediction and measurement",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 16,
+   "title": "2004] AHL自殺で一定菌濃度Programmed population control by cell-cell communication and regulated killing",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 19,
+   "title": "2004] PNAS2004パラメタ探しDesign of genetic",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 22,
+   "title": "2004] パルスSpatiotemporal control",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 25,
+   "title": "2004] 単純回路の感度Optimizing Genetic Circuits",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 28,
+   "title": "2004] 天然lacプロモーターのbistability Multistability in the lactose utilization network of Escherichia coli",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 29,
+   "title": "2005] 同心円パターンA synthetic multicellular system for programmed pattern formation",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 30,
+   "title": "2006] AHL crosstalk 防ぐDual selection enhances the signaling specificity of a variant of the quorum-sen",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 33,
+   "title": "2007] Noise-induced switches in",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 34,
+   "title": "2008] Box1にトポロジー　ロトカヴォルテラ　うさぎとキツネA synthetic Escherichia",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 37,
+   "title": "2008] チャンバー間接続実験と数式　ただし天然微生物Defined spatial structure",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 38,
+   "title": "2008] 振動細かい解析A fast, robust and tunable synthetic gene oscillator",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 39,
+   "title": "2009] 遺伝子回路はsups1にSimpson's Paradox in a Synthetic Microbial System",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 42,
+   "title": "2010] ahl振動同期　波動砲A synchronized quorum of genetic clocks",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 43,
+   "title": "2011] A sensing array of radically coupled genetic ‘biopixels’",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 46,
+   "title": "2011] 引き込みEntrainment of a Population of Synthetic Genetic Oscillators",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 49,
+   "title": "2016] 細胞間通信、リレーOrthogonal intercellular signaling",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 50,
+   "title": "2020] Crisperで回路Multistable and dynamic",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 53,
+   "title": "2020] Investigating the dynamics",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 54,
+   "title": "2020] qs振動Inducible cell-to-cell signaling",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 55,
+   "title": "2020] Toward a translationally",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 58,
+   "title": "2020] ゾンビサムライMajority sensing in",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 61,
+   "title": "2020] モデリングだけだけど重要Integrative Circuit-Host Modeling",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 62,
+   "title": "2020] 二段チューンで論理ゲートTunable genetic devices",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 63,
+   "title": "2020] 増殖測度のトグルへの影響、タイムラプスTopology-dependent interference of",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 64,
+   "title": "2020]中川さんライバル　くさび図カタストロフィー理論　Controlling spatiotemporal pattern",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 65,
+   "title": "2021] Winner-takes-all resource competition",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 2,
+   "title": "2011] 川邊　ストライプパターンiGEM_Sequential Establishment of Stripe Patterns in an Expanding Cell Population",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 3,
+   "title": "2016] 遺伝子　秋葉　Rタンパク量変化クロストーク定量Orthogonal intercellular signaling for programmed spatial behavior",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 4,
+   "title": "2017] 武田ODEモデルhalf rule_Interrogating the topological",
+   "tier": 3
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 5,
+   "title": "2017] 藤岡　細胞内toefoldスイッチ論理ゲートComplex cellular logic computation using ribocomputing devices",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 8,
+   "title": "2018] 遺伝子　川邊　無細胞QSその２Synthetic cells produce",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 11,
+   "title": "2018] 遺伝子　武田　大腸菌確率的チューリングパターンStochastic Turing patterns",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 12,
+   "title": "2018] 遺伝子　秋葉　isogridでLuxLasクロストークProgrammed hierarchical patterning of bacterial populations",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 15,
+   "title": "2020] 遺伝子　秋葉　細胞間通信総整理De novo design of an intercellular signaling toolbox for multi-channel cell-cell",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 18,
+   "title": "2020] 遺伝子　西田 腸内細菌遺伝子回路Genetic circuit design automation for the gut resident species Bacteroides theta",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 19,
+   "title": "2021] Emergent Bistable Switches",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 20,
+   "title": "2021] Oscillations governed by",
+   "tier": 0
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 23,
+   "title": "2021] Potential Landscapes, Bifurcations,",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 24,
+   "title": "2021] 奥田_多細胞でパーセプトロンを構築Synthetic neural-like computing in microbial consortia for pattern recognition",
+   "tier": 1
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 27,
+   "title": "[2021] 濵田Cell-Free Characterization of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 2,
+   "title": "[2012] In Vivo Gene Expression Dynamics of Tumor-Targeted Bacteria",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 3,
+   "title": "[2012] Stable Maintenance of Multiple Plasmids in E. coli Using a Single Selective Marker",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 6,
+   "title": "[2013] Controlling Mammalian Gene Expression by Allosteric Hepatitis Delta Virus Ribozymes",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 9,
+   "title": "[2013] Modular Design of a Synthetic Payload Delivery Device",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 12,
+   "title": "[2015] DNA-Directed Control of Enzyme Inhibitor Complex Formation A Modular Approach to Reversibly Switch E",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 15,
+   "title": "[2015] Engineering and Characterization of New LOV-Based Fluorescent Proteins from Chlamydomonas reinhardti",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 18,
+   "title": "[2015] Enhanced MyoD-Induced Transdifferentiation to a Myogenic Lineage by Fusion to a Potent Transactivati",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 19,
+   "title": "[2015] Rationally Designed MicroRNA-Based Genetic Classifiers Target Specific Neurons in the Brain",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 22,
+   "title": "[2016] Controlling Central Carbon Metabolism for Improved Pathway Yields in Saccharomyces cerevisiae",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 25,
+   "title": "[2016] Design and Assembly of DNA Sequence Libraries for Chromosomal Insertion in Bacteria Based on a Set o",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 28,
+   "title": "[2016] Effect of Genome Position on Heterologous Gene Expression in Bacillus subtilis An Unbiased Analysis",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 31,
+   "title": "[2016] Repurposing a Prokaryotic Toxin-Antitoxin System for the Selective Killing of Oncogenically Stressed",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 34,
+   "title": "[2017] A DNA Bubble-Mediated Gene Regulation System Based on Thrombin-Bound DNA Aptamers",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 37,
+   "title": "[2017] Adoption of the Q Transcriptional System for Regulating Gene Expression in Stem Cells",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 40,
+   "title": "[2017] An Engineered Optogenetic Switch for Spatiotemporal Control of Gene Expression, Cell Differentiation",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 43,
+   "title": "[2017] Artificial OFF-Riboswitches That Downregulate Internal Ribosome Entry without Hybridization Switches",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 46,
+   "title": "[2017] Engineering Iron Responses in Mammalian Cells by Signal-Induced Protein Proximity",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 49,
+   "title": "[2017] Rapid and Scalable Preparation of Bacterial Lysates for Cell-Free Gene Expression",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 52,
+   "title": "[2017] Virus-Enabled Optimization and Delivery of the Genetic Machinery for Efficient Unnatural Amino Acid",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 55,
+   "title": "[2018] A Genetically Encoded Protein Polymer for Uranyl Binding and Extraction Based on the SpyTag SpyCatch",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 58,
+   "title": "[2018] A Single-Component Optogenetic System Allows Stringent Switch of Gene Expression in Yeast Cells",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 61,
+   "title": "[2018] An in Vivo Binding Assay for RNA-Binding Proteins Based on Repression of a Reporter Gene",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 62,
+   "title": "[2018] Birth of a Photosynthetic Chassis A MoClo Toolkit Enabling Synthetic Biology in the Microalga Chlamy",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 65,
+   "title": "[2018] Electric-Field Manipulation of a Compartmentalized Cell-Free Gene Expression Reaction",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 68,
+   "title": "[2018] Labeling RNAs in Live Cells Using Malachite Green Aptamer Scaffolds as Fluorescent Probes",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 71,
+   "title": "[2018] Mathematical Modeling of RNA-Based Architectures for Closed Loop Control of Gene Expression",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 74,
+   "title": "[2018] Metabolic Feedback Circuits Provide Rapid Control of Metabolite Dynamics",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 75,
+   "title": "[2018] Multiplexed CRISPR-Cas9 Genome Editing and Gene Regulation Using Csy4 in Saccharomyces cerevisiae",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 78,
+   "title": "[2018] Optogenetic Inhibition of Gαq Protein Signaling Reduces Calcium Oscillation Stochasticity",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 81,
+   "title": "[2018] Signal Transduction in Human Cell Lysate via Dynamic RNA Nanotechnology",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 84,
+   "title": "[2018]バグ Exploring Selective Pressure Trade-Offs for Synthetic Addiction to Extend Metabolite Productive Life",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 87,
+   "title": "[2019] Amelioration of Diabetes in a Murine Model upon Transplantation of Pancreatic β-Cells with Optogenet",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 90,
+   "title": "[2019] Building an Inducible T7 RNA Polymerase-T7 Promoter Circuit in Synechocystis sp. PCC6803",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 93,
+   "title": "[2019] Comparison of Integrases Identifies Bxb1-GA Mutant as the Most Efficient Site-Specific Integrase Sys",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 96,
+   "title": "[2019] Modular Thermal Control of Protein Dimerization",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 99,
+   "title": "[2019] Riboswitch Signal Amplification by Controlling Plasmid Copy Number",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 102,
+   "title": "[2019] Targeted Cancer Cell Killing by Highly Selective miRNA-Triggered Activation of a Prokaryotic Toxin A",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 105,
+   "title": "[2020] Endogenous p21-Dependent Transgene Control for CHO Cell Engineering",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 108,
+   "title": "[2020] Engineered BRET-Based Biologic Light Sources Enable Spatiotemporal Control over Diverse Optogenetic",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 111,
+   "title": "[2020] FlopR An Open Source Software Package for Calibration and Normalization of Plate Reader and Flow Cyt",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_letter",
+   "row": 114,
+   "title": "[2020] Single-Molecule Kinetics Show DNA Pyrimidine Content Strongly Affects RNADNA and TNADNA Heteroduplex",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 2,
+   "title": "[2012] A Sensitive Switch for Visualizing Natural Gene Silencing in Single Cells",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 5,
+   "title": "[2012] Automated Design of Genetic Toggle Switches with Predetermined Bistability",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 6,
+   "title": "[2012] Engineering Integrated Digital Circuits with Allosteric Ribozymes for Scaling up Molecular Computati",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 9,
+   "title": "[2012] ePathBrick A Synthetic Biology Platform for Engineering Metabolic Pathways in E. coli",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 12,
+   "title": "[2012] Genetic Circuit Performance under Conditions Relevant for Industrial Bioreactors",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 15,
+   "title": "[2013] Analysis and Design of a Genetic Circuit for Dynamic Metabolic Engineering",
+   "tier": 3
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 16,
+   "title": "[2013] Cell Polarity-Driven Instability Generates Self-Organized, Fractal Patterning of Cell",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 19,
+   "title": "[2013] Engineered Quorum Sensing Using Pheromone-Mediated Cell-to-Cell Communication in Saccharomyces cerev",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 22,
+   "title": "[2013] Genetic Sensor for Strong Methylating Compounds",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 25,
+   "title": "[2013] Modularity of Select Riboswitch Expression Platforms Enables Facile Engineering of Novel Genetic Reg",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 28,
+   "title": "[2013] Reverse Engineering Validation using a Benchmark Synthetic Gene Circuit in Human Cells",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 31,
+   "title": "[2014] Optimization of a Yeast RNA Interference System for Controlling Gene Expression and Enabling Rapid M",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 34,
+   "title": "[2014] Regulation of Endogenous Human Gene Expression by Ligand-Inducible TALE Transcription Factors",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 37,
+   "title": "[2015] Development of a Synthetic Malonyl-CoA Sensor in Saccharomyces cerevisiae for Intracellular Metaboli",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 40,
+   "title": "[2015] Enhancing Bidirectional Electron Transfer of Shewanella oneidensis by a Synthetic Flavin Pathway",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 43,
+   "title": "[2015] Gene Expression Platform for Synthetic Biology in the Human Pathogen Streptococcus pneumoniae",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 46,
+   "title": "[2015] Memory and Combinatorial Logic Based on DNA Inversions Dynamics and Evolutionary Stability",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 47,
+   "title": "[2015] Meta-Stochastic Simulation of Biochemical Models for Systems and Synthetic Biology",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 50,
+   "title": "[2015] Polymerase Chain Reaction on a Viral Nanoparticle",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 53,
+   "title": "[2015] Probabilistic Analysis of Localized DNA Hybridization Circuits",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 56,
+   "title": "[2015] Short Synthetic Terminators for Improved Heterologous Gene Expression in Yeast",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 59,
+   "title": "[2015] Synthetic Biology Toolbox for Controlling Gene Expression in the Cyanobacterium Synechococcus sp. st",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 62,
+   "title": "[2015] Tn7-Based Device for Calibrated Heterologous Gene Expression in Pseudomonas putida",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 65,
+   "title": "[2016] A Cell Cell Communication-Based Screening System for Novel Microbes with Target Enzyme Activities",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 68,
+   "title": "[2016] A Living Eukaryotic Autocementation Kit from Surface Display of Silica Binding Peptides on Yarrowia",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 71,
+   "title": "[2016] An Orthogonal Permease Inducer Repressor Feedback Loop Shows Bistability",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 72,
+   "title": "[2016] Automatic Control of Gene Expression in Mammalian Cells",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 75,
+   "title": "[2016] Biosensing Vibrio cholerae with Genetically Engineered Escherichia coli",
+   "tier": 3
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 76,
+   "title": "[2016] Cell Cell Communication in Yeast Using Auxin Biosynthesis and Auxin Responsive CRISPR Transcription",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 79,
+   "title": "[2016] Cell-Free Mixing of Escherichia coli Crude Extracts to Prototype and Rationally Engineer High-Titer",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 82,
+   "title": "[2016] Construction and Characterization of a Synthetic MicroRNA Cluster for Multiplex RNA Interference in",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 85,
+   "title": "[2016] Development of a Synthetic Oxytetracycline-Inducible Expression System for Streptomycetes Using de N",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 88,
+   "title": "[2016] Development of Design Rules for Reliable Antisense RNA Behavior in E. coli",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 91,
+   "title": "[2016] Developmental Design of Synthetic Bacterial Architectures by Morphogenetic Engineering",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 94,
+   "title": "[2016] Efflux Pump Control Alters Synthetic Gene Circuit Function",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 97,
+   "title": "[2016] Flexible and Versatile Strategy for the Construction of Large Biochemical Pathways",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 100,
+   "title": "[2016] Flux Control at the Malonyl-CoA Node through Hierarchical Dynamic Pathway Regulation in Saccharomyce",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 103,
+   "title": "[2016] Identifying Regulatory Changes to Facilitate Nitrogen Fixation in the Nondiazotroph Synechocystis sp",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 106,
+   "title": "[2016] In Vivo Real-Time Control of Gene Expression A Comparative Analysis of Feedback Control Strategies i",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 109,
+   "title": "[2016] Metabolic Engineering of Pseudomonas putida KT2440 for Complete Mineralization of Methyl Parathion a",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 112,
+   "title": "[2016] Molecular Buffers Permit Sensitivity Tuning and Inversion of Riboswitch Signals",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 113,
+   "title": "[2016] Permutation Machines",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 116,
+   "title": "[2016] Protein Synthesis in Coupled and Uncoupled Cell-Free Prokaryotic Gene Expression Systems",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 119,
+   "title": "[2016] Quantitative Analyses of Core Promoters Enable Precise Engineering of Regulated Gene Expression in M",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 120,
+   "title": "[2016] The All E. coli TX-TL Toolbox 2.0 A Platform for Cell-Free Synthetic Biology",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 123,
+   "title": "[2016] Transcriptomics-Guided Design of Synthetic Promoters for a Mammalian System",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 126,
+   "title": "[2017] A Fluorescent Split Aptamer for Visualizing RNA RNA Assembly In Vivo",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 129,
+   "title": "[2017] A Modular High-Throughput In Vivo Screening Platform Based on Chimeric Bacterial Receptors",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 132,
+   "title": "[2017] A Modular Toolkit for Generating Pichia pastoris Secretion Libraries",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 135,
+   "title": "[2017] AGOS A Plug-and-Play Method for the Assembly of Artificial Gene Operons into Functional Biosynthetic",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 138,
+   "title": "[2017] Cell-Free Translation Is More Variable than Transcription",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 141,
+   "title": "[2017] Chemical Reaction Networks for Computing Polynomials",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 144,
+   "title": "[2017] CRISPRi sRNA Transcriptional Translational Regulation of Extracellular Electron Transfer in Shewanel",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 147,
+   "title": "[2017] Deconvolution of Gene Expression Noise into Spatial Dynamics of Transcription Factor Promoter Interp",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 150,
+   "title": "[2017] Design and Experimental Validation of Small Activating RNAs Targeting an Exogenous Promoter in Human",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 153,
+   "title": "[2017] Design of a Toolbox of RNA Thermometers",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 156,
+   "title": "[2017] Development of a CHO-Based Cell-Free Platform for Synthesis of Active Monoclonal Antibodies",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 159,
+   "title": "[2017] Endoribonuclease-Based Two-Component Repressor Systems for Tight Gene Expression Control in Plants",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 162,
+   "title": "[2017] Engineered Photoactivatable Genetic Switches Based on the Bacterium Phage T7 RNA Polymerase",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 165,
+   "title": "[2017] Engineering Modular Biosensors to Confer Metabolite-Responsive Regulation of Transcription",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 168,
+   "title": "[2017] Experimentally Validated Model Enables Debottlenecking of in Vitro Protein Synthesis and Identifies",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 171,
+   "title": "[2017] Extracellular Self-Assembly of Functional and Tunable Protein Conjugates from Bacillus subtilis",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 174,
+   "title": "[2017] Genome-Wide Abolishment of Mobile Genetic Elements Using Genome Shuffling and CRISPR-Cas-Assisted MA",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 177,
+   "title": "[2017] Maltose Utilization as a Novel Selection Strategy for Continuous Evolution of Microbes with Enhanced",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 180,
+   "title": "[2017] Measurement of In Vivo Protein Binding Affinities in a Signaling Network with Mass Spectrometry",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 181,
+   "title": "[2017] Multiplexing Engineered Receptors for Multiparametric Evaluation of Environmental Ligands",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 182,
+   "title": "[2017] Nanopore Logic Operation with DNA to RNA Transcription in a Droplet System",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 185,
+   "title": "[2017] New Orthogonal Transcriptional Switches Derived from Tet Repressor Homologues for Saccharomyces cere",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 188,
+   "title": "[2017] Rational Modular RNA Engineering Based on In Vivo Profiling of Structural Accessibility",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 191,
+   "title": "[2017] Reprogramming the Transcriptional Response to Hypoxia with a Chromosomally Encoded Cyclic Peptide HI",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 194,
+   "title": "[2017] Repurposing a Two-Component System-Based Biosensor for the Killing of Vibrio cholerae",
+   "tier": 3
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 195,
+   "title": "[2017] Riboswitch-Based Reversible Dual Color Sensor",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 198,
+   "title": "[2017] ROC’n’Ribo Characterizing a Riboswitching Expression System by Modeling Single-Cell Data",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 201,
+   "title": "[2017] Selective Inactivation of Functional RNAs by Ribozyme-Catalyzed Covalent Modification",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 204,
+   "title": "[2017] Short Synthetic Terminators for Assembly of Transcription Units in Vitro and Stable Chromosomal Inte",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 207,
+   "title": "[2017] Simbiotics A Multiscale Integrative Platform for 3D Modeling of Bacterial Populations",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 210,
+   "title": "[2017] The Impact of Chromatin Dynamics on Cas9-Mediated Genome Editing in Human Cells",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 213,
+   "title": "[2017] バグOptimization of Heavy Metal Sensors Based on Transcription Factors and Cell-Free Expression Systems",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 216,
+   "title": "[2018] A Modular Receptor Platform To Expand the Sensing Repertoire of Bacteria",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 219,
+   "title": "[2018] A Split Transcriptional Repressor That Links Protein Solubility to an Orthogonal Genetic Circuit",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 222,
+   "title": "[2018] A System for Gene Expression Noise Control in Yeast",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 225,
+   "title": "[2018] A Workflow for In Vivo Evaluation of Candidate Inputs and Outputs for Cell Classifier Gene Circuits",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 228,
+   "title": "[2018] Engineering a Glucosamine-6-phosphate Responsive glmS Ribozyme Switch Enables Dynamic Control of Met",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 231,
+   "title": "[2018] New Intracellular Shikimic Acid Biosensor for Monitoring Shikimate Synthesis in Corynebacterium glut",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 234,
+   "title": "[2020] バグCRISPR-Powered DNA Computing and Digital Display",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_genomu",
+   "row": 2,
+   "title": "[2018] Bacterial Genome Editing",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_genomu",
+   "row": 5,
+   "title": "[2020] 論理回路あるけど違うA Synthetic Genetic",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_genomu",
+   "row": 8,
+   "title": "[2021] Yeast Synthetic Minimal",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_genomu",
+   "row": 11,
+   "title": "[2021]大腸菌ゲノム組込み The pIT5 Plasmid",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 2,
+   "title": "[2012] An in vitro",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 5,
+   "title": "[2015] A Low Cost, Customizable Turbidostat for Use in Synthetic Circuit Characterization",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 8,
+   "title": "[2017] Orthogonal Ribosome Biofirewal",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 11,
+   "title": "[2017] Synthetic Biogenesis of Bacterial Amyloid Nanomaterials with Tunable Inorganic Organic Interfaces an",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 14,
+   "title": "[2017] tRNA Evolving Orthogonal Suppressor",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 17,
+   "title": "[2017] Ultrasensitive Scaffold-Dependent Protease Sensors with Large Dynamic Range",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 20,
+   "title": "[2017] シアノ　久堀Designing Synthetic Flexible",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 23,
+   "title": "[2017] 重金属吸着A Synthetic Circuit",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 26,
+   "title": "[2017]流体デバイス Single-Cell Microfluidics to Study the Effects of Genome Deletion on Bacterial Growth Behavior",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 29,
+   "title": "[2018] Antibody-Based Fusion Proteins",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 32,
+   "title": "[2018] Artificial Mating-Type Conversion",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 35,
+   "title": "[2018] Development of Cell-Based",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 38,
+   "title": "[2018] Establishing a Cell-Free",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 41,
+   "title": "[2018] Optogenetics Manipulation Enables Prevention of Biofilm Formation of Engineered Pseudomonas aerugino",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 44,
+   "title": "[2018] Self-Adjusting Cytokine Neutralizer",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 47,
+   "title": "[2018] Sp6polアプタマーで制御Dynamic Control of",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 50,
+   "title": "[2018] Synthesizing a Genetic",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 53,
+   "title": "[2018] ガスレポーター　Ratiometric Gas Reporting",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 56,
+   "title": "[2018] シアノ成長コントロールTargeted Repression of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 59,
+   "title": "[2018] バイオフィルムをプリンターでするPrinting of Patterned",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 62,
+   "title": "[2018] 光遺伝学改良Biosynthesis of Orthogonal",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 65,
+   "title": "[2018] 哺乳セルフリー　小分子変動 NMR でみるDeCell-Free Protein Synthesis",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 68,
+   "title": "[2018] 新井さん　ブロックSelf-Assembling Supramolecular Nanostructures",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 71,
+   "title": "[2018] 無細胞反応条件最適化High-Throughput Optimization Cycle",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 74,
+   "title": "[2018] 磁場で細胞運動Genetically Encoded Circuit",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 77,
+   "title": "[2018] 菌内酸素を消す　カウンター分子使うModulation of Intracellular",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 80,
+   "title": "[2019] Defensive Function of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 83,
+   "title": "[2019] Osmolyte-Enhanced Protein Synthesis",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 86,
+   "title": "[2019] Phage-Assisted Evolution of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 89,
+   "title": "[2019] Reash Spinach PERSIA for Direct",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 92,
+   "title": "[2019] 前田さん人工細胞Gene Expression in",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 95,
+   "title": "[2019] 細胞内での位置込み発現sim A Model for",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 98,
+   "title": "[2019] 表面タンパク発現　必要な時にtevで切って出すA Self-Actuated Cellular",
+   "tier": 1
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 101,
+   "title": "[2019] 連続培養でもライブラリ多様性維持An Accessible Continuous-Culture",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 104,
+   "title": "[2019] 金属なの構造を作る　Synthetic Gene Circuits",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 107,
+   "title": "[2020] Caged Activators of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 110,
+   "title": "[2020] Denovo 鉄硫黄In Vivo Biogenesis",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 113,
+   "title": "[2020] In Vitro Selection",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 116,
+   "title": "[2020] Linking Engineered Cells",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 119,
+   "title": "[2020] Long-Term Rewritable Report",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 122,
+   "title": "[2020] Protecting Linear DNA",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 125,
+   "title": "[2020] Recombination of 2Fe-2S",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 128,
+   "title": "[2020] オリゴプール扱い方Low-Bias Manipulation of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 131,
+   "title": "[2020] ハイドロゲル内翻訳　二段Artificial Cells Capable",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 134,
+   "title": "[2020] 三木先生Meganuclease-Based Artificial Transcription",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 137,
+   "title": "[2020] 哺乳　vp16などを　人工アダプターで　つなぐModular Synthetic Biology",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 140,
+   "title": "[2020] 哺乳、　ナノボディで近接させる　リンカー分解可能　Conditional Protein Rescue",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 143,
+   "title": "[2020] 大腸菌電気Modifying Cytochrome c",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 146,
+   "title": "[2020] 有機溶剤耐性　Lyophilized Cell-Free Systems",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 149,
+   "title": "[2020] 翻訳後修飾Design of Tunable",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 152,
+   "title": "[2020] 臭化メチルガス検出　スプリットA Split Methyl",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 153,
+   "title": "[2020]人工細胞治療 A Multifunction Lipid-Based",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 156,
+   "title": "[2021] A Cascade Signal",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 159,
+   "title": "[2021] Escherichia coli Cas1-2",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 162,
+   "title": "[2021] Guanidine Biosensors Enable",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 165,
+   "title": "[2021] Reprogramming Gene Expression",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 168,
+   "title": "[2021] The Marburg Collection",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 171,
+   "title": "[2021] 抽出液凍結乾燥Impact of Porous",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 172,
+   "title": "[2021] 数理はあるけどセンサーだけRational Design and",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 175,
+   "title": "[2021] 腸内大腸菌用Plasmid Vectors for",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_jikken",
+   "row": 178,
+   "title": "[2021] 野地さんDNA べしくる増幅Amplification of over",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_taisya",
+   "row": 2,
+   "title": "[2014] Modular Construction of a Functional Artificial Epothilone Polyketide Pathway",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_taisya",
+   "row": 5,
+   "title": "[2019] Organism Engineering for",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_taisya",
+   "row": 8,
+   "title": "[2020] 非天然基質　ナリニゲン　ppi 定量Rational Design of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_taisya",
+   "row": 11,
+   "title": "[2021] trp量センサー　ゲルビーズ内菌Establishment of a",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_taisya",
+   "row": 14,
+   "title": "[2021] 栗田紹介Metabolic Dynamics in",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_taisya",
+   "row": 17,
+   "title": "[2021] 腸内で物質生産In Situ Biomanufacturing",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 2,
+   "title": "[2012] Elucidation of Small RNAs That Activate Transcription in Bacteria",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 5,
+   "title": "[2013] Quantifying Translational Coupling in E. coli Synthetic Operons Using RBS Modulation and Fluorescent",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 8,
+   "title": "[2014] Biological 2-Input Decoder Circuit in Human Cells",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 11,
+   "title": "[2014] Evolved Quorum Sensing Regulator",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 14,
+   "title": "[2014] Improving the Gene-Regulation Ability of Small RNAs by Scaffold Engineering in Escherichia coli",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 17,
+   "title": "[2014] Modular Extracellular Sensor Architecture for Engineering Mammalian Cell-based Devices",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 20,
+   "title": "[2014] 哺乳MicroRNA-Based Single-Gene Circuits Buffer Protein Synthesis Rates against Perturbations",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 23,
+   "title": "[2014] 温度菌株差Using Synthetic Biological Parts and Microbioreactors to Explore the Protein Expression Characterist",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 26,
+   "title": "[2014]無細胞　トロンビンアプタマーで発現調節 Thrombin-Mediated Transcriptional Regulation Using DNA Aptamers in DNA-Based Cell-Free Protein Synth",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 27,
+   "title": "[2015] Conditional Control of Mammalian Gene Expression by Tetracycline-Dependent Hammerhead Ribozymes",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 30,
+   "title": "[2015] CRISPathBrick Modular Combinatorial Assembly of Type II-A CRISPR Arrays for dCas9-Mediated Multiplex",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 31,
+   "title": "[2015] Tunable Riboregulator Switches for Post-transcriptional Control of Gene Expression",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 34,
+   "title": "[2015] ターミネーター無いと負荷Preventing T7 RNA Polymerase Read-through Transcription?A Synthetic Termination Signal Capable of Im",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 37,
+   "title": "[2015]tevで膜にアンカーしたリプッレッサー解放 Regulation of Bacterial Gene Expression by Protease-Alleviated Spatial Sequestration (PASS)",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 38,
+   "title": "[2016] Quorum Sensing Communication Modules for Microbial Consortia",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 41,
+   "title": "[2016] Synthetic Chemical Inducers and Genetic Decoupling Enable Orthogonal Control of the rhaBAD Promoter",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 44,
+   "title": "[2016] ターミネーター効果をしっかり見るNovel Utilization of Terminators in the Design of Biologically Adjustable Synthetic Filters",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 47,
+   "title": "[2016] 恒常発現細かく見るCharacterization of Intrinsic Properties of Promoters",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 50,
+   "title": "[2016]リボソーム競合 A Minimal Model of Ribosome Allocation Dynamics Captures Trade-offs in Expression between Endogenous",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 51,
+   "title": "[2017] A Cell-Free Biosensor for Detecting Quorum Sensing Molecules in P. aeruginosa-Infected Respiratory S",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 54,
+   "title": "[2017] sRNAで　Retargeting a Dual-Acting",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 57,
+   "title": "[2017] Tunable Control of an Escherichia coli Expression System for the Overproduction of Membrane Proteins",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 60,
+   "title": "[2018] A Biosensor Strategy for E. coli Based on Ligand-Dependent Stabilization",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 63,
+   "title": "[2018] Las Rhl Rpa Cell-Free and In",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 64,
+   "title": "[2018] RNAでMultilevel Regulation of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 67,
+   "title": "[2018] ヘモリシン作って中のglc放出人工細胞Gene-Mediated Chemical Communication",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 68,
+   "title": "[2018] 光で無細胞転写制御Cell-Free Optogenetic Gene",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 69,
+   "title": "[2018] 光小分子ハイブリッドプロモーターProgramming the Dynamic",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 70,
+   "title": "[2018] 分解タグ二つCrosstalk between Diverse",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 73,
+   "title": "[2018] 哺乳　タンパク分解制御　Quantitatively Predictable Control",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 74,
+   "title": "[2018] 哺乳　観察外部制御Regulation of Gene",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 75,
+   "title": "[2018] 発現量安定化Integrating T7 RNA Polymerase and Its Cognate Transcriptional Units for a Host-Independent and Stabl",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 78,
+   "title": "[2019] cfのみ　オリゴでpol鋳型に結合In Vitro Transcriptional",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 79,
+   "title": "[2019] CF内在polには透析大切Deconstructing Cell-Free Extract",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 82,
+   "title": "[2019] LacL改造Engineering a New",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 83,
+   "title": "[2019] RNApol正面衝突Point-of-Care Analyte Quantification",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 86,
+   "title": "[2019] SelProm A Queryable and Predictive Expression Vector Selection Tool for Escherichia coli",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 89,
+   "title": "[2019] アスピリン依存転写Reverse Engineering of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 92,
+   "title": "[2019] ヒソ　Development of a",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 95,
+   "title": "[2019] リボスイッチ機械学習Tuning the Performance",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 98,
+   "title": "[2019] 二つのhspプロモーター差分転写Genetic Circuits To",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 101,
+   "title": "[2019] 人工ヘテロダイマーpolリクルートGuiding Biomolecular Interactions",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 104,
+   "title": "[2019] 哺乳　分解　Hysteretic Genetic Circuit",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 105,
+   "title": "[2019] 哺乳、光Engineering Adenylate Cyclase",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 108,
+   "title": "[2019] 哺乳細胞のゲノムのどこに入れるかSystematic Evaluation of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 111,
+   "title": "[2019] 金イオン依存感知転写Synthetic Genetic Circuits",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 114,
+   "title": "[2019]哺乳 A Toolkit for",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 117,
+   "title": "[2019]無細胞と細胞比較へtoe Hold Cell-Free Prototyping of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 118,
+   "title": "[2020] Bacに色々哺乳プロモーターEfficient and Reproducible",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 121,
+   "title": "[2020] clpx調節Proteolytic Queues at",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 124,
+   "title": "[2020] RBS calculator An Automated Model",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 127,
+   "title": "[2020] t7出し過ぎは毒　New Insight into",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 130,
+   "title": "[2020] Tunable Gene Expression",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 133,
+   "title": "[2020] ヒル係数変えるDevelopment of High-Performance",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 136,
+   "title": "[2020] 人工ヘリックスバンドルで転写調節De Novo Designed",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 139,
+   "title": "[2020] 光でcf転写調節Bringing Light into",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 140,
+   "title": "[2020] 哺乳Aptamer-Mediated Control of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 143,
+   "title": "[2020] 哺乳　プロモーターセットEngineering a Synthesis-Friendly",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 146,
+   "title": "[2020] 哺乳類rnaで制御　ジグソーパズルDaisy Chain Topology",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 147,
+   "title": "[2020] 哺乳類発現調節Multiplexed Gene Expression",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 148,
+   "title": "[2020] 梅野さんLuxR Directed Evolution of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 151,
+   "title": "[2020] 逆向き転写　代謝スイッチInducible Expression Systems",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 154,
+   "title": "[2020] 逆向き転写でoffUniversal Actuator for",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 157,
+   "title": "[2021] Crisper でFunctionalizing Cell-Free Systems",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 160,
+   "title": "[2021] Engineering a Bifunctional",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 163,
+   "title": "[2021] Orthogonal Degron System",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 166,
+   "title": "[2021] Systematic Quantification of",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 169,
+   "title": "[2021] Tailoring Genetic Elements",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 172,
+   "title": "[2021] エリスロマイシン転写因子Development of Genetically",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 173,
+   "title": "[2021] 哺乳細胞発現両比調節Control of Multigene",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 176,
+   "title": "[2021] 多種菌で聞く転写停止配列Data-Driven and in",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 179,
+   "title": "[2021] 大腸菌末端に分解装置Localized Proteolysis for",
+   "tier": 0
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_hatsugen",
+   "row": 182,
+   "title": "[2021] 糖尿検出CRISPRi-Mediated NIMPLY Logic",
+   "tier": 0
+  }
+ ],
+ "networks": [
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 17,
+   "system": 1,
+   "title": "2018] Opアンプ　早い遅いを組み合わせて　A Synthetic Microbial",
+   "edges": {
+    "S>P": "act",
+    "LuxR·AHL>sgRNA1": "act",
+    "AraC·arab>sgRNA2": "act"
+   },
+   "core": {
+    "S>P": "act",
+    "LuxR·AHL>sgRNA1": "act",
+    "AraC·arab>sgRNA2": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 4,
+   "system": 1,
+   "title": "2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming",
+   "edges": {
+    "v>u": "rep",
+    "u>v": "rep"
+   },
+   "core": {
+    "v>u": "rep",
+    "u>v": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 4,
+   "system": 2,
+   "title": "2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming",
+   "edges": {
+    "v>u": "rep",
+    "u>u": "act",
+    "u>v": "rep",
+    "v>v": "act"
+   },
+   "core": {
+    "v>u": "rep",
+    "u>v": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 16,
+   "system": 1,
+   "title": "2017] シグマ　アンチシグマ　An Orthogonal Multi-input",
+   "edges": {
+    "A>M_sigma": "act",
+    "I>M_sigmaalpha": "act"
+   },
+   "core": {
+    "A>M_sigma": "act",
+    "I>M_sigmaalpha": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 24
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 22,
+   "system": 1,
+   "title": "2018] Reconfigurable Analog Signal",
+   "edges": {
+    "I_1>X": "act",
+    "I_2>X": "rep",
+    "X>Y": "act"
+   },
+   "core": {
+    "I_1>X": "act",
+    "I_2>X": "rep",
+    "X>Y": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 22,
+   "system": 2,
+   "title": "2018] Reconfigurable Analog Signal",
+   "edges": {
+    "I_1>X": "act",
+    "I_2>X": "rep",
+    "X>Y": "act",
+    "I_2>Y": "act"
+   },
+   "core": {
+    "I_1>X": "act",
+    "I_2>X": "rep",
+    "X>Y": "act",
+    "I_2>Y": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 35,
+   "system": 1,
+   "title": "2019] 菌差込み　自動デザインAn Automated Biomodel",
+   "edges": {
+    "Inducer>mRNA": "act",
+    "Ind_e>Ind_e": "rep",
+    "Ind_e>Ind_i": "act"
+   },
+   "core": {
+    "Inducer>mRNA": "act",
+    "Ind_e>Ind_i": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 24
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 35,
+   "system": 2,
+   "title": "2019] 菌差込み　自動デザインAn Automated Biomodel",
+   "edges": {
+    "Inducer>mRNA": "act"
+   },
+   "core": {
+    "Inducer>mRNA": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 24
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 39,
+   "system": 2,
+   "title": "2020] 回路温度感受性Assessment of Robustness",
+   "edges": {
+    "u>x": "act",
+    "u>y": "act",
+    "x>y": "rep"
+   },
+   "core": {
+    "u>x": "act",
+    "u>y": "act",
+    "x>y": "rep"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 24
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 39,
+   "system": 3,
+   "title": "2020] 回路温度感受性Assessment of Robustness",
+   "edges": {
+    "u>x": "act",
+    "u>y": "act",
+    "x>y": "act"
+   },
+   "core": {
+    "u>x": "act",
+    "u>y": "act",
+    "x>y": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 2,
+   "system": 1,
+   "title": "2012] Computational Modeling of Synthetic Microbial Biofilms",
+   "edges": {
+    "i>LuxI": "act"
+   },
+   "core": {
+    "i>LuxI": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 24
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 25,
+   "system": 1,
+   "title": "2018] Homogeneous Time Constants Promote Oscillations in Negative Feedback Loops",
+   "edges": {
+    "x_n>x": "rep"
+   },
+   "core": {
+    "x_n>x": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 24
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 25,
+   "system": 2,
+   "title": "2018] Homogeneous Time Constants Promote Oscillations in Negative Feedback Loops",
+   "edges": {
+    "p_2>r": "rep"
+   },
+   "core": {
+    "p_2>r": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 24
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 25,
+   "system": 3,
+   "title": "2018] Homogeneous Time Constants Promote Oscillations in Negative Feedback Loops",
+   "edges": {
+    "p_1>r": "act"
+   },
+   "core": {
+    "p_1>r": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 24
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 32,
+   "system": 1,
+   "title": "2020] Optimally Designed Model",
+   "edges": {
+    "g>LacI": "rep",
+    "TetR>LacI": "rep",
+    "g>TetR": "rep",
+    "LacI>TetR": "rep"
+   },
+   "core": {
+    "g>LacI": "rep",
+    "TetR>LacI": "rep",
+    "g>TetR": "rep",
+    "LacI>TetR": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 2,
+   "system": 1,
+   "title": "2000] Construction of a genetic toggle switch in Escherichia coli",
+   "edges": {
+    "v>u": "rep",
+    "u>v": "rep"
+   },
+   "core": {
+    "v>u": "rep",
+    "u>v": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 29,
+   "system": 1,
+   "title": "2005] 同心円パターンA synthetic multicellular system for programmed pattern formation",
+   "edges": {
+    "L>G": "rep",
+    "C>L": "rep",
+    "v_R>L": "rep",
+    "R>L": "act",
+    "v_R>C": "rep",
+    "R>C": "act",
+    "AHL>C": "rep"
+   },
+   "core": {
+    "L>G": "rep",
+    "C>L": "rep",
+    "v_R>L": "rep",
+    "R>L": "act",
+    "v_R>C": "rep",
+    "R>C": "act",
+    "AHL>C": "rep"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 33,
+   "system": 1,
+   "title": "2007] Noise-induced switches in",
+   "edges": {
+    "y>x": "rep",
+    "x>y": "rep"
+   },
+   "core": {
+    "y>x": "rep",
+    "x>y": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 33,
+   "system": 2,
+   "title": "2007] Noise-induced switches in",
+   "edges": {
+    "y>x": "rep",
+    "x>y": "rep",
+    "y_i>x_i": "rep",
+    "x_i>y_i": "rep"
+   },
+   "core": {
+    "y>x": "rep",
+    "x>y": "rep",
+    "y_i>x_i": "rep",
+    "x_i>y_i": "rep"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 38,
+   "system": 1,
+   "title": "2008] 振動細かい解析A fast, robust and tunable synthetic gene oscillator",
+   "edges": {
+    "ara>y(t)": "act"
+   },
+   "core": {
+    "ara>y(t)": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 24
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 53,
+   "system": 1,
+   "title": "2020] Investigating the dynamics",
+   "edges": {
+    "A>B": "act",
+    "w_N_1>GFP": "act",
+    "RFP>RFP": "act",
+    "LuxRAHL>RFP": "act",
+    "M_EC50>RFP": "rep",
+    "F_EC50>RFP": "rep",
+    "GR_DeltametA>RFP": "rep"
+   },
+   "core": {
+    "A>B": "act",
+    "w_N_1>GFP": "act",
+    "LuxRAHL>RFP": "act",
+    "M_EC50>RFP": "rep",
+    "F_EC50>RFP": "rep",
+    "GR_DeltametA>RFP": "rep"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": false
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 54,
+   "system": 1,
+   "title": "2020] qs振動Inducible cell-to-cell signaling",
+   "edges": {
+    "L_0>N": "act",
+    "L>N": "rep",
+    "pH>L": "act",
+    "pH>I": "act"
+   },
+   "core": {
+    "L_0>N": "act",
+    "L>N": "rep",
+    "pH>L": "act",
+    "pH>I": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 64,
+   "system": 1,
+   "title": "2020]中川さんライバル　くさび図カタストロフィー理論　Controlling spatiotemporal pattern",
+   "edges": {
+    "TetR>LacI": "rep",
+    "LacI>TetR": "rep"
+   },
+   "core": {
+    "TetR>LacI": "rep",
+    "LacI>TetR": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "pos",
+   "sheet": "22011tsuika",
+   "row": 4,
+   "system": 1,
+   "title": "2017] 武田ODEモデルhalf rule_Interrogating the topological",
+   "edges": {
+    "A>B": "rep"
+   },
+   "core": {
+    "A>B": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 24
+   },
+   "informative": false
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 15,
+   "system": 1,
+   "title": "[2013] Analysis and Design of a Genetic Circuit for Dynamic Metabolic Engineering",
+   "edges": {
+    "R>L": "act",
+    "C>L": "rep",
+    "L>C": "rep"
+   },
+   "core": {
+    "R>L": "act",
+    "C>L": "rep",
+    "L>C": "rep"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": true
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 75,
+   "system": 1,
+   "title": "[2016] Biosensing Vibrio cholerae with Genetically Engineered Escherichia coli",
+   "edges": {
+    "L>mRNA": "act",
+    "LuxO_p>gRNA_TOT": "act",
+    "IPTG>mRNA_LuxO": "act"
+   },
+   "core": {
+    "L>mRNA": "act",
+    "LuxO_p>gRNA_TOT": "act",
+    "IPTG>mRNA_LuxO": "act"
+   },
+   "contained": {
+    "motif": 0,
+    "iffl": 0
+   },
+   "informative": false
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 194,
+   "system": 1,
+   "title": "[2017] Repurposing a Two-Component System-Based Biosensor for the Killing of Vibrio cholerae",
+   "edges": {
+    "Art085_e>OD(t)": "rep",
+    "Art085_e>Art085_i": "rep"
+   },
+   "core": {
+    "Art085_e>OD(t)": "rep",
+    "Art085_e>Art085_i": "rep"
+   },
+   "contained": {
+    "motif": 4476,
+    "iffl": 0
+   },
+   "informative": true
+  }
+ ]
+}

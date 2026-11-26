@@ -1,0 +1,42 @@
+paper,title,circuit,source,target,effect,edge_type
+ooatari:4,2014 General Applicability of Synthetic Gene-Overexpression (石松),toggle,u,v,rep,internal
+ooatari:4,2014 General Applicability of Synthetic Gene-Overexpression (石松),toggle,v,u,rep,internal
+ooatari:16,2017 An Orthogonal Multi-input (シグマ/アンチシグマ),sigma,A,sigma,act,input
+ooatari:16,2017 An Orthogonal Multi-input (シグマ/アンチシグマ),sigma,I,antisigma,act,input
+ooatari:16,2017 An Orthogonal Multi-input (シグマ/アンチシグマ),sigma,sigma,GFP,act,internal
+ooatari:16,2017 An Orthogonal Multi-input (シグマ/アンチシグマ),sigma,antisigma,sigma,rep,internal
+ooatari:22,2018 Reconfigurable Analog Signal,analog,I1,X,act,input
+ooatari:22,2018 Reconfigurable Analog Signal,analog,I2,X,rep,input
+ooatari:22,2018 Reconfigurable Analog Signal,analog,X,Y,act,internal
+ooatari:22,2018 Reconfigurable Analog Signal,analog,I2,Y,act,input
+ooatari:39,2020 回路温度感受性 Assessment of Robustness,IFFL,u,x,act,internal
+ooatari:39,2020 回路温度感受性 Assessment of Robustness,IFFL,u,y,act,internal
+ooatari:39,2020 回路温度感受性 Assessment of Robustness,IFFL,x,y,rep,internal
+ooatari:39,2020 回路温度感受性 Assessment of Robustness,CFFL,u,x,act,internal
+ooatari:39,2020 回路温度感受性 Assessment of Robustness,CFFL,u,y,act,internal
+ooatari:39,2020 回路温度感受性 Assessment of Robustness,CFFL,x,y,act,internal
+suuri:25,2018 Homogeneous Time Constants (Goodwin 2ノード),oscillator,p2,r1,rep,internal
+suuri:25,2018 Homogeneous Time Constants (Goodwin 2ノード),oscillator,r1,p1,act,internal
+suuri:25,2018 Homogeneous Time Constants (Goodwin 2ノード),oscillator,p1,r2,act,internal
+suuri:25,2018 Homogeneous Time Constants (Goodwin 2ノード),oscillator,r2,p2,act,internal
+suuri:32,2020 Optimally Designed Model,toggle,TetR,LacI,rep,internal
+suuri:32,2020 Optimally Designed Model,toggle,LacI,TetR,rep,internal
+suuri:32,2020 Optimally Designed Model,toggle,aTc,TetR,rep,input
+suuri:32,2020 Optimally Designed Model,toggle,IPTG,LacI,rep,input
+betsuno:2,2000 Construction of a genetic toggle switch,toggle,u,v,rep,internal
+betsuno:2,2000 Construction of a genetic toggle switch,toggle,v,u,rep,internal
+betsuno:29,2005 同心円パターン A synthetic multicellular system,pattern,L,G,rep,internal
+betsuno:29,2005 同心円パターン A synthetic multicellular system,pattern,C,L,rep,internal
+betsuno:29,2005 同心円パターン A synthetic multicellular system,pattern,R,L,act,internal
+betsuno:29,2005 同心円パターン A synthetic multicellular system,pattern,R,C,act,internal
+betsuno:33,2007 Noise-induced switches,toggle,x,y,rep,internal
+betsuno:33,2007 Noise-induced switches,toggle,y,x,rep,internal
+betsuno:64,2020 Controlling spatiotemporal pattern (中川),toggle,TetR,LacI,rep,internal
+betsuno:64,2020 Controlling spatiotemporal pattern (中川),toggle,LacI,TetR,rep,internal
+betsuno:64,2020 Controlling spatiotemporal pattern (中川),toggle,AHL,TetR,act,input
+betsuno:64,2020 Controlling spatiotemporal pattern (中川),toggle,IPTG,LacI,rep,input
+furei_main:15,2013 Analysis and Design of a Genetic Circuit for Dynamic Metabolic Engineering,toggle+,R,L,act,internal
+furei_main:15,2013 Analysis and Design of a Genetic Circuit for Dynamic Metabolic Engineering,toggle+,C,L,rep,internal
+furei_main:15,2013 Analysis and Design of a Genetic Circuit for Dynamic Metabolic Engineering,toggle+,L,C,rep,internal
+furei_main:75,2016 Biosensing Vibrio cholerae,chain,LuxOp,gRNA,act,internal
+furei_main:75,2016 Biosensing Vibrio cholerae,chain,gRNA,GFP,rep,internal

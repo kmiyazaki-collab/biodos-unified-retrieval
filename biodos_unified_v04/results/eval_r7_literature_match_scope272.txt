@@ -1,0 +1,36 @@
+段階 0=式なし 1=式あり(ODE形でない/辺を復元できず) 2=辺は復元したが節点間の辺なし 3=節点間の辺あり
+pos {0: 47, 1: 52, 2: 0, 3: 17} 計 116
+neg {0: 225, 1: 42, 2: 0, 3: 3} 計 270
+
+節点間の辺をもつ復元網(系)の数: 27  由来の論文数: 20
+pos kairo:17 #1 辺3 節点6 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 0/24  2018] Opアンプ　早い遅いを組み合わせて　A Syntheti
+pos ooatari:4  #1 辺2 節点2  含む候補: toggle motif 4476/4476, IFFL 0/24  2014] 石松General Applicability of S
+pos ooatari:4  #2 辺2 節点2  含む候補: toggle motif 4476/4476, IFFL 0/24  2014] 石松General Applicability of S
+pos ooatari:16 #1 辺2 節点4 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 24/24  2017] シグマ　アンチシグマ　An Orthogonal Mul
+pos ooatari:22 #1 辺3 節点4  含む候補: toggle motif 0/4476, IFFL 0/24  2018] Reconfigurable Analog Signal
+pos ooatari:22 #2 辺4 節点4  含む候補: toggle motif 0/4476, IFFL 0/24  2018] Reconfigurable Analog Signal
+pos ooatari:35 #1 辺2 節点4 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 24/24  2019] 菌差込み　自動デザインAn Automated Biom
+pos ooatari:35 #2 辺1 節点2 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 24/24  2019] 菌差込み　自動デザインAn Automated Biom
+pos ooatari:39 #2 辺3 節点3  含む候補: toggle motif 0/4476, IFFL 24/24  2020] 回路温度感受性Assessment of Robustn
+pos ooatari:39 #3 辺3 節点3  含む候補: toggle motif 0/4476, IFFL 0/24  2020] 回路温度感受性Assessment of Robustn
+pos suuri:2  #1 辺1 節点2 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 24/24  2012] Computational Modeling of Sy
+pos suuri:25 #1 辺1 節点2 (非連結または1辺=情報量なし) 含む候補: toggle motif 4476/4476, IFFL 24/24  2018] Homogeneous Time Constants P
+pos suuri:25 #2 辺1 節点2 (非連結または1辺=情報量なし) 含む候補: toggle motif 4476/4476, IFFL 24/24  2018] Homogeneous Time Constants P
+pos suuri:25 #3 辺1 節点2 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 24/24  2018] Homogeneous Time Constants P
+pos suuri:32 #1 辺4 節点3  含む候補: toggle motif 4476/4476, IFFL 0/24  2020] Optimally Designed Model
+pos betsuno:2  #1 辺2 節点2  含む候補: toggle motif 4476/4476, IFFL 0/24  2000] Construction of a genetic to
+pos betsuno:29 #1 辺7 節点6  含む候補: toggle motif 0/4476, IFFL 0/24  2005] 同心円パターンA synthetic multicell
+pos betsuno:33 #1 辺2 節点2  含む候補: toggle motif 4476/4476, IFFL 0/24  2007] Noise-induced switches in
+pos betsuno:33 #2 辺4 節点4 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 0/24  2007] Noise-induced switches in
+pos betsuno:38 #1 辺1 節点2 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 24/24  2008] 振動細かい解析A fast, robust and tu
+pos betsuno:53 #1 辺6 節点9 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 0/24  2020] Investigating the dynamics
+pos betsuno:54 #1 辺4 節点5  含む候補: toggle motif 0/4476, IFFL 0/24  2020] qs振動Inducible cell-to-cell s
+pos betsuno:64 #1 辺2 節点2  含む候補: toggle motif 4476/4476, IFFL 0/24  2020]中川さんライバル　くさび図カタストロフィー理論　Contr
+pos 22011tsuika:4  #1 辺1 節点2 (非連結または1辺=情報量なし) 含む候補: toggle motif 4476/4476, IFFL 24/24  2017] 武田ODEモデルhalf rule_Interrogat
+neg furei_main:15 #1 辺3 節点3  含む候補: toggle motif 0/4476, IFFL 0/24  [2013] Analysis and Design of a Ge
+neg furei_main:75 #1 辺3 節点6 (非連結または1辺=情報量なし) 含む候補: toggle motif 0/4476, IFFL 0/24  [2016] Biosensing Vibrio cholerae 
+neg furei_main:194#1 辺2 節点3  含む候補: toggle motif 4476/4476, IFFL 0/24  [2017] Repurposing a Two-Component
+
+情報量のある復元網(連結で2辺以上): 14 系 / 由来 11 論文(正例 9 負例 2 )
+トグル候補4,476設計の部分構造になる情報量のある網: [('pos', 'ooatari', 4), ('pos', 'ooatari', 4), ('pos', 'suuri', 32), ('pos', 'betsuno', 2), ('pos', 'betsuno', 33), ('pos', 'betsuno', 64), ('neg', 'furei_main', 194)]
+IFFL候補24設計の部分構造になる情報量のある網: [('pos', 'ooatari', 39)]

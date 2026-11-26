@@ -1,0 +1,26 @@
+文献網 81 (正例 69 / 負例 12 )
+正例の網 69 件: 外した論文を除く参照でのスコア 中央値 0.75、スコア>0 63件、参照に一致なし(スコア0) 6件
+負例の網 12 件: スコア [0.802, 0.0, 0.957, 0.296, 0.5, 0.286, 0.4, 0.5, 0.286, 0.4, 0.842, 0.802] (一致した正例論文数 [27, 0, 22, 8, 4, 4, 3, 4, 4, 3, 6, 27] 負例論文数 [3, 0, 0, 4, 1, 2, 1, 1, 2, 1, 0, 3] )
+正例と負例の分離 AUC = 0.64  (負例12件のみ。統計的な意味は持たない)
+  負例: [2013] Analysis and Design of a Genetic Circuit for Dynamic  -> 0.802
+  負例: [2017] Repurposing a Two-Component System-Based Biosensor fo -> 0.0
+  負例: [2012] Automated Design of Genetic Toggle Switches -> 0.957
+  負例: [2016] An Orthogonal Permease -> 0.296
+  負例: [2016] Biosensing Vibrio cholerae -> 0.5
+  負例: [2017] Measurement of In -> 0.286
+  負例: [2017] Rational Modular RNA -> 0.4
+  負例: [2017] Repurposing a Two-Component -> 0.5
+  負例: [2018] Engineering a Glucosamine-6-phosphate -> 0.286
+  負例: [2017] Designing Synthetic Flexible -> 0.4
+  負例: [2018] Self-Adjusting Cytokine Neutralizer -> 0.842
+  負例: [2013] Analysis and Design -> 0.802
+正例でスコア0(参照に一致する網がなく、他の論文で裏づけられない): ['[2003] Response Delays and the Structure of Transcription Ne', '[2017] An Orthogonal Multi-input', '[2018] Quantitative Investigation of', '[2018] Reconfigurable Analog Signal', '[2004] Optimizing Genetic Circuits', '[2015] Rapidly Characterizing the Fast Dynamics of RNA Genet']
+
+参照の構成ごとの6構造のスコア(構造: 節点数・辺数。設計数はdemo参照)
+構造 | 全部(記録+論文) | 負例のトグル論文を除く | R7記録のみ | 論文から読んだ網のみ
+4節点4辺 | +0.62 | +0.62 | +0.50 | +0.59
+4節点5辺 | +0.68 | +0.68 | +0.50 | +0.65
+3節点6辺 | +0.81 | +0.88 | +0.72 | +0.82
+2節点2辺 | +0.88 | +0.96 | +0.80 | +0.86
+4節点5辺 | +0.35 | +0.35 | +0.00 | +0.35
+3節点3辺 | +0.61 | +0.61 | +0.50 | +0.56

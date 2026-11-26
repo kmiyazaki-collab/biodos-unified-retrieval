@@ -1,0 +1,4 @@
+PDF 275 件(二重登録3組を含む。論文は272本)、DOIを読み取れた数 265
+同じDOI 10.15252/msb.20156590 ['pos_22011tsuika_003__[2016] Orthogonal intercellular signaling.pdf', 'pos_betsuno_049__[2016] Orthogonal intercell.pdf']
+同じDOI 10.1021/acssynbio.0c00570 ['pos_22011tsuika_023__[2021] Potential Landscapes, Bifurcations,.pdf', 'pos_suuri_033__[2021] Potential Landscapes, Bifurcations,.pdf']
+同じDOI 10.1021/acssynbio.1c00024 ['pos_22011tsuika_027__[2021] Cell-Free Characterization of.pdf', 'pos_ooatari_041__[2021] Cell-Free Characterization of.pdf']

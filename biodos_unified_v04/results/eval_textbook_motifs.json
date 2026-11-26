@@ -1,0 +1,491 @@
+{
+ "variants": {
+  "全網": 81,
+  "論文本文から読んだ網のみ": 67,
+  "R7のHill式から復元した網のみ": 14,
+  "3辺以上または2節点循環の網": 62
+ },
+ "motifs": {
+  "T1_NAR": {
+   "id": "T1_NAR",
+   "section": "3.3 負の自己制御 p.28 図3.2",
+   "confirmation": "ページ画像で確認",
+   "variants": {
+    "全網": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "論文本文から読んだ網のみ": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "R7のHill式から復元した網のみ": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "3辺以上または2節点循環の網": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    }
+   },
+   "reasons": []
+  },
+  "T2_PAR": {
+   "id": "T2_PAR",
+   "section": "3.5 正の自己制御 p.35",
+   "confirmation": "ページ画像で確認(本文の記述)",
+   "variants": {
+    "全網": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "論文本文から読んだ網のみ": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "R7のHill式から復元した網のみ": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "3辺以上または2節点循環の網": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    }
+   },
+   "reasons": []
+  },
+  "T3_C1FFL": {
+   "id": "T3_C1FFL",
+   "section": "4.5 タイプ1コヒーレントFFL p.48 図4.5",
+   "confirmation": "ページ画像で確認(p.48 図4.5: XがYとZを、YがZを活性化。ANDゲート)",
+   "variants": {
+    "全網": {
+     "score": 0.85,
+     "pos_sum": 5.667,
+     "neg_sum": 0,
+     "n_pos_papers": 7,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "論文本文から読んだ網のみ": {
+     "score": 0.824,
+     "pos_sum": 4.667,
+     "neg_sum": 0,
+     "n_pos_papers": 6,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "R7のHill式から復元した網のみ": {
+     "score": 0.5,
+     "pos_sum": 1.0,
+     "neg_sum": 0,
+     "n_pos_papers": 1,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "3辺以上または2節点循環の網": {
+     "score": 0.75,
+     "pos_sum": 3.0,
+     "neg_sum": 0,
+     "n_pos_papers": 3,
+     "n_neg_papers": 0,
+     "flag": ""
+    }
+   },
+   "reasons": [
+    "正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#3) u>x(act), u>y(act), x>y(act)",
+    "正例 一致度1.00: [2003] The Coherent Feedforward Loop (betsuno:7#cffl) X>Y(act), X>Z(act), Y>Z(act)",
+    "正例 一致度1.00: [2021] Cell-Free Characterization of CFFL (ooatari:41#cffl) X>Y(act), X>Z(act), Y>Z(act)",
+    "正例 一致度0.67: [2012] E. coli Cell-Free Expression Toolbox (kairo:2#cascade) s70>s28(act), s28>GFP(act)",
+    "正例 一致度0.67: [2018] Quantitative Investigation of (ooatari:21#QS) LuxR>LuxI(act), LuxR>GFP(act)",
+    "正例 一致度0.67: [2011] A sensing array of radically coupled genetic biopixels (betsuno:43#biopixel) LuxR>luxI_promoter(act), NDH-2_/_H2O2>luxI_promoter(act)"
+   ]
+  },
+  "T4_I1FFL": {
+   "id": "T4_I1FFL",
+   "section": "4.7 タイプ1インコヒーレントFFL p.57 図4.11",
+   "confirmation": "ページ画像で確認(XがZとYを活性化、YがZを抑制)",
+   "variants": {
+    "全網": {
+     "score": 0.607,
+     "pos_sum": 7.0,
+     "neg_sum": 1.333,
+     "n_pos_papers": 9,
+     "n_neg_papers": 2,
+     "flag": "正例と負例の両方に一致(要確認)"
+    },
+    "論文本文から読んだ網のみ": {
+     "score": 0.56,
+     "pos_sum": 6.0,
+     "neg_sum": 1.333,
+     "n_pos_papers": 8,
+     "n_neg_papers": 2,
+     "flag": "正例と負例の両方に一致(要確認)"
+    },
+    "R7のHill式から復元した網のみ": {
+     "score": 0.5,
+     "pos_sum": 1.0,
+     "neg_sum": 0,
+     "n_pos_papers": 1,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "3辺以上または2節点循環の網": {
+     "score": 0.75,
+     "pos_sum": 3.0,
+     "neg_sum": 0,
+     "n_pos_papers": 3,
+     "n_neg_papers": 0,
+     "flag": ""
+    }
+   },
+   "reasons": [
+    "正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#2) u>x(act), u>y(act), x>y(rep)",
+    "正例 一致度1.00: [2004] Spatiotemporal control of gene expression (パルス発生) (betsuno:22#iffl) X>Y(act), X>Z(act), Y>Z(rep)",
+    "正例 一致度1.00: [2017] The Timing of (suuri:21#IFFL type-1) AraC>LacI(act), LacI>YFP(rep), AraC>YFP(act)",
+    "負例 一致度0.67: [2016] Biosensing Vibrio cholerae (furei_main:75#sensor+inverter) LuxO>gRNA(act), gRNA>GFP(rep)",
+    "負例 一致度0.67: [2017] Repurposing a Two-Component (furei_main:194#sense-and-kill) LuxO>gRNA(act), gRNA>lysis_protein(rep)",
+    "正例 一致度0.67: [2018] Quantitative Investigation of (ooatari:21#QS) LuxR>LuxI(act), LuxR>GFP(act)"
+   ]
+  },
+  "T5_SIM3": {
+   "id": "T5_SIM3",
+   "section": "5.2 単入力モジュール p.75 図5.1",
+   "confirmation": "ページ画像で確認(ターゲットの数と符号は例示。XはSIMで通常自己制御を行う)",
+   "variants": {
+    "全網": {
+     "score": 0.5,
+     "pos_sum": 1.0,
+     "neg_sum": 0,
+     "n_pos_papers": 1,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "論文本文から読んだ網のみ": {
+     "score": 0.5,
+     "pos_sum": 1.0,
+     "neg_sum": 0,
+     "n_pos_papers": 1,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "R7のHill式から復元した網のみ": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "3辺以上または2節点循環の網": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    }
+   },
+   "reasons": [
+    "正例 一致度1.00: [2018] Quantitative Investigation of (ooatari:21#QS) LuxR>LuxI(act), LuxR>GFP(act)"
+   ]
+  },
+  "T6_DPFB": {
+   "id": "T6_DPFB",
+   "section": "6.2.1 二重の正のフィードバックループ p.98 図6.1",
+   "confirmation": "ページ画像で確認",
+   "variants": {
+    "全網": {
+     "score": 0.667,
+     "pos_sum": 2.0,
+     "neg_sum": 0,
+     "n_pos_papers": 2,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "論文本文から読んだ網のみ": {
+     "score": 0.667,
+     "pos_sum": 2.0,
+     "neg_sum": 0,
+     "n_pos_papers": 2,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "R7のHill式から復元した網のみ": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "3辺以上または2節点循環の網": {
+     "score": 0.667,
+     "pos_sum": 2.0,
+     "neg_sum": 0,
+     "n_pos_papers": 2,
+     "n_neg_papers": 0,
+     "flag": ""
+    }
+   },
+   "reasons": [
+    "正例 一致度1.00: [2021] Winner-takes-all resource competition (betsuno:65#cbs) M1>M2(act), M2>M1(act)",
+    "正例 一致度1.00: [2013] Noise Attenuation in (suuri:5#mutual activation) A>B(act), B>A(act)"
+   ]
+  },
+  "T7_DNFB": {
+   "id": "T7_DNFB",
+   "section": "6.2.1 二重の負のフィードバックループ p.98 図6.1",
+   "confirmation": "ページ画像で確認(既存の相互抑制と同型)",
+   "variants": {
+    "全網": {
+     "score": 0.875,
+     "pos_sum": 22.0,
+     "neg_sum": 1.0,
+     "n_pos_papers": 22,
+     "n_neg_papers": 1,
+     "flag": "正例と負例の両方に一致(要確認)"
+    },
+    "論文本文から読んだ網のみ": {
+     "score": 0.857,
+     "pos_sum": 19.0,
+     "neg_sum": 1.0,
+     "n_pos_papers": 19,
+     "n_neg_papers": 1,
+     "flag": "正例と負例の両方に一致(要確認)"
+    },
+    "R7のHill式から復元した網のみ": {
+     "score": 0.8,
+     "pos_sum": 4.0,
+     "neg_sum": 0,
+     "n_pos_papers": 4,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "3辺以上または2節点循環の網": {
+     "score": 0.875,
+     "pos_sum": 22.0,
+     "neg_sum": 1.0,
+     "n_pos_papers": 22,
+     "n_neg_papers": 1,
+     "flag": "正例と負例の両方に一致(要確認)"
+    }
+   },
+   "reasons": [
+    "負例 一致度1.00: [2012] Automated Design of Genetic Toggle Switches (furei_main:5#toggle) CI>CI434(rep), CI434>CI(rep)",
+    "正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#1) v>u(rep), u>v(rep)",
+    "正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#2) v>u(rep), u>v(rep)",
+    "正例 一致度1.00: 2000] Construction of a genetic toggle switch in Escherichia coli (betsuno:2#1) v>u(rep), u>v(rep)",
+    "正例 一致度1.00: 2007] Noise-induced switches in (betsuno:33#1) y>x(rep), x>y(rep)",
+    "正例 一致度1.00: 2020]中川さんライバル　くさび図カタストロフィー理論　Controlling spatiotemporal pattern (betsuno:64#1) TetR>LacI(rep), LacI>TetR(rep)"
+   ]
+  },
+  "T8_MOFFL": {
+   "id": "T8_MOFFL",
+   "section": "5.5 マルチ出力FFL p.83-84 図5.8",
+   "confirmation": "ページ画像で確認(p.84 図5.8: XがYとZ1..Znを、YがZ1..Znを活性化。ORゲート)",
+   "variants": {
+    "全網": {
+     "score": 0.857,
+     "pos_sum": 6.0,
+     "neg_sum": 0,
+     "n_pos_papers": 7,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "論文本文から読んだ網のみ": {
+     "score": 0.833,
+     "pos_sum": 5.0,
+     "neg_sum": 0,
+     "n_pos_papers": 6,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "R7のHill式から復元した網のみ": {
+     "score": 0.5,
+     "pos_sum": 1.0,
+     "neg_sum": 0,
+     "n_pos_papers": 1,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "3辺以上または2節点循環の網": {
+     "score": 0.75,
+     "pos_sum": 3.0,
+     "neg_sum": 0,
+     "n_pos_papers": 3,
+     "n_neg_papers": 0,
+     "flag": ""
+    }
+   },
+   "reasons": [
+    "正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#3) u>x(act), u>y(act), x>y(act)",
+    "正例 一致度1.00: [2003] The Coherent Feedforward Loop (betsuno:7#cffl) X>Y(act), X>Z(act), Y>Z(act)",
+    "正例 一致度1.00: [2021] Cell-Free Characterization of CFFL (ooatari:41#cffl) X>Y(act), X>Z(act), Y>Z(act)",
+    "正例 一致度1.00: [2018] Quantitative Investigation of (ooatari:21#QS) LuxR>LuxI(act), LuxR>GFP(act)",
+    "正例 一致度0.67: [2012] E. coli Cell-Free Expression Toolbox (kairo:2#cascade) s70>s28(act), s28>GFP(act)",
+    "正例 一致度0.67: [2011] A sensing array of radically coupled genetic biopixels (betsuno:43#biopixel) LuxR>luxI_promoter(act), NDH-2_/_H2O2>luxI_promoter(act)"
+   ]
+  },
+  "T9_CASC": {
+   "id": "T9_CASC",
+   "section": "6.2.3 長い転写カスケード p.101 図6.4",
+   "confirmation": "ページ画像で確認(p.101 図6.4: X→Y→Zの活性化カスケード)",
+   "variants": {
+    "全網": {
+     "score": 0.667,
+     "pos_sum": 2.0,
+     "neg_sum": 0,
+     "n_pos_papers": 2,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "論文本文から読んだ網のみ": {
+     "score": 0.667,
+     "pos_sum": 2.0,
+     "neg_sum": 0,
+     "n_pos_papers": 2,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "R7のHill式から復元した網のみ": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    },
+    "3辺以上または2節点循環の網": {
+     "score": 0.0,
+     "pos_sum": 0,
+     "neg_sum": 0,
+     "n_pos_papers": 0,
+     "n_neg_papers": 0,
+     "flag": ""
+    }
+   },
+   "reasons": [
+    "正例 一致度1.00: [2012] E. coli Cell-Free Expression Toolbox (kairo:2#cascade) s70>s28(act), s28>GFP(act)",
+    "正例 一致度1.00: 2019] 通信　微細正方チャンバー　Spatiotemporal Dynamics of (kairo:32#consortium) RhlI>RhlR(act), RhlR>sfCFP(act)"
+   ]
+  }
+ },
+ "rank_by_variant": {
+  "全網": [
+   "T7_DNFB",
+   "T8_MOFFL",
+   "T3_C1FFL",
+   "T6_DPFB",
+   "T9_CASC",
+   "T4_I1FFL",
+   "T5_SIM3",
+   "T1_NAR",
+   "T2_PAR"
+  ],
+  "論文本文から読んだ網のみ": [
+   "T7_DNFB",
+   "T8_MOFFL",
+   "T3_C1FFL",
+   "T6_DPFB",
+   "T9_CASC",
+   "T4_I1FFL",
+   "T5_SIM3",
+   "T1_NAR",
+   "T2_PAR"
+  ],
+  "R7のHill式から復元した網のみ": [
+   "T7_DNFB",
+   "T3_C1FFL",
+   "T4_I1FFL",
+   "T8_MOFFL",
+   "T1_NAR",
+   "T2_PAR",
+   "T5_SIM3",
+   "T6_DPFB",
+   "T9_CASC"
+  ],
+  "3辺以上または2節点循環の網": [
+   "T7_DNFB",
+   "T3_C1FFL",
+   "T4_I1FFL",
+   "T8_MOFFL",
+   "T6_DPFB",
+   "T1_NAR",
+   "T2_PAR",
+   "T5_SIM3",
+   "T9_CASC"
+  ]
+ },
+ "leave_one_paper_out_span": {
+  "T1_NAR": [
+   0.0,
+   0.0
+  ],
+  "T2_PAR": [
+   0.0,
+   0.0
+  ],
+  "T3_C1FFL": [
+   0.824,
+   0.85
+  ],
+  "T4_I1FFL": [
+   0.56,
+   0.731
+  ],
+  "T5_SIM3": [
+   0.0,
+   0.5
+  ],
+  "T6_DPFB": [
+   0.5,
+   0.667
+  ],
+  "T7_DNFB": [
+   0.87,
+   0.957
+  ],
+  "T8_MOFFL": [
+   0.833,
+   0.857
+  ],
+  "T9_CASC": [
+   0.5,
+   0.667
+  ]
+ },
+ "n_papers": 70
+}

@@ -1,0 +1,229 @@
+﻿label,r7_sheet,r7_row,system,source,target,effect(act/rep),"confidence(高=high,中=medium,低=low)",informative(>=2 connected edges),motif,reading_batch
+pos,kairo,23,toggle,LacI,TetR,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,kairo,23,toggle,TetR,LacI,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,ooatari,27,toggle,TetR,LacI,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,ooatari,27,toggle,LacI,TetR,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,ooatari,38,toggle,LacI,TetR,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,ooatari,38,toggle,TetR,LacI,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,kairo,11,toggle,LacI,TetR,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,kairo,11,toggle,TetR,LacI,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,betsuno,61,toggle,CI,LacI,rep,中,True,2節点相互抑制,paper_reading_20261107
+pos,betsuno,61,toggle,LacI,CI,rep,中,True,2節点相互抑制,paper_reading_20261107
+pos,betsuno,63,toggle,T1,T2,rep,中,True,2節点相互抑制,paper_reading_20261107
+pos,betsuno,63,toggle,T2,T1,rep,中,True,2節点相互抑制,paper_reading_20261107
+pos,betsuno,50,toggle,N1,N2,rep,中,True,2節点相互抑制,paper_reading_20261107
+pos,betsuno,50,toggle,N2,N1,rep,中,True,2節点相互抑制,paper_reading_20261107
+pos,betsuno,19,toggle,a,b,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,betsuno,19,toggle,b,a,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,suuri,33,mutinh,A,B,rep,中,True,2節点相互抑制,paper_reading_20261107
+pos,suuri,33,mutinh,B,A,rep,中,True,2節点相互抑制,paper_reading_20261107
+pos,betsuno,10,oscillator,NRI,LacI,act,中,True,2節点 活性化-抑制ループ,paper_reading_20261107
+pos,betsuno,10,oscillator,LacI,NRI,rep,中,True,2節点 活性化-抑制ループ,paper_reading_20261107
+pos,betsuno,65,cbs,M1,M2,act,中,True,2節点相互活性化,paper_reading_20261107
+pos,betsuno,65,cbs,M2,M1,act,中,True,2節点相互活性化,paper_reading_20261107
+pos,betsuno,7,cffl,X,Y,act,高,True,コヒーレントFFL(型1),paper_reading_20261107
+pos,betsuno,7,cffl,X,Z,act,高,True,コヒーレントFFL(型1),paper_reading_20261107
+pos,betsuno,7,cffl,Y,Z,act,高,True,コヒーレントFFL(型1),paper_reading_20261107
+pos,ooatari,41,cffl,X,Y,act,中,True,コヒーレントFFL(型1),paper_reading_20261107
+pos,ooatari,41,cffl,X,Z,act,中,True,コヒーレントFFL(型1),paper_reading_20261107
+pos,ooatari,41,cffl,Y,Z,act,中,True,コヒーレントFFL(型1),paper_reading_20261107
+pos,betsuno,22,iffl,X,Y,act,高,True,不整合FFL(型1),paper_reading_20261107
+pos,betsuno,22,iffl,X,Z,act,高,True,不整合FFL(型1),paper_reading_20261107
+pos,betsuno,22,iffl,Y,Z,rep,高,True,不整合FFL(型1),paper_reading_20261107
+pos,betsuno,50,iffl,X,Y,act,低,True,不整合FFL(型1),paper_reading_20261107
+pos,betsuno,50,iffl,X,Z,act,低,True,不整合FFL(型1),paper_reading_20261107
+pos,betsuno,50,iffl,Y,Z,rep,低,True,不整合FFL(型1),paper_reading_20261107
+pos,betsuno,4,cascade,LacI,TetR,rep,中,True,抑制の連鎖,paper_reading_20261107
+pos,betsuno,4,cascade,TetR,GFP,rep,中,True,抑制の連鎖,paper_reading_20261107
+pos,kairo,2,cascade,s70,s28,act,中,True,活性化の連鎖,paper_reading_20261107
+pos,kairo,2,cascade,s28,GFP,act,中,True,活性化の連鎖,paper_reading_20261107
+pos,kairo,14,and,QS,HrpR,act,中,True,AND型論理ゲート,paper_reading_20261107
+pos,kairo,14,and,SP,HrpS,act,中,True,AND型論理ゲート,paper_reading_20261107
+pos,kairo,14,and,HrpR,Out,act,中,True,AND型論理ゲート,paper_reading_20261107
+pos,kairo,14,and,HrpS,Out,act,中,True,AND型論理ゲート,paper_reading_20261107
+neg,furei_main,5,toggle,CI,CI434,rep,高,True,2節点相互抑制,paper_reading_20261107
+neg,furei_main,5,toggle,CI434,CI,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,kairo,53,toggle,LacI,TetR,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,kairo,53,toggle,TetR,LacI,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,ooatari,10,toggle,A,B,rep,高,True,2節点相互抑制(2株),paper_reading_20261107
+pos,ooatari,10,toggle,B,A,rep,高,True,2節点相互抑制(2株),paper_reading_20261107
+pos,kairo,38,cascade,Tra,Las,act,低,True,活性化の連鎖,paper_reading_20261107
+pos,kairo,38,cascade,Las,RFP,act,低,True,活性化の連鎖,paper_reading_20261107
+pos,suuri,13,toggle,u,v,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,suuri,13,toggle,v,u,rep,高,True,2節点相互抑制,paper_reading_20261107
+pos,ooatari,16,sigma,sigma,GFP,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,16,sigma,antisigma,sigma,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,11,oscillator,LacI,AraC,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,11,oscillator,LacI,GFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,11,oscillator,AraC,LacI,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,11,oscillator,AraC,GFP,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,6,two-gene,U,GFP,rep,中,False,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,15,3-node enumeration,A,C,act,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,71,permease-inducer-repressor,permease,inducer,act,中,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,71,permease-inducer-repressor,inducer,repressor,rep,中,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,71,permease-inducer-repressor,repressor,permease,rep,中,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,75,sensor+inverter,LuxO,gRNA,act,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,75,sensor+inverter,gRNA,GFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,88,ExsA circuit,ExsA,GFP,act,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,85,OtrR inducible,OtrR,otrBp_output,rep,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,94,NF/NR,TetR,pump,rep,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,144,CRISPRi,dCas9-sgRNA,mtrABC,rep,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,159,Csy4,Csy4,reporter_mRNA,rep,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,180,GAL network,Gal1p/Gal3p,Gal80p,rep,中,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,180,GAL network,Gal80p,Gal4p,rep,中,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,180,GAL network,Gal4p,GAL80,act,中,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,185,DAPG-Off,PhlF-VP16,target_gene,act,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,188,CsrA/CsrB,CsrB,CsrA,rep,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,188,CsrA/CsrB,CsrA,GFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,198,ROC/Ribo,GEV,gate,act,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,194,sense-and-kill,LuxO,gRNA,act,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,194,sense-and-kill,gRNA,lysis_protein,rep,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,219,split TetR,TetR,YFP,rep,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,11,curli,cis-repressing_RNA,csgA,rep,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,228,ribozyme valve,GlcN6P,glmS_ribozyme,act,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,228,ribozyme valve,glmS_ribozyme,pfkA,rep,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,228,ribozyme valve,glmS_ribozyme,glmM,rep,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,23,MerR sensor,MerR,curli_operon,act,中,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,20,positive feedback,TetR,gfp/asRNA,rep,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,20,positive feedback,asRNA,TetR,rep,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,32,a1-alpha2,a1-alpha2_complex,hsg,rep,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,35,NO sentinel,NsrR,hmp_promoter_output,rep,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,77,AHL-LuxR,LuxR,PluxR_output,act,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,44,NF-kB feedback,NF-kB,synthetic_promoter_outpu,act,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,44,NF-kB feedback,NF-kB,IkB,act,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_jikken,44,NF-kB feedback,IkB,NF-kB,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,18,riboregulator,Rta,gene,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,21,QS,LuxR,LuxI,act,中,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,21,QS,LuxR,GFP,act,中,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,22,IFFL,T7RNAP,GFP,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,22,IFFL,LacI,GFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,23,oscillator,sigma28,C1,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,23,oscillator,C1,sigma28,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,23,oscillator,C1,deGFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,31,cross-repression,R_A,R_B,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,31,cross-repression,R_B,R_A,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,24,recombinase,FlpO,promoter/CAR,act,中,False,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,32,inducible repressor,I,O,rep,中,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,2,toggle,LacI,cIts,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,2,toggle,cIts,LacI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,2,toggle,LacI,GFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,3,repressilator,LacI,TetR,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,3,repressilator,TetR,cI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,3,repressilator,cI,LacI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,3,repressilator,TetR,GFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,13,autoactivation,cI857,GFP,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,28,lac positive feedback,TMG,LacYLacY,act,中,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,28,lac,LacI,Plac-GFP,rep,高,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,25,IMPLIES+inverter,LacI,CI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,25,IMPLIES+inverter,CI,EYFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,29,band-detect,LuxR,CI,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,29,band-detect,LuxR,LacIM1,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,29,band-detect,CI,LacI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,29,band-detect,LacI,GFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,29,band-detect,LacIM1,GFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,29,band-detect,LuxR,GFP,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,33,toggle,LacI,cI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,33,toggle,cI,LacI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,38,dual-feedback oscillator,AraC,LacI,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,38,dual-feedback oscillator,LacI,AraC,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,42,synchronized quorum clock,LuxR,luxI_promoter,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,43,biopixel,LuxR,luxI_promoter,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,43,biopixel,NDH-2_/_H2O2,luxI_promoter,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,46,dual-feedback oscillator (Stricker型),AraC,LacI,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,46,dual-feedback oscillator (Stricker型),LacI,AraC,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,55,dCas9 ring oscillator,sgRNA,sgRNA_promoter,rep,中,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,53,AHL receiver,LuxR,RFP,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,53,two-strain oscillator,activator_strain_C4-HSL_,itself,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,53,two-strain oscillator,3-OHC14-HSL,aiiA_AHLs,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,62,TES sensor/NOT,input_promoter_repressor,output_promoter,rep,中,False,,paper_reading_batch_xx0-31_20261108
+pos,betsuno,49,relay/positive feedback,relay_device_A,relay_device_B,act,中,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,2,density-dependent stripe,LuxR,cI,act,中,True,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,2,density-dependent stripe,cI,cheZ,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,11,Turing activator-inhibitor,A3OC12HSL/LasR,LasI,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,11,Turing activator-inhibitor,A3OC12HSL/LasR,IC4HSL,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,11,Turing activator-inhibitor,IC4HSL/RhlR,CI,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,11,Turing activator-inhibitor,CI,"LasI,_RhlI,_LasR,_RhlR",rep,高,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,11,Turing activator-inhibitor,LacI,CI/GFP,rep,高,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,5,toehold switch AND/NOT,trigger_RNA,switch_RNA,act,中,False,,paper_reading_batch_xx0-31_20261108
+pos,suuri,5,mutual activation,A,B,act,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,5,mutual activation,B,A,act,中,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,39,IFFL,TetR,GFP,rep,高,False,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,40,repressilator,dCas9-sgRNA,TetR,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,40,repressilator,TetR,cI,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,40,repressilator,cI,dCas9-sgRNA,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,27,CFFL,sigma28,output,act,中,True,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,27,CFFL,trigger,output,act,中,True,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,43,QS-MTS,LuxR,LuxI,act,中,False,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,43,QS-MTS,LacI,Plux-lacO_output,rep,中,False,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,43,QS-MTS,TetR,gltA,rep,中,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,27,cell-free CFFL,trigger_RNA,toehold_switch,act,中,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,27,cell-free CFFL,σ28,output_RNA/eGFP,act,中,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,15,RpaR/LuxR relay,RpaR_系,LuxR_系の_promoter,act,中,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,15,RpaR/LuxR relay,LuxR_系,RpaR_系の_promoter,act,中,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,24,receiver,OHC14_+_CinR,Pcin,act,高,False,,paper_reading_batch_xx0-31_20261108
+pos,22011tsuika,24,sender,LacI,PlacO,rep,高,False,,paper_reading_batch_xx0-31_20261108
+pos,suuri,9,controller,V,X1,act,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,9,controller,X1,Xl,act,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,9,controller,Xl,V,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,21,IFFL type-1,AraC,LacI,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,21,IFFL type-1,LacI,YFP,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,21,IFFL type-1,AraC,YFP,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,24,flip-flop,x1,x2,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,24,flip-flop,x2,x1,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,25,two-node oscillator,p2,r1,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,25,two-node oscillator,r1,p1,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,25,two-node oscillator,p1,r2,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,25,two-node oscillator,r2,p2,act,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,26,toggle,TetR,LacI,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,26,toggle,LacI,TetR,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,26,repressilator,LacI,TetR,rep,中,False,,paper_reading_batch_xx0-31_20261108
+pos,suuri,28,adaptation controller,z,z*,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,28,adaptation controller,z*,z,rep,中,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,32,toggle,LacI,TetR,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,32,toggle,TetR,LacI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,37,toggle,LacI,cI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+pos,suuri,37,toggle,cI,LacI,rep,高,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_letter,37,Q system,QF,GFP,act,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_letter,49,biosensor,MerR,reporter,act,中,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_letter,61,RBP assay,RBP,reporter,rep,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_letter,71,feedback controller,X,target_gene,act,中,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_letter,74,metabolic feedback,TetR,gene,rep,中,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_letter,90,T7 circuit,T7RNAP,GFP,act,高,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,2,double-repression sensor,protein,signal2,rep,中,False,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,15,QS+toggle,LuxR,LacI,act,中,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,15,QS+toggle,LacI,cI,rep,中,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,15,QS+toggle,cI,LacI,rep,中,True,,paper_reading_batch_xx0-31_20261108
+neg,furei_main,28,shRNA/morpholino,shRNA,DsRed,rep,高,False,,paper_reading_batch_xx0-31_20261108
+pos,ooatari,5,concentration tracker,CusR,antiscaffold,act,中,True,,added_after_chatgpt_comparison_20261108
+pos,ooatari,5,concentration tracker,antiscaffold,scaffold,rep,中,True,,added_after_chatgpt_comparison_20261108
+pos,ooatari,7,RNA cascade,AS-2,AS-1,rep,高,True,,added_after_chatgpt_comparison_20261108
+pos,ooatari,7,RNA cascade,AS-1,Att-1,rep,高,True,,added_after_chatgpt_comparison_20261108
+pos,ooatari,17,dual-feedback oscillator,AraC,LacI,act,高,True,,added_after_chatgpt_comparison_20261108
+pos,ooatari,17,dual-feedback oscillator,LacI,AraC,rep,高,True,,added_after_chatgpt_comparison_20261108
+pos,kairo,32,consortium,RhlI,RhlR,act,中,True,活性化の連鎖(2株),paper_reading_20261110_scope272
+pos,kairo,32,consortium,RhlR,sfCFP,act,中,True,活性化の連鎖(2株),paper_reading_20261110_scope272
+pos,kairo,44,iPopQC,Inducer,NanR,act,高,True,活性化-抑制の連鎖,paper_reading_20261110_scope272
+pos,kairo,44,iPopQC,NanR,essential_gene,rep,高,True,活性化-抑制の連鎖,paper_reading_20261110_scope272
+pos,kairo,29,split-T7 AND,AraC,T7_N,act,中,True,AND型論理ゲート,paper_reading_20261110_scope272
+pos,kairo,29,split-T7 AND,LacI,T7_C,rep,中,True,AND型論理ゲート,paper_reading_20261110_scope272
+pos,kairo,29,split-T7 AND,T7_N,eGFP,act,中,True,AND型論理ゲート,paper_reading_20261110_scope272
+pos,kairo,29,split-T7 AND,T7_C,eGFP,act,中,True,AND型論理ゲート,paper_reading_20261110_scope272
+pos,kairo,20,signaler-responder,TetR,LuxI,rep,中,True,活性化の連鎖(2株),paper_reading_20261110_scope272
+pos,kairo,20,signaler-responder,LuxI,LuxR,act,中,True,活性化の連鎖(2株),paper_reading_20261110_scope272
+pos,kairo,20,signaler-responder,LuxR,Cro,act,中,True,活性化の連鎖(2株),paper_reading_20261110_scope272
+pos,kairo,20,signaler-responder,Cro,lacZ,act,中,True,活性化の連鎖(2株),paper_reading_20261110_scope272
+pos,kairo,26,AND gate,LuxR,HrpR,act,中,True,AND型論理ゲート,paper_reading_20261110_scope272
+pos,kairo,26,AND gate,TetR,HrpS,rep,中,True,AND型論理ゲート,paper_reading_20261110_scope272
+pos,kairo,26,AND gate,HrpR,Out,act,中,True,AND型論理ゲート,paper_reading_20261110_scope272
+pos,kairo,26,AND gate,HrpS,Out,act,中,True,AND型論理ゲート,paper_reading_20261110_scope272
+pos,kairo,35,Q-CRISPRi,LuxR,dCas9,act,高,True,活性化-抑制の連鎖,paper_reading_20261110_scope272
+pos,kairo,35,Q-CRISPRi,dCas9,EGFP,rep,高,True,活性化-抑制の連鎖,paper_reading_20261110_scope272
+pos,kairo,17,Bio-OpAmp,AHL,sgRNA1,act,高,True,負フィードバック(オペアンプ),paper_reading_20261110_scope272
+pos,kairo,17,Bio-OpAmp,Ara,sgRNA2,act,高,True,負フィードバック(オペアンプ),paper_reading_20261110_scope272
+pos,kairo,17,Bio-OpAmp,sgRNA1,LuxI,rep,高,True,負フィードバック(オペアンプ),paper_reading_20261110_scope272
+pos,kairo,17,Bio-OpAmp,sgRNA2,AiiA,rep,高,True,負フィードバック(オペアンプ),paper_reading_20261110_scope272
+pos,kairo,17,Bio-OpAmp,LuxI,AHL,act,高,True,負フィードバック(オペアンプ),paper_reading_20261110_scope272
+pos,kairo,17,Bio-OpAmp,AiiA,AHL,rep,高,True,負フィードバック(オペアンプ),paper_reading_20261110_scope272
+pos,kairo,47,OptoQ-INVRT,EL222,QS,act,高,True,活性化-抑制の連鎖,paper_reading_20261110_scope272
+pos,kairo,47,OptoQ-INVRT,QS,QF2,rep,高,True,活性化-抑制の連鎖,paper_reading_20261110_scope272
+pos,kairo,47,OptoQ-INVRT,QF2,GFP,act,高,True,活性化-抑制の連鎖,paper_reading_20261110_scope272

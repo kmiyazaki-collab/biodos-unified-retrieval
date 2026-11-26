@@ -1,0 +1,6 @@
+src,dst,effect,site
+X,W,act,luxR_bs
+X,Z,act,luxR_bs
+Y,W,act,luxR_bs
+Y,Z,act,luxR_bs
+Z,W,rep,tetR_bs

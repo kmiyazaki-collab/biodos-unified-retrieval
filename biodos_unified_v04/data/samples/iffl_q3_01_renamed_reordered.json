@@ -1,0 +1,75 @@
+{
+ "format": "biodos-network/1",
+ "id": "iffl_q3_01_renamed",
+ "family": "iffl",
+ "nodes": [
+  {
+   "id": "d",
+   "role": "W",
+   "plugs": []
+  },
+  {
+   "id": "c",
+   "role": "Z",
+   "plugs": [
+    {
+     "site": "tetR_bs",
+     "effect": "rep"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "role": "Y",
+   "plugs": [
+    {
+     "site": "luxR_bs",
+     "effect": "act"
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "role": "X",
+   "plugs": [
+    {
+     "site": "luxR_bs",
+     "effect": "act"
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "src": "c",
+   "dst": "d",
+   "effect": "rep",
+   "site": "tetR_bs"
+  },
+  {
+   "src": "b",
+   "dst": "c",
+   "effect": "act",
+   "site": "luxR_bs"
+  },
+  {
+   "src": "b",
+   "dst": "d",
+   "effect": "act",
+   "site": "luxR_bs"
+  },
+  {
+   "src": "a",
+   "dst": "c",
+   "effect": "act",
+   "site": "luxR_bs"
+  },
+  {
+   "src": "a",
+   "dst": "d",
+   "effect": "act",
+   "site": "luxR_bs"
+  }
+ ],
+ "params": []
+}

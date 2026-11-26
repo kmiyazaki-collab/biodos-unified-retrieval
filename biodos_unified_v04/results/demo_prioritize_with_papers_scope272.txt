@@ -1,0 +1,32 @@
+照合に使う文献網(情報量あり): 81 系 (正例 69 / 負例 12 )
+候補 4839 設計 / 構造 6 種類
+    5設計 4節点4辺 正例一致度 1.00(11論文) 負例一致度 1.00(2論文) 優先度スコア +0.62(正例合計10.3・負例合計2.0) 正例と負例の両方に一致(要確認)
+         負例 一致度1.00: [2016] Biosensing Vibrio cholerae (furei_main:75#sensor+inverter) LuxO>gRNA(act), gRNA>GFP(rep)
+         負例 一致度1.00: [2017] Repurposing a Two-Component (furei_main:194#sense-and-kill) LuxO>gRNA(act), gRNA>lysis_protein(rep)
+         正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#2) u>x(act), u>y(act), x>y(rep)
+         正例 一致度1.00: [2004] Spatiotemporal control of gene expression (パルス発生) (betsuno:22#iffl) X>Y(act), X>Z(act), Y>Z(rep)
+   19設計 4節点5辺 正例一致度 1.00(11論文) 負例一致度 0.67(2論文) 優先度スコア +0.68(正例合計9.0・負例合計1.3) 正例と負例の両方に一致(要確認)
+         正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#2) u>x(act), u>y(act), x>y(rep)
+         正例 一致度1.00: [2004] Spatiotemporal control of gene expression (パルス発生) (betsuno:22#iffl) X>Y(act), X>Z(act), Y>Z(rep)
+         正例 一致度1.00: [2011] A sensing array of radically coupled genetic biopixels (betsuno:43#biopixel) LuxR>luxI_promoter(act), NDH-2_/_H2O2>luxI_p
+         正例 一致度1.00: [2021] Cell-Free Characterization of (22011tsuika:27#CFFL) sigma28>output(act), trigger>output(act)
+ 4503設計 3節点6辺 正例一致度 1.00(26論文) 負例一致度 1.00(4論文) 優先度スコア +0.81(正例合計23.5・負例合計2.0) 正例と負例の両方に一致(要確認)
+         負例 一致度1.00: [2012] Automated Design of Genetic Toggle Switches (furei_main:5#toggle) CI>CI434(rep), CI434>CI(rep)
+         正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#1) v>u(r
+         正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#2) v>u(r
+         正例 一致度1.00: 2000] Construction of a genetic toggle switch in Escherichia coli (betsuno:2#1) v>u(rep), u>v(rep)
+  290設計 2節点2辺 正例一致度 1.00(22論文) 負例一致度 1.00(1論文) 優先度スコア +0.88(正例合計22.0・負例合計1.0) 正例と負例の両方に一致(要確認)
+         負例 一致度1.00: [2012] Automated Design of Genetic Toggle Switches (furei_main:5#toggle) CI>CI434(rep), CI434>CI(rep)
+         正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#1) v>u(r
+         正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#2) v>u(r
+         正例 一致度1.00: 2000] Construction of a genetic toggle switch in Escherichia coli (betsuno:2#1) v>u(rep), u>v(rep)
+    8設計 4節点5辺 正例一致度 0.67(5論文) 負例一致度 0.67(2論文) 優先度スコア +0.35(正例合計3.3・負例合計1.3) 正例と負例の両方に一致(要確認)
+         負例 一致度0.67: [2016] Biosensing Vibrio cholerae (furei_main:75#sensor+inverter) LuxO>gRNA(act), gRNA>GFP(rep)
+         負例 一致度0.67: [2017] Repurposing a Two-Component (furei_main:194#sense-and-kill) LuxO>gRNA(act), gRNA>lysis_protein(rep)
+         正例 一致度0.67: [2018] Reconfigurable Analog Signal (ooatari:22#IFFL) T7RNAP>GFP(act), LacI>GFP(rep)
+         正例 一致度0.67: [2011] Sequential Establishment of Stripe Patterns (22011tsuika:2#density-dependent stripe) LuxR>cI(act), cI>cheZ(rep)
+   14設計 3節点3辺 正例一致度 1.00(9論文) 負例一致度 0.67(2論文) 優先度スコア +0.61(正例合計7.0・負例合計1.3) 正例と負例の両方に一致(要確認)
+         正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#2) u>x(act), u>y(act), x>y(rep)
+         正例 一致度1.00: [2004] Spatiotemporal control of gene expression (パルス発生) (betsuno:22#iffl) X>Y(act), X>Z(act), Y>Z(rep)
+         正例 一致度1.00: [2017] The Timing of (suuri:21#IFFL type-1) AraC>LacI(act), LacI>YFP(rep), AraC>YFP(act)
+         負例 一致度0.67: [2016] Biosensing Vibrio cholerae (furei_main:75#sensor+inverter) LuxO>gRNA(act), gRNA>GFP(rep)

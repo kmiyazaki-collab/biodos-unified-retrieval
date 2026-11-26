@@ -1,0 +1,378 @@
+{
+ "networks": [
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 23,
+   "system": "toggle",
+   "title": "[2018] An Optimized Bistable (トグル)",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: \"mutually repressive promoter/repressor pairs consist of pTrc2/lacI and pTet/tetR\"",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 27,
+   "system": "toggle",
+   "title": "[2019] Intracellular Noise Level",
+   "core": {
+    "TetR>LacI": "rep",
+    "LacI>TetR": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: \"TetR and LacI repress one another\"",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 38,
+   "system": "toggle",
+   "title": "[2020] Balancing Cell Populations",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: \"LacI and TetR ... mutually repress each other\"",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 11,
+   "system": "toggle",
+   "title": "[2017] A Glucose-Sensing Toggle Switch",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: mutually inhibitory; LacI/GFP と TetR/mCherry",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 61,
+   "system": "toggle",
+   "title": "[2020] Integrative Circuit-Host Modeling",
+   "core": {
+    "CI>LacI": "rep",
+    "LacI>CI": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: 遺伝子トグル(CIとLacI)をモデル回路とする。辺は標準トグルからの読み取り",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 63,
+   "system": "toggle",
+   "title": "[2020] Topology-dependent interference of growth feedback",
+   "core": {
+    "T1>T2": "rep",
+    "T2>T1": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: 自己活性化スイッチとトグルを比較。トグルの節点名は未確認",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 50,
+   "system": "toggle",
+   "title": "[2020] Multistable and dynamic CRISPRi-based circuits",
+   "core": {
+    "N1>N2": "rep",
+    "N2>N1": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: toggle switch, where two nodes mutually repress each other",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 19,
+   "system": "toggle",
+   "title": "[2004] Design of genetic networks with specified functions",
+   "core": {
+    "a>b": "rep",
+    "b>a": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "Fig.1: bistable switch with reciprocal transcriptional repression between genes a and b",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 33,
+   "system": "mutinh",
+   "title": "[2021] Potential Landscapes, Bifurcations (相互抑制ループ)",
+   "core": {
+    "A>B": "rep",
+    "B>A": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: 相互抑制ループを含む2・3成分モチーフを解析(自己活性化の付加を含む)。節点名は一般形",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 10,
+   "system": "oscillator",
+   "title": "[2003] Development of genetic circuitry (振動器側)",
+   "core": {
+    "NRI>LacI": "act",
+    "LacI>NRI": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: NRI活性化のglnKプロモーターがLacIを駆動、glnAp2(NRI自己活性化)はLacIで抑制される",
+   "motif": "2節点 活性化-抑制ループ",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 65,
+   "system": "cbs",
+   "title": "[2021] Winner-takes-all resource competition",
+   "core": {
+    "M1>M2": "act",
+    "M2>M1": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: two self-activation modules mutually activate each other(自己ループは除外)",
+   "motif": "2節点相互活性化",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 7,
+   "system": "cffl",
+   "title": "[2003] The Coherent Feedforward Loop",
+   "core": {
+    "X>Y": "act",
+    "X>Z": "act",
+    "Y>Z": "act"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: type-1 coherent FFL。X→Y、XとYがZを制御(大腸菌L-アラビノース系)",
+   "motif": "コヒーレントFFL(型1)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 41,
+   "system": "cffl",
+   "title": "[2021] Cell-Free Characterization of CFFL",
+   "core": {
+    "X>Y": "act",
+    "X>Z": "act",
+    "Y>Z": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: synthetic type 1 coherent FFL (σ28が中間因子)",
+   "motif": "コヒーレントFFL(型1)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 22,
+   "system": "iffl",
+   "title": "[2004] Spatiotemporal control of gene expression (パルス発生)",
+   "core": {
+    "X>Y": "act",
+    "X>Z": "act",
+    "Y>Z": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: LuxR・AHLがCIとGFPを活性化し、CIが蓄積するとGFPを抑制(パルス)",
+   "motif": "不整合FFL(型1)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 50,
+   "system": "iffl",
+   "title": "[2020] Multistable and dynamic CRISPRi (縞状IFFL)",
+   "core": {
+    "X>Y": "act",
+    "X>Z": "act",
+    "Y>Z": "rep"
+   },
+   "informative": true,
+   "confidence": "低",
+   "evidence": "本文: stripe-forming incoherent FFL。誘導の向きは未確認(型1と仮定)",
+   "motif": "不整合FFL(型1)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "betsuno",
+   "row": 4,
+   "system": "cascade",
+   "title": "[2003] Response Delays and the Structure of Transcription Networks",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>GFP": "rep"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: LacIがTetRを抑制する。TetRがgfpを抑制する読みは文脈からの推定",
+   "motif": "抑制の連鎖",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 2,
+   "system": "cascade",
+   "title": "[2012] E. coli Cell-Free Expression Toolbox",
+   "core": {
+    "s70>s28": "act",
+    "s28>GFP": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: P70下のσ28がP28下のdeGFPを活性化する2段カスケード",
+   "motif": "活性化の連鎖",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 14,
+   "system": "and",
+   "title": "[2017] Autoinduced AND Gate",
+   "core": {
+    "QS>HrpR": "act",
+    "SP>HrpS": "act",
+    "HrpR>Out": "act",
+    "HrpS>Out": "act"
+   },
+   "informative": true,
+   "confidence": "中",
+   "evidence": "本文: HrpRとHrpSがPhrpLを共活性化しGFPを出力(ANDゲート)。上流入力はQS系と定常期系",
+   "motif": "AND型論理ゲート",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "neg",
+   "sheet": "furei_main",
+   "row": 5,
+   "system": "toggle",
+   "title": "[2012] Automated Design of Genetic Toggle Switches",
+   "core": {
+    "CI>CI434": "rep",
+    "CI434>CI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: two mutually repressed repressors, CI434 and CI",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 53,
+   "system": "toggle",
+   "title": "[2021] An Automated Tabletop (トグル)",
+   "core": {
+    "LacI>TetR": "rep",
+    "TetR>LacI": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: pKDL071。LacIがTrc-2(tetR, mCherry)を抑制し、tetRがLtetO(LacI, GFP)を抑制する",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "ooatari",
+   "row": 10,
+   "system": "toggle",
+   "title": "[2016] A Synthetic Multicellular Memory Device",
+   "core": {
+    "A>B": "rep",
+    "B>A": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: 2株を共培養すると double-negative-feedback motif(2成分が互いを抑制)",
+   "motif": "2節点相互抑制(2株)",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "kairo",
+   "row": 38,
+   "system": "cascade",
+   "title": "[2020] Two Completely Orthogonal QS (遅延カスケード)",
+   "core": {
+    "Tra>Las": "act",
+    "Las>RFP": "act"
+   },
+   "informative": true,
+   "confidence": "低",
+   "evidence": "本文: tra*系がGFPを、las系がRFPを制御する遅延カスケード。接続の向きは図を読めず推定",
+   "motif": "活性化の連鎖",
+   "source": "paper_reading_20261107"
+  },
+  {
+   "label": "pos",
+   "sheet": "suuri",
+   "row": 13,
+   "system": "toggle",
+   "title": "[2017] A Tug-of-War Mechanism for Pattern Formation in a Genetic Network",
+   "core": {
+    "u>v": "rep",
+    "v>u": "rep"
+   },
+   "informative": true,
+   "confidence": "高",
+   "evidence": "本文: 2状態のトグルスイッチ(u,v)。相互抑制をα/(1+v^2)の形で表し、拡散する相互抑制分子が縞を作る",
+   "motif": "2節点相互抑制",
+   "source": "paper_reading_20261107"
+  }
+ ]
+}

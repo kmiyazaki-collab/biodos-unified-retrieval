@@ -1,0 +1,9 @@
+設計群 操作 | 類似度のみの同点候補数(中央値) | 最終順位での同点候補数(中央値)  ※3シードの中央値
+iffl   rename | 2 | 2
+iffl   drop   | 2 | 2
+iffl   flip   | 2 | 2
+iffl   add    | 2 | 2
+toggle rename | 400 | 1
+toggle drop   | 400 | 400
+toggle flip   | 400 | 400
+同型写像の探索: 検査した組 306、上限(5000)に達した組 0

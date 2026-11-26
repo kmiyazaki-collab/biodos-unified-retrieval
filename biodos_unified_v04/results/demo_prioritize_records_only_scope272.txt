@@ -1,0 +1,19 @@
+照合に使う文献網(情報量あり): 14 系 (正例 12 / 負例 2 )
+候補 4839 設計 / 構造 6 種類
+    5設計 4節点4辺 正例一致度 1.00(1論文) 負例一致度 0.00(0論文) 優先度スコア +0.50(正例合計1.0・負例合計0.0) 
+         正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#2) u>x(act), u>y(act), x>y(rep)
+   19設計 4節点5辺 正例一致度 1.00(1論文) 負例一致度 0.00(0論文) 優先度スコア +0.50(正例合計1.0・負例合計0.0) 
+         正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#2) u>x(act), u>y(act), x>y(rep)
+ 4503設計 3節点6辺 正例一致度 1.00(5論文) 負例一致度 0.33(1論文) 優先度スコア +0.72(正例合計4.7・負例合計0.3) 正例と負例の両方に一致(要確認)
+         正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#1) v>u(r
+         正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#2) v>u(r
+         正例 一致度1.00: 2000] Construction of a genetic toggle switch in Escherichia coli (betsuno:2#1) v>u(rep), u>v(rep)
+         正例 一致度1.00: 2007] Noise-induced switches in (betsuno:33#1) y>x(rep), x>y(rep)
+  290設計 2節点2辺 正例一致度 1.00(4論文) 負例一致度 0.00(0論文) 優先度スコア +0.80(正例合計4.0・負例合計0.0) 
+         正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#1) v>u(r
+         正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#2) v>u(r
+         正例 一致度1.00: 2000] Construction of a genetic toggle switch in Escherichia coli (betsuno:2#1) v>u(rep), u>v(rep)
+         正例 一致度1.00: 2007] Noise-induced switches in (betsuno:33#1) y>x(rep), x>y(rep)
+    8設計 4節点5辺 正例一致度 0.00(0論文) 負例一致度 0.00(0論文) 優先度スコア +0.00(正例合計0.0・負例合計0.0) 
+   14設計 3節点3辺 正例一致度 1.00(1論文) 負例一致度 0.00(0論文) 優先度スコア +0.50(正例合計1.0・負例合計0.0) 
+         正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#2) u>x(act), u>y(act), x>y(rep)

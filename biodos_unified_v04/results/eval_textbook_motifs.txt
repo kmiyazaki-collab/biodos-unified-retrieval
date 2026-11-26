@@ -1,0 +1,88 @@
+教科書モチーフ(代理候補)と令和7年度の文献ネットワークの照合。BioDOSが生成した候補ではない。
+参照集合: 全網=81網; 論文本文から読んだ網のみ=67網; R7のHill式から復元した網のみ=14網; 3辺以上または2節点循環の網=62網。論文単位70本
+
+[T1_NAR] 3.3 負の自己制御 p.28 図3.2 | ページ画像で確認
+   全網: スコア+0.00 正0本(和0) 負0本(和0) 
+   論文本文から読んだ網のみ: スコア+0.00 正0本(和0) 負0本(和0) 
+   R7のHill式から復元した網のみ: スコア+0.00 正0本(和0) 負0本(和0) 
+   3辺以上または2節点循環の網: スコア+0.00 正0本(和0) 負0本(和0) 
+   論文1本抜きスコア範囲: +0.00〜+0.00
+
+[T2_PAR] 3.5 正の自己制御 p.35 | ページ画像で確認(本文の記述)
+   全網: スコア+0.00 正0本(和0) 負0本(和0) 
+   論文本文から読んだ網のみ: スコア+0.00 正0本(和0) 負0本(和0) 
+   R7のHill式から復元した網のみ: スコア+0.00 正0本(和0) 負0本(和0) 
+   3辺以上または2節点循環の網: スコア+0.00 正0本(和0) 負0本(和0) 
+   論文1本抜きスコア範囲: +0.00〜+0.00
+
+[T3_C1FFL] 4.5 タイプ1コヒーレントFFL p.48 図4.5 | ページ画像で確認(p.48 図4.5: XがYとZを、YがZを活性化。ANDゲート)
+   全網: スコア+0.85 正7本(和5.667) 負0本(和0) 
+   論文本文から読んだ網のみ: スコア+0.82 正6本(和4.667) 負0本(和0) 
+   R7のHill式から復元した網のみ: スコア+0.50 正1本(和1.0) 負0本(和0) 
+   3辺以上または2節点循環の網: スコア+0.75 正3本(和3.0) 負0本(和0) 
+   論文1本抜きスコア範囲: +0.82〜+0.85
+   根拠: 正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#3) u>x(act), u>y(act), x>y(act)
+   根拠: 正例 一致度1.00: [2003] The Coherent Feedforward Loop (betsuno:7#cffl) X>Y(act), X>Z(act), Y>Z(act)
+   根拠: 正例 一致度1.00: [2021] Cell-Free Characterization of CFFL (ooatari:41#cffl) X>Y(act), X>Z(act), Y>Z(act)
+
+[T4_I1FFL] 4.7 タイプ1インコヒーレントFFL p.57 図4.11 | ページ画像で確認(XがZとYを活性化、YがZを抑制)
+   全網: スコア+0.61 正9本(和7.0) 負2本(和1.333) 正例と負例の両方に一致(要確認)
+   論文本文から読んだ網のみ: スコア+0.56 正8本(和6.0) 負2本(和1.333) 正例と負例の両方に一致(要確認)
+   R7のHill式から復元した網のみ: スコア+0.50 正1本(和1.0) 負0本(和0) 
+   3辺以上または2節点循環の網: スコア+0.75 正3本(和3.0) 負0本(和0) 
+   論文1本抜きスコア範囲: +0.56〜+0.73
+   根拠: 正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#2) u>x(act), u>y(act), x>y(rep)
+   根拠: 正例 一致度1.00: [2004] Spatiotemporal control of gene expression (パルス発生) (betsuno:22#iffl) X>Y(act), X>Z(act), Y>Z(rep)
+   根拠: 正例 一致度1.00: [2017] The Timing of (suuri:21#IFFL type-1) AraC>LacI(act), LacI>YFP(rep), AraC>YFP(act)
+
+[T5_SIM3] 5.2 単入力モジュール p.75 図5.1 | ページ画像で確認(ターゲットの数と符号は例示。XはSIMで通常自己制御を行う)
+   全網: スコア+0.50 正1本(和1.0) 負0本(和0) 
+   論文本文から読んだ網のみ: スコア+0.50 正1本(和1.0) 負0本(和0) 
+   R7のHill式から復元した網のみ: スコア+0.00 正0本(和0) 負0本(和0) 
+   3辺以上または2節点循環の網: スコア+0.00 正0本(和0) 負0本(和0) 
+   論文1本抜きスコア範囲: +0.00〜+0.50
+   根拠: 正例 一致度1.00: [2018] Quantitative Investigation of (ooatari:21#QS) LuxR>LuxI(act), LuxR>GFP(act)
+
+[T6_DPFB] 6.2.1 二重の正のフィードバックループ p.98 図6.1 | ページ画像で確認
+   全網: スコア+0.67 正2本(和2.0) 負0本(和0) 
+   論文本文から読んだ網のみ: スコア+0.67 正2本(和2.0) 負0本(和0) 
+   R7のHill式から復元した網のみ: スコア+0.00 正0本(和0) 負0本(和0) 
+   3辺以上または2節点循環の網: スコア+0.67 正2本(和2.0) 負0本(和0) 
+   論文1本抜きスコア範囲: +0.50〜+0.67
+   根拠: 正例 一致度1.00: [2021] Winner-takes-all resource competition (betsuno:65#cbs) M1>M2(act), M2>M1(act)
+   根拠: 正例 一致度1.00: [2013] Noise Attenuation in (suuri:5#mutual activation) A>B(act), B>A(act)
+
+[T7_DNFB] 6.2.1 二重の負のフィードバックループ p.98 図6.1 | ページ画像で確認(既存の相互抑制と同型)
+   全網: スコア+0.88 正22本(和22.0) 負1本(和1.0) 正例と負例の両方に一致(要確認)
+   論文本文から読んだ網のみ: スコア+0.86 正19本(和19.0) 負1本(和1.0) 正例と負例の両方に一致(要確認)
+   R7のHill式から復元した網のみ: スコア+0.80 正4本(和4.0) 負0本(和0) 
+   3辺以上または2節点循環の網: スコア+0.88 正22本(和22.0) 負1本(和1.0) 正例と負例の両方に一致(要確認)
+   論文1本抜きスコア範囲: +0.87〜+0.96
+   根拠: 負例 一致度1.00: [2012] Automated Design of Genetic Toggle Switches (furei_main:5#toggle) CI>CI434(rep), CI434>CI(rep)
+   根拠: 正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#1) v>u(rep), u>v(rep)
+   根拠: 正例 一致度1.00: 2014] 石松General Applicability of Synthetic Gene-Overexpression for Cell-Type Ratio Control via Reprogramming (ooatari:4#2) v>u(rep), u>v(rep)
+
+[T8_MOFFL] 5.5 マルチ出力FFL p.83-84 図5.8 | ページ画像で確認(p.84 図5.8: XがYとZ1..Znを、YがZ1..Znを活性化。ORゲート)
+   全網: スコア+0.86 正7本(和6.0) 負0本(和0) 
+   論文本文から読んだ網のみ: スコア+0.83 正6本(和5.0) 負0本(和0) 
+   R7のHill式から復元した網のみ: スコア+0.50 正1本(和1.0) 負0本(和0) 
+   3辺以上または2節点循環の網: スコア+0.75 正3本(和3.0) 負0本(和0) 
+   論文1本抜きスコア範囲: +0.83〜+0.86
+   根拠: 正例 一致度1.00: 2020] 回路温度感受性Assessment of Robustness (ooatari:39#3) u>x(act), u>y(act), x>y(act)
+   根拠: 正例 一致度1.00: [2003] The Coherent Feedforward Loop (betsuno:7#cffl) X>Y(act), X>Z(act), Y>Z(act)
+   根拠: 正例 一致度1.00: [2021] Cell-Free Characterization of CFFL (ooatari:41#cffl) X>Y(act), X>Z(act), Y>Z(act)
+
+[T9_CASC] 6.2.3 長い転写カスケード p.101 図6.4 | ページ画像で確認(p.101 図6.4: X→Y→Zの活性化カスケード)
+   全網: スコア+0.67 正2本(和2.0) 負0本(和0) 
+   論文本文から読んだ網のみ: スコア+0.67 正2本(和2.0) 負0本(和0) 
+   R7のHill式から復元した網のみ: スコア+0.00 正0本(和0) 負0本(和0) 
+   3辺以上または2節点循環の網: スコア+0.00 正0本(和0) 負0本(和0) 
+   論文1本抜きスコア範囲: +0.50〜+0.67
+   根拠: 正例 一致度1.00: [2012] E. coli Cell-Free Expression Toolbox (kairo:2#cascade) s70>s28(act), s28>GFP(act)
+   根拠: 正例 一致度1.00: 2019] 通信　微細正方チャンバー　Spatiotemporal Dynamics of (kairo:32#consortium) RhlI>RhlR(act), RhlR>sfCFP(act)
+
+順位(全網での降順)と各参照集合での順位:
+  全網: T7_DNFB > T8_MOFFL > T3_C1FFL > T6_DPFB > T9_CASC > T4_I1FFL > T5_SIM3 > T1_NAR > T2_PAR
+  論文本文から読んだ網のみ: T7_DNFB > T8_MOFFL > T3_C1FFL > T6_DPFB > T9_CASC > T4_I1FFL > T5_SIM3 > T1_NAR > T2_PAR
+  R7のHill式から復元した網のみ: T7_DNFB > T3_C1FFL > T4_I1FFL > T8_MOFFL > T1_NAR > T2_PAR > T5_SIM3 > T6_DPFB > T9_CASC
+  3辺以上または2節点循環の網: T7_DNFB > T3_C1FFL > T4_I1FFL > T8_MOFFL > T6_DPFB > T1_NAR > T2_PAR > T5_SIM3 > T9_CASC

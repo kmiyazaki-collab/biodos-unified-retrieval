@@ -1,0 +1,5 @@
+# Tested source package targets Python 3.13. The following are the original development pins.
+networkx==3.7
+numpy==2.5.3
+scikit-learn==1.9.1
+openpyxl>=3.1,<4
